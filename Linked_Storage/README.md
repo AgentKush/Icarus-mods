@@ -228,6 +228,14 @@ Not tested: other PCs, other Mod Manager versions, other UE4SS versions and othe
 - **Nothing is saved.** The Blueprints add components only while the game runs, and keep no saved values.
 - The companion reads the game's crafting windows and changes only what they show. Every item move is done by Linked Storage's Blueprints, on the server, which checks each request.
 
+## Roadmap
+
+Planned for later versions (not in 1.0):
+- **Hotbar quick-craft from nearby boxes.** Pressing the key of a faded hotbar slot (the game's quick-craft) will also pull the materials from nearby storage, so you can keep building without emptying chests first.
+- **Furnaces and other machines keep themselves running.** Furnaces, kilns and similar processors will pull ore and other inputs from nearby storage on their own, and top up their fuel, so production carries on while you do something else.
+- **Finished items go to storage.** Machines that work on their own will move what they make into nearby chests, so they never back up. The player's own crafting benches keep their items.
+- **A storage terminal** that shows what the linked boxes hold in one place.
+
 ## Changelog
 
 ### v1.0 (beta)
