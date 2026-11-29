@@ -231,10 +231,12 @@ Not tested: other PCs, other Mod Manager versions, other UE4SS versions and othe
 ## Roadmap
 
 Planned for later versions (not in 1.0):
+- **Dump everything.** Depositing will also store items that no nearby box holds yet: those go into any linked box with free space, so your backpack empties completely. Items that a box already holds still go onto their matching stacks first.
 - **Hotbar quick-craft from nearby boxes.** Pressing the key of a faded hotbar slot (the game's quick-craft) will also pull the materials from nearby storage, so you can keep building without emptying chests first.
 - **Furnaces and other machines keep themselves running.** Furnaces, kilns and similar processors will pull ore and other inputs from nearby storage on their own, and top up their fuel, so production carries on while you do something else.
 - **Finished items go to storage.** Machines that work on their own will move what they make into nearby chests, so they never back up. The player's own crafting benches keep their items.
-- **A storage terminal** that shows what the linked boxes hold in one place.
+- **A storage terminal** that shows what the linked boxes hold in one place, and keeps items stocked. Set a target amount for anything, say 100 stone walls; when you take some out, the terminal orders the missing ones from the crafting benches and refills to the target (take 15 of 100 and it orders 15 more).
+- **Deep ore drills send their ore home.** Ore mined by Deep Mining Ore Drills anywhere on the map can be pulled into the storage at your base, so the furnaces there keep working without trips out to the drills.
 
 ## Changelog
 
