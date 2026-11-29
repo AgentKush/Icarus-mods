@@ -1,0 +1,139 @@
+{
+  "name": "Linked Storage",
+  "author": "AgentKush",
+  "version": "1.0",
+  "description": "v1.0: First release (beta, tested on one PC: please report problems with your UE4SS.log). Tap X at a storage box to add your backpack items to matching stacks in the boxes within 40 m. Tap X at a crafting bench for a wheel that pulls the last recipe's ingredients from those boxes, crafts it again or returns leftovers. The server and every player need the same version. Optional UE4SS companion (in the download, setup in the README): the bench window and the Tab menu count nearby boxes and craft from them.",
+  "fileName": "Linked_Storage",
+  "week": "All",
+  "Level2": "True",
+  "Rows": [
+    {
+      "CurrentFile": "Interactions-D_Interactions.json",
+      "File_Items": [
+        {
+          "Name": "LS_Interact",
+          "Behaviour": "/Game/BP/Mods/AgentKush/LinkedStorage/BP_LS_Interact.BP_LS_Interact_C",
+          "AuthorityType": "Both",
+          "InteractCooldown": 0.5,
+          "InteractionText": "NSLOCTEXT(\"D_Interactions\", \"LS_Interact-InteractionText\", \"Linked Storage\")",
+          "InteractStaminaCost": {
+            "RowName": "None",
+            "DataTableName": "D_StaminaActionCosts"
+          },
+          "bShowInteractionWhenUnavailable": false,
+          "bCanPerformInteractionWhileSeated": false
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Traits-D_Interactable.json",
+      "File_Items": [
+        {
+          "Name": "Deployable",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        },
+        {
+          "Name": "Deployable_No_Power_Toggle",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        },
+        {
+          "Name": "Deployable_Generator",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        },
+        {
+          "Name": "Cooking_Station",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        },
+        {
+          "Name": "Oxite_Dissolver",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        },
+        {
+          "Name": "Slotable_Deployable",
+          "WorldAltPressInteracts": [
+            {
+              "InteractionRow": {
+                "RowName": "LS_Interact",
+                "DataTableName": "D_Interactions"
+              },
+              "Tag": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Tags-D_TagQueries.json",
+      "File_Items": [
+        {
+          "Name": "LS_Linkable_Storage",
+          "Query": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Item.Deployable.Storage"
+              },
+              {
+                "TagName": "Item.Deployable.Tame.Food"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              5,
+              2,
+              2,
+              1,
+              0,
+              3,
+              1,
+              1
+            ],
+            "UserDescription": "Linked Storage: storage boxes, except food troughs and pet food bowls",
+            "AutoDescription": " ALL(  ALL( Item.Deployable.Storage ),  NONE( Item.Deployable.Tame.Food ) )"
+          }
+        }
+      ]
+    }
+  ]
+}

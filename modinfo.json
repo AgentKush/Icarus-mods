@@ -673,6 +673,18 @@
       "files": {
         "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Survey_Markers/Survey_Markers.EXMODZ"
       }
+    },
+    {
+      "name": "Linked Storage",
+      "author": "AgentKush",
+      "version": "1.0",
+      "compatibility": "All",
+      "description": "Beta. Tap X at a box to stack your backpack into storage within 40 m, or at a bench to pull a recipe's ingredients. The server and every player need it. Optional UE4SS companion: craft from boxes.",
+      "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Linked_Storage.png",
+      "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Linked_Storage/README.md",
+      "files": {
+        "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Linked_Storage/Linked_Storage.EXMODZ"
+      }
     }
   ]
 }

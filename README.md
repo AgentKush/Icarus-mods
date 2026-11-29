@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=4" alt="AgentKush's Icarus Mods — 55 free mods for Icarus: First Cohort" width="840"></a>
+<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=4" alt="AgentKush's Icarus Mods — 57 free mods for Icarus: First Cohort" width="840"></a>
 
 # AgentKush's Icarus Mods
 
-[![Mods](https://img.shields.io/badge/56_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
-[![Data Entries](https://img.shields.io/badge/42%2C379-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
+[![Mods](https://img.shields.io/badge/57_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
+[![Data Entries](https://img.shields.io/badge/42%2C387-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
 [![Recipes](https://img.shields.io/badge/19%2C256-Recipes-0d1117?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1e2e)]()
 [![Free](https://img.shields.io/badge/100%25-Free_to_Use-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1e2e)]()
 
@@ -94,6 +94,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🔨 Tier Upgrade Forge](Tier_Upgrade_Forge) | `1.3.1` | 26 upgrade recipes — trade up through tool and weapon tiers at the Anvil Bench |
 | [⛏️ Waste Not](Waste_Not) | `2.3.1` | Mining yields useful secondary resources instead of Stone · 26 of 33 deposit types · *Originally by CritFail* |
 | [📦 Resource Repacker](Resource_Repacker) | `1.5.1` | Pack raw resources back into UDA kits · 20 neutral-ratio recipes · 30 stations + handcrafting |
+| [🔗 Linked Storage](Linked_Storage) | `1.0` | 🔧 Tap X to stack your backpack into boxes within 40 m · bench X wheel pulls ingredients from them · optional UE4SS companion makes the bench window and Tab menu craft from boxes |
 
 ---
 
@@ -158,7 +159,8 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | **Not compatible** | No Food Spoilage ↔ Extended Spoil Timers |
 | **Not compatible** | Hardcore Rebalance Pack ↔ Extended Spoil Timers |
 | **Overlap** | War Beasts ↔ Taming & Tames Overhaul — both set the `Husbandry_MountSpeed` talent; last merged wins |
-| **All players + server** | Extended Wire · Turret Variants · Hardcore Rebalance · Performance Optimizer |
+| **Overlap** | Linked Storage ↔ any mod that sets the tap-X list (WorldAltPressInteracts) on storage or bench rows — last merged wins |
+| **All players + server** | Extended Wire · Turret Variants · Hardcore Rebalance · Performance Optimizer · Linked Storage |
 | Everything else | Fully compatible with each other |
 
 ---
