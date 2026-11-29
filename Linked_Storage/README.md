@@ -232,6 +232,8 @@ Not tested: other PCs, other Mod Manager versions, other UE4SS versions and othe
 
 Planned for later versions (not in 1.0):
 - **Dump everything.** Depositing will also store items that no nearby box holds yet: those go into any linked box with free space, so your backpack empties completely. Items that a box already holds still go onto their matching stacks first.
+- **Craft the missing parts first.** If a recipe is short of a part you can make, the bench crafts that part first, then the item you asked for. Say you want a Carpentry Bench but have no Copper Nails: if you have Copper Ingots, the bench makes the nails, then the Carpentry Bench. Parts made for the craft stay in the bench until the item is finished; any leftovers then go back to the nearby boxes.
+- **Repair Bench support.** In 1.0 the Repair Bench doesn't use the boxes at all. Repairing an item there will take the repair materials from nearby storage, like the crafting benches do.
 - **Hotbar quick-craft from nearby boxes.** Pressing the key of a faded hotbar slot (the game's quick-craft) will also pull the materials from nearby storage, so you can keep building without emptying chests first.
 - **Furnaces and other machines keep themselves running.** Furnaces, kilns and similar processors will pull ore and other inputs from nearby storage on their own, and top up their fuel, so production carries on while you do something else.
 - **Finished items go to storage.** Machines that work on their own will move what they make into nearby chests, so they never back up. The player's own crafting benches keep their items.
