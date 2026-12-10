@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.9.1",
-  "description": "v5.9.1: Duplication fix. 141 deconstruct recipes gave back more than the item cost, or the wrong materials; items the game makes several at a time now deconstruct in the smallest batch that comes out whole, for exactly that batch's cost. Also removed a recycle recipe that turned the free First Cohort Envirosuit into 25 Ren. 5,312 recipes.",
+  "version": "5.9.2",
+  "description": "v5.9.2: Removed the incinerate recipes for Fish Roll and Chilled Fish Platter; the game removed both foods on 26 November 2026. 5,310 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -178706,26 +178706,6 @@
           "Outputs": []
         },
         {
-          "Name": "Incinerate_Chilled_Fish_Platter",
-          "RequiredMillijoules": 100,
-          "RecipeSets": [
-            {
-              "RowName": "Incinerator",
-              "DataTableName": "D_RecipeSets"
-            }
-          ],
-          "Inputs": [
-            {
-              "Element": {
-                "RowName": "Chilled_Fish_Platter",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Count": 1
-            }
-          ],
-          "Outputs": []
-        },
-        {
           "Name": "Incinerate_Coconut_Fish_Curry",
           "RequiredMillijoules": 100,
           "RecipeSets": [
@@ -178858,26 +178838,6 @@
             {
               "Element": {
                 "RowName": "Fish_Paste_Lure",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Count": 1
-            }
-          ],
-          "Outputs": []
-        },
-        {
-          "Name": "Incinerate_Fish_Roll",
-          "RequiredMillijoules": 100,
-          "RecipeSets": [
-            {
-              "RowName": "Incinerator",
-              "DataTableName": "D_RecipeSets"
-            }
-          ],
-          "Inputs": [
-            {
-              "Element": {
-                "RowName": "Fish_Roll",
                 "DataTableName": "D_ItemsStatic"
               },
               "Count": 1

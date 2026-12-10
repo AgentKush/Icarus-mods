@@ -2,12 +2,12 @@
 
 # Workshop Recyclers
 
-[![Version](https://img.shields.io/badge/v5.9.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.9.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,312 recipes: 1,943 deconstruct + 314 recycle + 3,052 incinerate + 3 crafting
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,310 recipes: 1,943 deconstruct + 314 recycle + 3,050 incinerate + 3 crafting
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -48,16 +48,16 @@ Introduces two dedicated recycling machines that enable full material recovery f
 | Function | Instantly destroys any item — no output |
 | Power | Electric (2,500 mW) |
 | Unlock | Requires Organic Recycler talent |
-| Recipes | 3,052 items (every item in the game) |
+| Recipes | 3,050 items (every item in the game) |
 
 ### Combined Statistics
 
 | Metric | Value |
 |--------|-------|
-| Total Recipes | 5,312 |
+| Total Recipes | 5,310 |
 | Workshop Items Recyclable | 314 |
 | Crafted Items Deconstructable | 1,943 |
-| Incineratable Items | 3,052 |
+| Incineratable Items | 3,050 |
 
 ## Currency Returns
 
@@ -104,7 +104,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 |--------|-------|
 | Total Modifications | 5,335 |
 | New Machines | 3 |
-| Recipe Entries | 5,312 |
+| Recipe Entries | 5,310 |
 
 ### Files Modified
 - `Traits-D_Meshable.json` (2 entries)
@@ -115,7 +115,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 - `Items-D_ItemTemplate.json` (3 entries)
 - `Talents-D_Talents.json` (3 entries)
 - `Traits-D_Durable.json` (1 entry)
-- `Crafting-D_ProcessorRecipes.json` (5,312 entries)
+- `Crafting-D_ProcessorRecipes.json` (5,310 entries)
 - `Inventory-D_InventoryInfo.json` (1 entry)
 - `Traits-D_Inventory.json` (1 entry)
 
@@ -139,7 +139,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 - Returns are the base crafting cost. Crafting-cost talents (for example Discount Wood) let you craft some items for less, so recycling those gives back a little more than you paid
 - Strategic for managing Workshop credit and exotic economy
 - Useful for recovering materials from outdated gear
-- **Incinerator** instantly destroys any item — covers every item in the game (3,052 recipes)
+- **Incinerator** instantly destroys any item — covers every item in the game (3,050 recipes)
 - Incinerator crafted at Fabricator (20 Steel Ingot, 10 Electronics, 40 Concrete Mix, 4 Glass)
 - Note: FPS may dip while the Incinerator UI is open due to recipe count — returns to normal when closed
 - All three machines repairable with Electronics + any hammer
@@ -157,6 +157,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 
 | Version | Changes |
 |---------|---------|
+| 5.9.2 | Removed the incinerate recipes for Fish Roll and Chilled Fish Platter: the game removed both foods in its 26 November 2026 update, so the recipes could never run. 5,310 recipes. |
 | 5.9.1 | **Duplication fix.** 141 deconstruct recipes gave back more than the item cost, or the wrong materials. Items the game crafts several at a time returned the whole craft's materials for each single item: 1 Steel Screw returned a Steel Ingot (the game makes 100 screws from one), and 1 arrow, bolt, nail or throwing weapon returned what 3 to 10 of them cost. These 127 recipes now return exactly what the items cost: where one item's share comes out whole it still takes one item (1 Water Bomb returns 1 Leather and 3 Fiber), otherwise it takes the smallest batch that does (100 Steel Screws return 1 Steel Ingot, 5 Copper Bolts return 1 Wood and 1 Copper Ingot). A smaller stack waits in the machine until there are enough. 4 Raw Chicken also need 10 Raw Stringy Meat to make a Rooster Vestige, since butchering a vestige gives both. The Cold Steel Ingot and the Distilled Miasmic Coating return their plain recipe (1 Steel Ingot + 1 Super Cooled Ice, and 1 Crystallised Miasma), so recycling them no longer makes Shaped Ruby or Active Lithium. The Wood Floor, Wood Wall, Wood Wall Angled and Wood Roof/Ramp return the Carpentry Bench cost, which is lower than the hand-craft cost, and the Splint returns its rope recipe's cost (6 Rope instead of 100 Fiber). Ren returns 10 Tainted Plant DNA (the game's rate) instead of 100, the Homestead Fireplace Cap no longer adds 10 Iron Ingots, and the Clay, Scoria and Obsidian sledgehammer attachments and the Sandwyrm Queen Backpack and Bow return the materials they are made from. Also removed a recycle recipe that turned the First Cohort Envirosuit, which costs nothing in the Workshop, into 25 Ren, and a duplicate Bacon Butty recipe that turned stacks under 3 into Organic Resin. 5,312 recipes: 1,943 deconstruct, 314 recycle, 3,052 incinerate and 3 crafting. |
 | 5.9 | Updated for the 19 November 2026 game update. Added deconstruct and incinerate recipes for the new Advanced Armor Stand. Deconstructing it returns what it costs to build: 120 Aluminium, 4 Electronics, 60 Steel Screws and 8 Composites. 5,314 recipes: 1,944 deconstruct, 315 recycle, 3,052 incinerate and 3 crafting. |
 | 5.8.1 | New icon and banner, drawn from the mod's live data. No gameplay change. |

@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.9.1
+Mod Version: 5.9.2
 
 Author: AgentKush
 
@@ -9,8 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,052 incinerate recipes + 2,257 recycle/deconstruct recipes. 100% material returns on recycling.
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,050 incinerate recipes + 2,257 recycle/deconstruct recipes. 100% material returns on recycling.
 
+
+Ver 5.9.2
+Removed the incinerate recipes for Fish Roll and Chilled Fish Platter: the game removed
+both foods in its 26 November 2026 update, so the recipes could never run. 5,310 recipes.
 
 Ver 5.9.1
 Duplication fix: 141 deconstruct recipes gave back more than the item cost, or the wrong
@@ -115,7 +119,7 @@ Major cleanup - fixed 63 broken item references, removed 136 invalid recipes.
   Items-D_ItemTemplate        (3 entries)
   Talents-D_Talents           (3 entries)
   Traits-D_Durable            (1 entries)
-  Crafting-D_ProcessorRecipes (5312 entries)
+  Crafting-D_ProcessorRecipes (5310 entries)
   Inventory-D_InventoryInfo   (1 entries)
   Traits-D_Inventory          (1 entries)
 
