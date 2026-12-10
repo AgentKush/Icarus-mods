@@ -51,7 +51,7 @@
     {
       "name": "Dev Tools Kit",
       "author": "AgentKush",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "compatibility": "All",
       "description": "Unlocks 11 hidden developer tools: Thor's Hammer (fly mode), Transform Tool, Destroy Tool, Inspection Tool, Bug Tool, Fireball, Pyromancy Flame, the Debug Target dummy and more, all with visible meshes. Laid out as a 4-row x 3-column workshop grid so it fits the workshop bounds.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Dev_Tools_Kit.png",

@@ -38,7 +38,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🗝️ Agent's Hidden Things](Agents_Hidden_Things) | `1.1` | 57 items the game never released, in one Workshop tab — Marrowraith, Thornet and Malformation gear, the MX-7 and more |
 | [📦 Agent's Individual Item Kits](Agents_Individual_Item_Kits) | `5.6.1` | 2,727 individual item kits with real game icons — 20 categorized tabs · armor sorted by slot · 5-row layout |
 | [♻️ Workshop Recyclers](Workshop_Recyclers) | `5.9.2` | 2 recycling machines + Incinerator · 5,310 recipes · Returns processed materials — every item in the game covered |
-| [🔧 Dev Tools Kit](Dev_Tools_Kit) | `1.1.6` | 11 hidden developer tools — Thor's Hammer (fly mode), Transform Tool, and more. All free! |
+| [🔧 Dev Tools Kit](Dev_Tools_Kit) | `1.1.7` | 11 hidden developer tools — Thor's Hammer (fly mode), Transform Tool, and more. All free! |
 | [👁️ Night Vision Goggles](NightVisionGoggles) | `2.2.1` | Unlocks hidden NV system — craft at Fabricator/Manufacturer/Machining Bench. No decay, durable, lightweight |
 | [☀️ Solar Panel Expansion](Solar_Panel_Expansion) | `1.2.1` | All solar panels and solar backpack in a dedicated Workshop tab with fair pricing |
 | [⛏️ Passive Ore Extractor Drills](Passive_Ore_Extractor_Drills) | `7.8.2` | 23 passive ore extractors — one per ore type · Workshop purchasable · Infinite extraction |
