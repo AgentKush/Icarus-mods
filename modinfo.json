@@ -424,7 +424,7 @@
     {
       "name": "Performance Optimizer",
       "author": "AgentKush",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "compatibility": "All",
       "description": "Comprehensive FPS optimization - PAK config overrides (foliage/shadow/fog/LOD reduction) plus data table changes (reduced spawns, slower hordes, extended decay, boosted fuel, weather tuning). 50 new weather events + 3 weather pools added. PAK + EXMODZ required.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Performance_Optimizer.png",

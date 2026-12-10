@@ -1,6 +1,6 @@
 Performance_Optimizer_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.2.1
+Mod Version: 2.2.2
 
 Author: AgentKush
 
@@ -10,6 +10,12 @@ Mod Type: EXMOD
 
 ## Description:
 Comprehensive FPS optimization - PAK config overrides (foliage/shadow/fog/LOD reduction) plus data table changes (reduced spawns, slower hordes, extended decay, boosted fuel, weather tuning).
+
+Ver 2.2.2
+Horde waves keep their bosses again (6 waves had lost the game's alpha or boss).
+Spawn zones keep every game spawner and Great Hunt flag (NPC_Outpost in
+ELY_Swamp_1/2, radiation minions in 11 ELY zones, 56 Great Hunt entries).
+Only spawn weights change now.
 
 Ver 2.2.1
 New icon and banner, drawn from the mod's live data. No gameplay change.

@@ -2,7 +2,7 @@
 
 # Agents Optimization Mod
 
-[![Version](https://img.shields.io/badge/v2.2.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.2.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/PAK%20%2B%20EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -53,16 +53,18 @@ Comprehensive performance optimization mod combining engine-level config overrid
 - Bloom quality reduced one tier across all presets
 - AO radius and quality scaled down on Medium/High
 
-## EXMOD Changes (300 Items across 7 Tables)
+## EXMOD Changes (358 Items across 7 Tables)
 
-### AI - Creature Spawns (D_AISpawnZones) - 160 entries
+### AI - Creature Spawns (D_AISpawnZones) - 161 entries
 - SpawnWeight reduced ~40% across all biome zones
+- Everything else in each zone stays as in the game (spawners, Great Hunt flags, density)
 
-### AI - Autonomous Spawns (D_AutonomousSpawns) - 22 entries
+### AI - Autonomous Spawns (D_AutonomousSpawns) - 26 entries
 - MaxSpawnCount reduced 40%, MaxDistanceToPlayers reduced 25%
 
 ### Horde Waves (D_HordeWave) - 21 entries
 - TotalToSpawn -40%, TimeBetweenSpawns +50%, NumberToSpawnAtATime -30%
+- Wave bosses (alpha wolves, Jaguar boss, Snow Leopard alpha, Cougar alpha) stay as in the game
 
 ### Weather Events (D_WeatherEvents) - 109 entries
 - Tier 0-2: Duration +30% | Tier 5-6: Duration -50%
@@ -73,10 +75,14 @@ Comprehensive performance optimization mod combining engine-level config overrid
 ### Fuel Efficiency (D_Combustible) - 4 entries
 - All fuel doubled
 
-### Weather Pool Biasing (D_WeatherPools) - 2 entries
+### Weather Pool Biasing (D_WeatherPools) - 5 entries
 - T0-T2 weather boosted, T4-T6 reduced 50-85%, particle-heavy types -30%
 
 ## Changelog
+
+### v2.2.2 (2026-12-10)
+- Horde waves keep their bosses again: 6 waves had lost the game's alpha/boss creature.
+- Spawn zones now keep every game spawner and the Great Hunt flags. 12 zones had lost or gained a spawner (NPC_Outpost in ELY_Swamp_1/2, radiation minions in 11 ELY zones, an extra NPC_Outpost in ELY_Tundra_2) and 56 entries had lost GreatHuntCampaignSpawner. Only spawn weights change now.
 
 ### v2.2.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

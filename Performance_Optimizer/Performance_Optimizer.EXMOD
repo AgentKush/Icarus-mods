@@ -1,8 +1,8 @@
 {
   "name": "Performance Optimizer",
   "author": "AgentKush",
-  "version": "2.2.1",
-  "description": "v2.2.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "2.2.2",
+  "description": "v2.2.2: Horde wave bosses come back and spawn zones keep all game spawners; only spawn weights change.",
   "fileName": "Performance_Optimizer",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Performance_Optimizer.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Performance_Optimizer/README.md",
@@ -214,6 +214,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -349,6 +350,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -488,6 +490,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -627,6 +630,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -748,6 +752,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -887,6 +892,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -994,6 +1000,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1128,6 +1135,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1262,6 +1270,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1369,6 +1378,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1431,6 +1441,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -1491,6 +1502,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1569,6 +1581,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1607,6 +1620,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -1649,6 +1663,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -1727,6 +1742,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -1782,6 +1798,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -1855,6 +1872,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -1982,6 +2000,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -2109,6 +2128,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -2227,6 +2247,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Rock_Golem"
                 },
@@ -2291,6 +2312,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2405,6 +2427,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2474,6 +2497,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2589,6 +2613,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2712,6 +2737,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2790,6 +2816,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -2860,6 +2887,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Juvenile_Ape"
                 },
@@ -3401,6 +3429,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -3510,6 +3539,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -3619,6 +3649,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -3732,6 +3763,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -3939,6 +3971,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -4307,6 +4340,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -4412,6 +4446,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -4517,6 +4552,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -4885,6 +4921,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -5166,6 +5203,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Polar_Bear"
                 },
@@ -5244,6 +5282,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5253,6 +5292,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5335,6 +5375,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5344,6 +5385,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5426,6 +5468,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5435,6 +5478,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5517,6 +5561,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5526,6 +5571,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5599,6 +5645,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5608,6 +5655,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5819,6 +5867,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5828,6 +5877,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -5915,6 +5965,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -5924,6 +5975,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -6011,6 +6063,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -6020,6 +6073,7 @@
                 }
               },
               "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Mammoth_IceWorldSpawn"
                 },
@@ -6125,6 +6179,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -6224,6 +6279,7 @@
             ],
             "WorldStatInjection": {
               "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
                 "AISetup": {
                   "Value": "Snow_Slug"
                 },
@@ -11576,10 +11632,6 @@
               {
                 "RowName": "Arctic_Bat",
                 "DataTableName": "D_AutonomousSpawns"
-              },
-              {
-                "RowName": "NPC_Outpost",
-                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11753,6 +11805,10 @@
               {
                 "RowName": "SandScuttle",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11846,6 +11902,10 @@
               {
                 "RowName": "SandScuttle",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11904,6 +11964,10 @@
               {
                 "RowName": "FleshSac_Floater",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11961,6 +12025,10 @@
               },
               {
                 "RowName": "FleshSac_Floater",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
                 "DataTableName": "D_AutonomousSpawns"
               }
             ]
@@ -12146,6 +12214,10 @@
             "RelevantAutonomousSpawners": [
               {
                 "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
                 "DataTableName": "D_AutonomousSpawns"
               }
             ]
@@ -12463,6 +12535,10 @@
               {
                 "RowName": "NPC_Outpost",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -12521,6 +12597,10 @@
             "RelevantAutonomousSpawners": [
               {
                 "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
                 "DataTableName": "D_AutonomousSpawns"
               }
             ]
@@ -12630,6 +12710,14 @@
               {
                 "RowName": "Dragonfly_Nest",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -12701,6 +12789,10 @@
               },
               {
                 "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
                 "DataTableName": "D_AutonomousSpawns"
               }
             ]
@@ -12801,6 +12893,14 @@
               {
                 "RowName": "Dragonfly_Nest",
                 "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -12881,6 +12981,10 @@
               },
               {
                 "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
                 "DataTableName": "D_AutonomousSpawns"
               }
             ]
@@ -13042,7 +13146,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Conifer_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
@@ -13093,7 +13197,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Jaguar_Boss",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
@@ -13195,7 +13299,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Snow_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
@@ -13246,7 +13350,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "SnowLeopard_Alpha",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
@@ -13348,7 +13452,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Desert_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
@@ -13399,7 +13503,7 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Cougar_Alpha",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
