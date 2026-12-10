@@ -1,8 +1,8 @@
 {
   "name": "Fish and Farming Boost",
   "author": "AgentKush",
-  "version": "1.3.1",
-  "description": "v1.3.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.3.2",
+  "description": "v1.3.2: Fish_15_Var2, Fish_16_Var2 and Fish_17_Var2 can be caught again, and fish quality +50% now reaches all 70 zones (3 zones were left at 0 or the game value).",
   "fileName": "Fish_Farming_Boost",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Fish_Farming_Boost.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Fish_Farming_Boost/README.md",
@@ -1311,7 +1311,8 @@
             "(Value=\"Fish_08\")": 100,
             "(Value=\"Fish_10_Var3\")": 50,
             "(Value=\"Fish_16\")": 20,
-            "(Value=\"Fish_07_Var2\")": 100
+            "(Value=\"Fish_07_Var2\")": 100,
+            "(Value=\"Fish_16_Var2\")": 10
           },
           "ZoneFishQuality": 1.0
         },
@@ -1551,7 +1552,8 @@
             "(Value=\"Fish_12_Var2\")": 50,
             "(Value=\"Fish_13_Var2\")": 50,
             "(Value=\"Fish_15\")": 20,
-            "(Value=\"Fish_12\")": 50
+            "(Value=\"Fish_12\")": 50,
+            "(Value=\"Fish_15_Var2\")": 10
           },
           "ZoneFishQuality": 0.9000000357627869
         },
@@ -1731,7 +1733,8 @@
             "(Value=\"Fish_19_Var2\")": 200,
             "(Value=\"Fish_19_Var3\")": 200,
             "(Value=\"Fish_19_Var4\")": 200
-          }
+          },
+          "ZoneFishQuality": 0.75
         },
         {
           "Name": "PRO_Grasslands_Small_Pools",
@@ -1785,7 +1788,8 @@
             "(Value=\"Fish_18\")": 100,
             "(Value=\"Fish_05_Var3\")": 100,
             "(Value=\"Fish_13_Var3\")": 50,
-            "(Value=\"Fish_17\")": 20
+            "(Value=\"Fish_17\")": 20,
+            "(Value=\"Fish_17_Var2\")": 10
           },
           "ZoneFishQuality": 0.9000000357627869
         },
@@ -1809,7 +1813,8 @@
             "(Value=\"Fish_12_Var4\")": 100,
             "(Value=\"Fish_13_Var3\")": 50,
             "(Value=\"Fish_17\")": 20
-          }
+          },
+          "ZoneFishQuality": 0.75
         },
         {
           "Name": "PRO_GlacialCascade_Main",
@@ -1994,7 +1999,7 @@
             "(Value=\"Fish_12\")": 50,
             "(Value=\"Fish_11_Var2\")": 50
           },
-          "ZoneFishQuality": 0.0
+          "ZoneFishQuality": 0.75
         },
         {
           "Name": "ELY_Lava_Main",

@@ -1,6 +1,6 @@
 Fish_Farming_Boost_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.3.1
+Mod Version: 1.3.2
 
 Author: AgentKush
 
@@ -9,8 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Farming and fishing overhaul with 335 changes. Crops grow 2x faster, harvest yields +50%, +2 cultivations per plot, fish spawn rates doubled, fish quality +50%.
+Farming and fishing overhaul with 403 changes. Crops grow 2x faster, harvest yields +50%, +2 cultivations per plot, fish spawn rates doubled, fish quality +50%.
 
+
+Ver 1.3.2
+Fish_15_Var2, Fish_16_Var2 and Fish_17_Var2 can be caught again. The mod left them out of the only zone each one spawns in (STYX_Oasis_East, OLY_Conifer_East, PRO_Stillwater); each is back at weight 10 (2x the game's 5).
+Fish quality +50% now reaches all 70 zones. ELY_Geothermal_Main sent 0.0 (no quality) and PRO_Grasslands_Upper_Stretch and PRO_Marshlands_Small sent nothing; all three now get 0.75 (the game's 0.5 + 50%).
 
 Ver 1.3.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -29,7 +33,7 @@ Initial release, 335 changes across 4 data tables.
 
 ## Files Modified:
   Farming-D_FarmingGrowthStates (211 entries)
-  Fish-D_FishSpawnZones         (57 entries)
+  Fish-D_FishSpawnZones         (70 entries)
   Items-D_ItemRewards           (120 entries)
   Farming-D_Farmable            (2 entries)
 

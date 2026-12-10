@@ -328,9 +328,9 @@
     {
       "name": "Fish and Farming Boost",
       "author": "AgentKush",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "compatibility": "All",
-      "description": "390 changes: crops grow 2x faster across 211 growth states, harvests +50%, +2 cultivations, 57 fish spawn zones doubled, fish quality +50%.",
+      "description": "403 changes: crops grow 2x faster across 211 growth states, harvests +50%, +2 cultivations, 69 fish spawn zones doubled, fish quality +50% in all 70 zones.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Fish_Farming_Boost.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Fish_Farming_Boost/README.md",
       "files": {
