@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.6
+Mod Version: 5.6.1
 
 Author: AgentKush
 
@@ -9,7 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-2729 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+2727 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+
+Ver 5.6.1
+Removed the Fish Roll and Chilled Fish Platter kits: the game removed both foods in its
+26 November 2026 update, so the kits could no longer give anything. Restore_Kit_Research
+lists them as retired. 2727 individual item kits.
 
 Ver 5.6
 Updated for the 19 November 2026 game update. Added a kit for the new Advanced Armor

@@ -2,8 +2,8 @@
   "name": "Agents Individual Item Kits",
   "author": "AgentKush",
   "fileName": "Agents_Individual_Item_Kits",
-  "version": "5.6",
-  "description": "v5.6: Updated for the 19 November 2026 game update. Added a kit for the new Advanced Armor Stand. 2,729 individual item kits.",
+  "version": "5.6.1",
+  "description": "v5.6.1: Removed the Fish Roll and Chilled Fish Platter kits; the game removed both foods on 26 November 2026. 2,727 individual item kits.",
   "week": "All",
   "Level2": "True",
   "Rows": [
@@ -161411,66 +161411,6 @@
           }
         },
         {
-          "Name": "Agent_Single_Chilled_Fish_Platter",
-          "Meshable": {
-            "RowName": "Mesh_Meta_Item_Repair"
-          },
-          "Itemable": {
-            "RowName": "Item_Agent_Single_Chilled_Fish_Platter"
-          },
-          "Interactable": {
-            "RowName": "Item"
-          },
-          "Highlightable": {
-            "RowName": "Generic"
-          },
-          "Consumable": {
-            "RowName": "Agent_Single_Chilled_Fish_Platter"
-          },
-          "Usable": {
-            "RowName": "Consume"
-          },
-          "Decayable": {
-            "RowName": "Decay_General"
-          },
-          "Audio": {
-            "RowName": "Default"
-          },
-          "Manual_Tags": {
-            "GameplayTags": [
-              {
-                "TagName": "Item.Meta.Consumable"
-              }
-            ]
-          },
-          "Generated_Tags": {
-            "GameplayTags": [
-              {
-                "TagName": "Item.Meta.Consumable"
-              },
-              {
-                "TagName": "Traits.Meshable"
-              },
-              {
-                "TagName": "Traits.Itemable"
-              },
-              {
-                "TagName": "Traits.Interactable"
-              },
-              {
-                "TagName": "Traits.Highlightable"
-              },
-              {
-                "TagName": "Traits.Consumable"
-              },
-              {
-                "TagName": "Traits.Usable"
-              }
-            ],
-            "ParentTags": []
-          }
-        },
-        {
           "Name": "Agent_Single_Coconut_Fish_Curry",
           "Meshable": {
             "RowName": "Mesh_Meta_Item_Repair"
@@ -161846,66 +161786,6 @@
           },
           "Consumable": {
             "RowName": "Agent_Single_Fish_Paste_Lure"
-          },
-          "Usable": {
-            "RowName": "Consume"
-          },
-          "Decayable": {
-            "RowName": "Decay_General"
-          },
-          "Audio": {
-            "RowName": "Default"
-          },
-          "Manual_Tags": {
-            "GameplayTags": [
-              {
-                "TagName": "Item.Meta.Consumable"
-              }
-            ]
-          },
-          "Generated_Tags": {
-            "GameplayTags": [
-              {
-                "TagName": "Item.Meta.Consumable"
-              },
-              {
-                "TagName": "Traits.Meshable"
-              },
-              {
-                "TagName": "Traits.Itemable"
-              },
-              {
-                "TagName": "Traits.Interactable"
-              },
-              {
-                "TagName": "Traits.Highlightable"
-              },
-              {
-                "TagName": "Traits.Consumable"
-              },
-              {
-                "TagName": "Traits.Usable"
-              }
-            ],
-            "ParentTags": []
-          }
-        },
-        {
-          "Name": "Agent_Single_Fish_Roll",
-          "Meshable": {
-            "RowName": "Mesh_Meta_Item_Repair"
-          },
-          "Itemable": {
-            "RowName": "Item_Agent_Single_Fish_Roll"
-          },
-          "Interactable": {
-            "RowName": "Item"
-          },
-          "Highlightable": {
-            "RowName": "Generic"
-          },
-          "Consumable": {
-            "RowName": "Agent_Single_Fish_Roll"
           },
           "Usable": {
             "RowName": "Consume"
@@ -185276,14 +185156,6 @@
           "Weight": 500
         },
         {
-          "Name": "Item_Agent_Single_Chilled_Fish_Platter",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Chilled_Fish_Platter-DisplayName\", \"Chilled Fish Platter Kit\")",
-          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Consumeables/T_ITEM_Fish_ChilledPlatter.T_ITEM_Fish_ChilledPlatter",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Chilled_Fish_Platter-Description\", \"Kit item contains 1x Chilled Fish Platter\")",
-          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Chilled_Fish_Platter-FlavorText\", \"Individual item kit\")",
-          "Weight": 500
-        },
-        {
           "Name": "Item_Agent_Single_Coconut_Fish_Curry",
           "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Coconut_Fish_Curry-DisplayName\", \"Coconut Fish Curry Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Consumeables/T_ITEM_Fish_CoconutCurry.T_ITEM_Fish_CoconutCurry",
@@ -185337,14 +185209,6 @@
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Fishing/T_ITEM_Fish_Paste_Lure.T_ITEM_Fish_Paste_Lure",
           "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fish_Paste_Lure-Description\", \"Kit item contains 1x Fish Paste Lure\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fish_Paste_Lure-FlavorText\", \"Individual item kit\")",
-          "Weight": 500
-        },
-        {
-          "Name": "Item_Agent_Single_Fish_Roll",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fish_Roll-DisplayName\", \"Fish Roll Kit\")",
-          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Consumeables/T_ITEM_Fish_SausageRoll.T_ITEM_Fish_SausageRoll",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fish_Roll-Description\", \"Kit item contains 1x Fish Roll\")",
-          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fish_Roll-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
@@ -201733,12 +201597,6 @@
           }
         },
         {
-          "Name": "Agent_Single_Chilled_Fish_Platter",
-          "ItemStaticData": {
-            "RowName": "Agent_Single_Chilled_Fish_Platter"
-          }
-        },
-        {
           "Name": "Agent_Single_Coconut_Fish_Curry",
           "ItemStaticData": {
             "RowName": "Agent_Single_Coconut_Fish_Curry"
@@ -201778,12 +201636,6 @@
           "Name": "Agent_Single_Fish_Paste_Lure",
           "ItemStaticData": {
             "RowName": "Agent_Single_Fish_Paste_Lure"
-          }
-        },
-        {
-          "Name": "Agent_Single_Fish_Roll",
-          "ItemStaticData": {
-            "RowName": "Agent_Single_Fish_Roll"
           }
         },
         {
@@ -234252,18 +234104,6 @@
           ]
         },
         {
-          "Name": "Agent_Single_Chilled_Fish_Platter",
-          "Modifier": {
-            "ModifierLifetime": 0
-          },
-          "Byproducts": [
-            {
-              "RowName": "Chilled_Fish_Platter",
-              "DataTableName": "D_ItemTemplate"
-            }
-          ]
-        },
-        {
           "Name": "Agent_Single_Coconut_Fish_Curry",
           "Modifier": {
             "ModifierLifetime": 0
@@ -234343,18 +234183,6 @@
           "Byproducts": [
             {
               "RowName": "Fish_Paste_Lure",
-              "DataTableName": "D_ItemTemplate"
-            }
-          ]
-        },
-        {
-          "Name": "Agent_Single_Fish_Roll",
-          "Modifier": {
-            "ModifierLifetime": 0
-          },
-          "Byproducts": [
-            {
-              "RowName": "Fish_Roll",
               "DataTableName": "D_ItemTemplate"
             }
           ]
@@ -283171,24 +282999,6 @@
           }
         },
         {
-          "Name": "Talent_Agent_Single_Chilled_Fish_Platter",
-          "ExtraData": {
-            "RowName": "Meta_Agent_Single_Chilled_Fish_Platter",
-            "DataTableName": "D_WorkshopItems"
-          },
-          "TalentTree": {
-            "RowName": "Workshop_AgentKits"
-          },
-          "Position": {
-            "X": 35200,
-            "Y": 1150
-          },
-          "Size": {
-            "X": 250,
-            "Y": 250
-          }
-        },
-        {
           "Name": "Talent_Agent_Single_Coconut_Fish_Curry",
           "ExtraData": {
             "RowName": "Meta_Agent_Single_Coconut_Fish_Curry",
@@ -283307,24 +283117,6 @@
           },
           "Position": {
             "X": 87400,
-            "Y": 1450
-          },
-          "Size": {
-            "X": 250,
-            "Y": 250
-          }
-        },
-        {
-          "Name": "Talent_Agent_Single_Fish_Roll",
-          "ExtraData": {
-            "RowName": "Meta_Agent_Single_Fish_Roll",
-            "DataTableName": "D_WorkshopItems"
-          },
-          "TalentTree": {
-            "RowName": "Workshop_AgentKits"
-          },
-          "Position": {
-            "X": 35500,
             "Y": 1450
           },
           "Size": {
@@ -348438,30 +348230,6 @@
           ]
         },
         {
-          "Name": "Meta_Agent_Single_Chilled_Fish_Platter",
-          "Item": {
-            "RowName": "Agent_Single_Chilled_Fish_Platter"
-          },
-          "ResearchCost": [
-            {
-              "Meta": {
-                "RowName": "Credits",
-                "DataTableName": "D_MetaCurrency"
-              },
-              "Amount": 10
-            }
-          ],
-          "ReplicationCost": [
-            {
-              "Meta": {
-                "RowName": "Credits",
-                "DataTableName": "D_MetaCurrency"
-              },
-              "Amount": 5
-            }
-          ]
-        },
-        {
           "Name": "Meta_Agent_Single_Coconut_Fish_Curry",
           "Item": {
             "RowName": "Agent_Single_Coconut_Fish_Curry"
@@ -348626,30 +348394,6 @@
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 20
-            }
-          ]
-        },
-        {
-          "Name": "Meta_Agent_Single_Fish_Roll",
-          "Item": {
-            "RowName": "Agent_Single_Fish_Roll"
-          },
-          "ResearchCost": [
-            {
-              "Meta": {
-                "RowName": "Credits",
-                "DataTableName": "D_MetaCurrency"
-              },
-              "Amount": 10
-            }
-          ],
-          "ReplicationCost": [
-            {
-              "Meta": {
-                "RowName": "Credits",
-                "DataTableName": "D_MetaCurrency"
-              },
-              "Amount": 5
             }
           ]
         },
