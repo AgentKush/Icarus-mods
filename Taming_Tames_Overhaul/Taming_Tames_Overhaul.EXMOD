@@ -1,8 +1,8 @@
 {
   "name": "Taming & Tames Overhaul",
   "author": "AgentKush",
-  "version": "1.1.1",
-  "description": "v1.1.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.2",
+  "description": "v1.2: Adds the 6 missing tames (Bear Cub, Bunny, Fox, Lizard, Tortoise, Kiwi) and fills missed rules on 16 old ones; all 35 now get every rule.",
   "fileName": "Taming_Tames_Overhaul",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Taming_Tames_Overhaul.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Taming_Tames_Overhaul/README.md",
@@ -43,40 +43,51 @@
         {
           "Name": "Forest_Wolf",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Snow_Wolf",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Desert_Wolf",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Blueback",
           "TameDurationInSeconds": 300,
-          "GestationPeriodSeconds": 1500
+          "GestationPeriodSeconds": 1500,
+          "PercentChanceToSpawnJuvenile": 66,
+          "DesiredNutritionPercentage": 25
         },
         {
           "Name": "Blueback_Lava",
-          "TameDurationInSeconds": 300
+          "TameDurationInSeconds": 300,
+          "GestationPeriodSeconds": 750,
+          "PercentChanceToSpawnJuvenile": 66,
+          "DesiredNutritionPercentage": 25
         },
         {
           "Name": "Wild_Boar",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Dog",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Cat",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
@@ -120,6 +131,7 @@
           "Name": "WoolyZebra",
           "TameDurationInSeconds": 300,
           "GestationPeriodSeconds": 1000,
+          "PercentChanceToSpawnJuvenile": 66,
           "DesiredNutritionPercentage": 12
         },
         {
@@ -133,19 +145,22 @@
           "Name": "Raptor_Desert",
           "TameDurationInSeconds": 600,
           "GestationPeriodSeconds": 1000,
-          "PercentChanceToSpawnJuvenile": 20
+          "PercentChanceToSpawnJuvenile": 20,
+          "DesiredNutritionPercentage": 25
         },
         {
           "Name": "Raptor_Geothermal",
           "TameDurationInSeconds": 600,
           "GestationPeriodSeconds": 1000,
-          "PercentChanceToSpawnJuvenile": 20
+          "PercentChanceToSpawnJuvenile": 20,
+          "DesiredNutritionPercentage": 25
         },
         {
           "Name": "Chew",
           "TameDurationInSeconds": 400,
           "GestationPeriodSeconds": 1500,
-          "PercentChanceToSpawnJuvenile": 30
+          "PercentChanceToSpawnJuvenile": 30,
+          "DesiredNutritionPercentage": 25
         },
         {
           "Name": "Slinker",
@@ -157,16 +172,19 @@
         {
           "Name": "Orka",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Storca",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
           "Name": "Tundra_Monkey",
           "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
           "DesiredNutritionPercentage": 12
         },
         {
@@ -179,7 +197,46 @@
         {
           "Name": "Piglet",
           "TameDurationInSeconds": 600,
-          "PercentChanceToSpawnJuvenile": 20
+          "GestationPeriodSeconds": 750,
+          "PercentChanceToSpawnJuvenile": 20,
+          "DesiredNutritionPercentage": 25
+        },
+        {
+          "Name": "Bear_Cub",
+          "TameDurationInSeconds": 300,
+          "GestationPeriodSeconds": 750,
+          "PercentChanceToSpawnJuvenile": 100,
+          "DesiredNutritionPercentage": 12
+        },
+        {
+          "Name": "Kiwi",
+          "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
+          "DesiredNutritionPercentage": 12
+        },
+        {
+          "Name": "Bunny",
+          "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
+          "DesiredNutritionPercentage": 12
+        },
+        {
+          "Name": "Tortoise",
+          "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
+          "DesiredNutritionPercentage": 12
+        },
+        {
+          "Name": "Fox",
+          "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
+          "DesiredNutritionPercentage": 12
+        },
+        {
+          "Name": "Lizard",
+          "TameDurationInSeconds": 200,
+          "GestationPeriodSeconds": 750,
+          "DesiredNutritionPercentage": 12
         }
       ]
     },
