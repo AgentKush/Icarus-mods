@@ -123,7 +123,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 
 | Mod | Ver | Description |
 |-----|:---:|-------------|
-| [🩹 Modular Affliction Adjuster](Modular_Affliction_Adjuster) | `2.0.1` | 110 afflictions reduced ~50% penalties · +50% escalation time · -50% damage over time |
+| [🩹 Modular Affliction Adjuster](Modular_Affliction_Adjuster) | `2.1.0` | 127 afflictions reduced ~50% penalties · +50% escalation time · -50% damage over time |
 | [💊 Modular Buff Enhancer](Modular_Buff_Enhancer) | `1.1.1` | 83 core buffs + 156 food buffs all boosted ~50% — stacks with talent bonuses |
 | [🏃 Easier Corpse Runs](Easier_Corpse_Runs) | `1.0` | Much stronger Death Run boost after a solo respawn — +30% speed, sprinting costs 50% less stamina, -50% threat while sneaking on the run back to your body |
 | [🍳 Culinex Food Boost Fix](Culinex_Food_Boost_Fix) | `2.10` | Fixes Chef's Backpack 25% food boost on all 219 foods/drinks/tonics · Adds chicken butchery recipe |

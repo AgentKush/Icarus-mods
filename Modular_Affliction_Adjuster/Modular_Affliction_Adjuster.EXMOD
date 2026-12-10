@@ -1,8 +1,8 @@
 {
   "name": "Modular Affliction Adjuster",
   "author": "AgentKush",
-  "version": "2.0.1",
-  "description": "v2.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "2.1.0",
+  "description": "v2.1.0: Weather exposure now halves cold, heat, water, oxygen, food, spoil, clog and sprint effects instead of removing or flattening them; wound health regen and 3 other penalties are now true halves; 17 more afflictions halved (127 rows).",
   "fileName": "Modular_Affliction_Adjuster",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Modular_Affliction_Adjuster.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Modular_Affliction_Adjuster/README.md",
@@ -41,6 +41,10 @@
             "Damage": {
               "BaseValue": 4,
               "Deviation": 0.5
+            },
+            "DifficultyScaling": {
+              "BaseValue": 0.33,
+              "Deviation": 0
             }
           },
           "GrantedStats": {
@@ -53,7 +57,7 @@
           "Name": "Wound",
           "EscalationTime": 300,
           "GrantedStats": {
-            "(Value=\"BaseHealthRegen_+%\")": -50,
+            "(Value=\"BaseHealthRegen_+%\")": -40,
             "(Value=\"IsWounded_?\")": 1
           }
         },
@@ -63,7 +67,7 @@
           "GrantedStats": {
             "(Value=\"BaseMaximumHealth_+%\")": -12,
             "(Value=\"BaseMaximumStamina_+%\")": -12,
-            "(Value=\"BaseHealthRegen_+%\")": -70
+            "(Value=\"BaseHealthRegen_+%\")": -48
           }
         },
         {
@@ -71,7 +75,7 @@
           "GrantedStats": {
             "(Value=\"BaseMaximumHealth_+%\")": -25,
             "(Value=\"BaseMaximumStamina_+%\")": -12,
-            "(Value=\"BaseHealthRegen_+%\")": -50,
+            "(Value=\"BaseHealthRegen_+%\")": -40,
             "(Value=\"BaseExperience_+%\")": -2
           }
         },
@@ -81,7 +85,7 @@
             "(Value=\"BaseMaximumHealth_+%\")": -12,
             "(Value=\"BaseMaximumStamina_+%\")": -12,
             "(Value=\"BaseWaterConsumption_+%\")": 5,
-            "(Value=\"BaseHealthRegen_+%\")": -70,
+            "(Value=\"BaseHealthRegen_+%\")": -48,
             "(Value=\"BaseExperience_+%\")": -2
           }
         },
@@ -335,6 +339,10 @@
             "Damage": {
               "BaseValue": 4,
               "Deviation": 0.5
+            },
+            "DifficultyScaling": {
+              "BaseValue": 0.33,
+              "Deviation": 0
             }
           }
         },
@@ -492,7 +500,7 @@
         {
           "Name": "Komodo_Bite",
           "GrantedStats": {
-            "(Value=\"BaseFoodModifierDuration_+%\")": -50,
+            "(Value=\"BaseFoodModifierDuration_+%\")": -40,
             "(Value=\"BasePoisonModifierDuration_+%\")": 50
           }
         },
@@ -501,14 +509,14 @@
           "GrantedStats": {
             "(Value=\"BaseMovementSpeed_+%\")": -30,
             "(Value=\"BaseStaminaActionCost_+%\")": 125,
-            "(Value=\"BaseStaminaRegen_+%\")": -50,
+            "(Value=\"BaseStaminaRegen_+%\")": -48,
             "(Value=\"BaseMeleeDamageResistance_+%\")": -12
           }
         },
         {
           "Name": "LavaSlug_Burn",
           "GrantedStats": {
-            "(Value=\"BaseMovementSpeed_+%\")": -40
+            "(Value=\"BaseMovementSpeed_+%\")": -38
           }
         },
         {
@@ -714,7 +722,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseFoodConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5
           }
         },
         {
@@ -729,7 +737,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseFoodConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -15
           }
         },
         {
@@ -744,7 +752,8 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseFoodConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 12,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -600
           }
         },
         {
@@ -759,7 +768,9 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseFoodConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -10,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 8,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -400
           }
         },
         {
@@ -774,7 +785,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5
           }
         },
         {
@@ -789,7 +800,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -15
           }
         },
         {
@@ -804,7 +815,8 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 8,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -400
           }
         },
         {
@@ -834,7 +846,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseWaterConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5
           }
         },
         {
@@ -849,7 +861,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseWaterConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -15
           }
         },
         {
@@ -864,7 +876,8 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseWaterConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": -12,
+            "(Value=\"BaseInternalTemperatureModification_+\")": 600
           }
         },
         {
@@ -879,7 +892,9 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 4,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -200
           }
         },
         {
@@ -909,7 +924,8 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 8,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -400
           }
         },
         {
@@ -924,7 +940,7 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -15
           }
         },
         {
@@ -939,7 +955,8 @@
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
             "(Value=\"BaseOxygenConsumption_+%\")": 50,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -10,
+            "(Value=\"BaseInventorySpoilRate_+%\")": 40
           }
         },
         {
@@ -953,7 +970,10 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -10,
+            "(Value=\"BaseWaterConsumption_+%\")": 50,
+            "(Value=\"BaseOxygenConsumption_+%\")": 20,
+            "(Value=\"BaseProcessorResourceClog_%\")": 40
           }
         },
         {
@@ -967,7 +987,10 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5,
+            "(Value=\"BaseWaterConsumption_+%\")": 50,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 4,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -200
           }
         },
         {
@@ -981,7 +1004,10 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -5,
+            "(Value=\"BaseWaterConsumption_+%\")": 50,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 4,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -200
           }
         },
         {
@@ -995,7 +1021,9 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseWaterConsumption_+%\")": 50,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": -8,
+            "(Value=\"BaseInternalTemperatureModification_+\")": 400
           }
         },
         {
@@ -1009,7 +1037,9 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseWaterConsumption_+%\")": 50,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": -12,
+            "(Value=\"BaseInternalTemperatureModification_+\")": 600
           }
         },
         {
@@ -1023,7 +1053,12 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -10,
+            "(Value=\"BaseFoodConsumption_+%\")": 50,
+            "(Value=\"BaseOxygenConsumption_+%\")": 20,
+            "(Value=\"BaseProcessorResourceClog_%\")": 40,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 8,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -400
           }
         },
         {
@@ -1037,7 +1072,10 @@
           "GrantedStats": {
             "(Value=\"BaseStaminaActionCost_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": -25,
-            "(Value=\"BaseSprintSpeed_+%\")": -10
+            "(Value=\"BaseSprintSpeed_+%\")": -15,
+            "(Value=\"BaseOxygenConsumption_+%\")": 50,
+            "(Value=\"BaseCooldownDegreePerMinute_+\")": 12,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -600
           }
         },
         {
@@ -1087,7 +1125,7 @@
           "Name": "ExoticDebuff_T2_Wound",
           "EscalationTime": 90,
           "GrantedStats": {
-            "(Value=\"BaseHealthRegen_+%\")": -50
+            "(Value=\"BaseHealthRegen_+%\")": -40
           }
         },
         {
@@ -1118,7 +1156,7 @@
           "Name": "ExoticDebuff_T3_DeepWound",
           "GrantedStats": {
             "(Value=\"BaseMaximumHealth_+%\")": -12,
-            "(Value=\"BaseHealthRegen_+%\")": -70
+            "(Value=\"BaseHealthRegen_+%\")": -48
           }
         },
         {
@@ -1183,6 +1221,179 @@
           "GrantedStats": {
             "(Value=\"BaseWaterConsumption_+%\")": 50,
             "(Value=\"BaseFoodConsumption_+%\")": 25
+          }
+        },
+        {
+          "Name": "Wound_NoEscalation",
+          "GrantedStats": {
+            "(Value=\"BaseHealthRegen_+%\")": -40,
+            "(Value=\"IsWounded_?\")": 1
+          }
+        },
+        {
+          "Name": "DeepWound_NoEscalation",
+          "GrantedStats": {
+            "(Value=\"BaseMaximumHealth_+%\")": -12,
+            "(Value=\"BaseMaximumStamina_+%\")": -12,
+            "(Value=\"BaseHealthRegen_+%\")": -48
+          }
+        },
+        {
+          "Name": "Frostnip_Escalated",
+          "GrantedStats": {
+            "(Value=\"BaseMovementSpeed_+%\")": -12,
+            "(Value=\"BaseStaminaRegen_+%\")": -15,
+            "(Value=\"BaseWaterConsumption_+%\")": 5,
+            "(Value=\"BaseSprintSpeed_+%\")": -45
+          }
+        },
+        {
+          "Name": "RadiationPoisoning_1",
+          "GrantedStats": {
+            "(Value=\"BaseMaximumHealth_+%\")": -10,
+            "(Value=\"BaseMaximumStamina_+%\")": -10
+          }
+        },
+        {
+          "Name": "RadiationPoisoning_2",
+          "GrantedStats": {
+            "(Value=\"BaseMaximumHealth_+%\")": -25,
+            "(Value=\"BaseMaximumStamina_+%\")": -25
+          }
+        },
+        {
+          "Name": "RadiationPoisoning_3",
+          "GrantedStats": {
+            "(Value=\"BaseMaximumHealth_+%\")": -40,
+            "(Value=\"BaseMaximumStamina_+%\")": -40
+          }
+        },
+        {
+          "Name": "SwampWater_Parasite",
+          "EscalationTime": 90,
+          "GrantedStats": {
+            "(Value=\"BaseSprintSpeed_+%\")": -10,
+            "(Value=\"BaseAttackSpeed_+%\")": -8
+          }
+        },
+        {
+          "Name": "Poison_Hammerhead",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 7.5,
+              "Deviation": 2.5
+            }
+          }
+        },
+        {
+          "Name": "Poison_Ape_Gas",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 10,
+              "Deviation": 2.5
+            }
+          },
+          "GrantedStats": {
+            "(Value=\"BaseMovementSpeed_+%\")": -10,
+            "(Value=\"BaseReloadSpeed_+%\")": -10,
+            "(Value=\"BaseRifleReloadSpeed_+%\")": -10,
+            "(Value=\"BaseMovementSpeedInShallowWater_+%\")": -15,
+            "(Value=\"BaseOxygenConsumption_+%\")": 25
+          }
+        },
+        {
+          "Name": "Poison_Ape_Gas_Stackable",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 2.5,
+              "Deviation": 1
+            }
+          },
+          "GrantedStats": {
+            "(Value=\"BaseMovementSpeed_+%\")": -10,
+            "(Value=\"BaseReloadSpeed_+%\")": -10,
+            "(Value=\"BaseRifleReloadSpeed_+%\")": -10,
+            "(Value=\"BaseMovementSpeedInShallowWater_+%\")": -15,
+            "(Value=\"BaseOxygenConsumption_+%\")": 25
+          }
+        },
+        {
+          "Name": "Landshark_Spit",
+          "GrantedStats": {
+            "(Value=\"BaseMovementSpeed_+%\")": -2,
+            "(Value=\"BaseMeleeDamageResistance_%\")": -2,
+            "(Value=\"BaseProjectileDamageResistance_%\")": -2,
+            "(Value=\"BaseStaminaActionCost_+%\")": 8
+          }
+        },
+        {
+          "Name": "RoachTentacleDebuff",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 5,
+              "Deviation": 1
+            }
+          },
+          "GrantedStats": {
+            "(Value=\"BaseMovementSpeed_+%\")": -45,
+            "(Value=\"BaseAttackSpeed_+%\")": -38,
+            "(Value=\"BaseMeleeDamage_+%\")": -25
+          }
+        },
+        {
+          "Name": "IceMammoth_Trap",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 0.5,
+              "Deviation": 0
+            }
+          },
+          "GrantedStats": {
+            "(Value=\"BaseMaximumStamina_+%\")": -25,
+            "(Value=\"BaseStaminaRegen_+%\")": -25,
+            "(Value=\"BaseFoodConsumption_+%\")": 15,
+            "(Value=\"BaseWaterConsumption_+%\")": -10,
+            "(Value=\"BaseMovementSpeed_+%\")": -5
+          }
+        },
+        {
+          "Name": "DamageOverTime_Acid",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 12.5,
+              "Deviation": 0
+            }
+          }
+        },
+        {
+          "Name": "Corrosive_DOT",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 5,
+              "Deviation": 1.5
+            },
+            "CorrosionAmount": {
+              "BaseValue": 15,
+              "Deviation": 2.5
+            }
+          }
+        },
+        {
+          "Name": "Molotov_DOT",
+          "ModifierVariables": {
+            "Damage": {
+              "BaseValue": 5,
+              "Deviation": 1
+            }
+          },
+          "GrantedStats": {
+            "(Value=\"BaseWaterConsumption_+%\")": 50
+          }
+        },
+        {
+          "Name": "ExoticDebuff_T3_ReapplyDebuffs",
+          "GrantedStats": {
+            "(Value=\"BaseOxygenConsumption_+%\")": 20
           }
         }
       ]

@@ -340,9 +340,9 @@
     {
       "name": "Modular Affliction Adjuster",
       "author": "AgentKush",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "compatibility": "All",
-      "description": "Comprehensive affliction adjustment - reduces stat penalties by ~50%, extends escalation times by ~50%, and reduces damage over time by ~50%. Covers all 80+ player afflictions.",
+      "description": "Comprehensive affliction adjustment - reduces stat penalties by ~50%, extends escalation times by ~50%, and reduces damage over time by ~50%. Covers 127 player afflictions (biome atmospheres not included).",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Modular_Affliction_Adjuster.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Modular_Affliction_Adjuster/README.md",
       "files": {
