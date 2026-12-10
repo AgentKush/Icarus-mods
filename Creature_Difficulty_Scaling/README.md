@@ -2,7 +2,7 @@
 
 # Creature Difficulty Scaling
 
-[![Version](https://img.shields.io/badge/v2.4.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.4.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -166,6 +166,9 @@ New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, 
 
 ## Changelog
 
+
+### v2.4.2 (2026-12-10)
+- The scaling replaced each creature's whole stat list and dropped game stats it does not scale. It now keeps them: the +1000 carry weight the game gave dogs and cats (Dog, Dog_C, Tame_Cat), the laser weakness of Mange Wolves and the Irradiated Abomination, the poison resistance of irradiated creatures, the Flying Tank's fire and the Flightless Tank's projectile resistance, and the Lava Hunter's target distance.
 
 ### v2.4.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

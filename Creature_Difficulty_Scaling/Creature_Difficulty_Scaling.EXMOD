@@ -1,8 +1,8 @@
 {
   "name": "Creature Difficulty Scaling",
   "author": "AgentKush",
-  "version": "2.4.1",
-  "description": "v2.4.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "2.4.2",
+  "description": "v2.4.2: Keeps the game stats the scaling used to drop: dog and cat carry weight, creature resistances and the Lava Hunter target distance.",
   "fileName": "Creature_Difficulty_Scaling",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Creature_Difficulty_Scaling.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Creature_Difficulty_Scaling/README.md",
@@ -1470,7 +1470,8 @@
             "(Value=\"BaseMeleeDamage_+%\")": 50,
             "(Value=\"BasePhysicalDamageResistance_%\")": 15,
             "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
+            "(Value=\"BaseHealthRegen_+%\")": 50,
+            "(Value=\"BaseGOAPMotivationAnchoredTargetDistance_+\")": 25000
           }
         },
         {
@@ -2260,7 +2261,8 @@
             "(Value=\"BaseMaximumHealth_+%\")": 50,
             "(Value=\"BaseMeleeDamage_+%\")": 30,
             "(Value=\"BaseMovementSpeed_+%\")": 5,
-            "(Value=\"BaseHealthRegen_+%\")": 25
+            "(Value=\"BaseHealthRegen_+%\")": 25,
+            "(Value=\"BaseLaserDamageResistance_%\")": -100
           }
         },
         {
@@ -2292,7 +2294,8 @@
             "(Value=\"BaseMeleeDamage_+%\")": 50,
             "(Value=\"BasePhysicalDamageResistance_%\")": 15,
             "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
+            "(Value=\"BaseHealthRegen_+%\")": 50,
+            "(Value=\"BaseLaserDamageResistance_%\")": -100
           }
         },
         {
@@ -3283,7 +3286,8 @@
             "(Value=\"BaseMaximumHealth_+%\")": 100,
             "(Value=\"BaseMeleeDamage_+%\")": 50,
             "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
+            "(Value=\"BaseHealthRegen_+%\")": 50,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100
           }
         },
         {
@@ -3806,7 +3810,8 @@
             "(Value=\"BaseMeleeDamage_+%\")": 50,
             "(Value=\"BasePhysicalDamageResistance_%\")": 15,
             "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
+            "(Value=\"BaseHealthRegen_+%\")": 50,
+            "(Value=\"BaseFireDamageResistance_%\")": 100
           }
         },
         {
@@ -3840,7 +3845,8 @@
             "(Value=\"BaseMeleeDamage_+%\")": 50,
             "(Value=\"BasePhysicalDamageResistance_%\")": 15,
             "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
+            "(Value=\"BaseHealthRegen_+%\")": 50,
+            "(Value=\"BaseProjectileDamageResistance_%\")": 25
           }
         },
         {
@@ -3964,7 +3970,9 @@
             "(Value=\"BaseMaximumHealth_+%\")": 75,
             "(Value=\"BaseMeleeDamage_+%\")": 40,
             "(Value=\"BasePhysicalDamageResistance_%\")": 20,
-            "(Value=\"BaseHealthRegen_+%\")": 30
+            "(Value=\"BaseHealthRegen_+%\")": 30,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100,
+            "(Value=\"BaseLaserDamageResistance_%\")": -50
           }
         },
         {
@@ -4060,7 +4068,8 @@
             "(Value=\"BaseMaximumHealth_+%\")": 50,
             "(Value=\"BaseMeleeDamage_+%\")": 30,
             "(Value=\"BaseMovementSpeed_+%\")": 5,
-            "(Value=\"BaseHealthRegen_+%\")": 25
+            "(Value=\"BaseHealthRegen_+%\")": 25,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100
           }
         },
         {
@@ -4313,7 +4322,8 @@
             "(Value=\"BaseMaximumStomachFullness_+\")": 2,
             "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
             "(Value=\"BaseFallDamageResistance_%\")": 40,
-            "(Value=\"BaseMovementSpeed_+\")": 150
+            "(Value=\"BaseMovementSpeed_+\")": 150,
+            "(Value=\"BaseWeightCapacity_+\")": 1000
           }
         },
         {
@@ -4350,7 +4360,8 @@
             "(Value=\"BaseMaximumStomachFullness_+\")": 2,
             "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
             "(Value=\"BaseFallDamageResistance_%\")": 40,
-            "(Value=\"BaseMovementSpeed_+\")": 100
+            "(Value=\"BaseMovementSpeed_+\")": 100,
+            "(Value=\"BaseWeightCapacity_+\")": 1000
           }
         },
         {
@@ -5697,7 +5708,8 @@
             "(Value=\"BaseMovementSpeed_+\")": 50,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 120,
-            "(Value=\"BaseHealthRegen_+%\")": 100
+            "(Value=\"BaseHealthRegen_+%\")": 100,
+            "(Value=\"BaseWeightCapacity_+\")": 1000
           }
         },
         {

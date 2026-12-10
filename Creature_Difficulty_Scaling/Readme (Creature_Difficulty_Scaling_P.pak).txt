@@ -1,6 +1,6 @@
 Creature_Difficulty_Scaling_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.4.1
+Mod Version: 2.4.2
 
 Author: AgentKush
 
@@ -11,6 +11,13 @@ Mod Type: EXMOD
 ## Description:
 Dynamic creature level scaling for level 500 cap. Scales all spawn zones up to level 500, buffs creature stats by tier, and adds player-level-based scaling rules. v2.2: Significant tame and mount HP/damage/resistance buffs so pets can stand up to high-level hostile creatures. Full DLC coverage (New Frontiers, Styx, Dread). Compatible with JimK72 Level Cap 500 mod.
 
+
+Ver 2.4.2
+The scaling replaced each creature's whole stat list and dropped game stats it does not
+scale. It now keeps them: the +1000 carry weight the game gave dogs and cats (Dog,
+Dog_C, Tame_Cat), the laser weakness of Mange Wolves and the Irradiated Abomination, the
+poison resistance of irradiated creatures, the Flying Tank's fire and the Flightless
+Tank's projectile resistance, and the Lava Hunter's target distance.
 
 Ver 2.4.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
