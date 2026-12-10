@@ -1,8 +1,8 @@
 {
   "name": "Modular Buff Enhancer",
   "author": "AgentKush",
-  "version": "1.1.1",
-  "description": "v1.1.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.2.0",
+  "description": "v1.2.0: Food buffs keep the game's max health and max stamina bonus again (20 foods), and 17 more buffs are boosted (banana and fish dishes, Mixed Berries, Vitamins, Poultice Bandage). Buff durations stay at the game values.",
   "fileName": "Modular_Buff_Enhancer",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Modular_Buff_Enhancer.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Modular_Buff_Enhancer/README.md",
@@ -312,6 +312,7 @@
           "Name": "Vodka",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 15,
             "(Value=\"BaseWaterConsumption_+%\")": 10,
@@ -323,6 +324,7 @@
           "Name": "Tequila",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 75,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseMeleeDamageResistance_%\")": 15,
             "(Value=\"BaseWaterConsumption_+%\")": 10,
@@ -334,6 +336,7 @@
           "Name": "Truffle_Vodka",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 15,
             "(Value=\"BaseWaterConsumption_+%\")": 10,
@@ -347,6 +350,7 @@
           "Name": "PricklyPear_Margarita",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 75,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseMeleeDamageResistance_%\")": 15,
             "(Value=\"BaseWaterConsumption_+%\")": 10,
@@ -716,8 +720,9 @@
           "Name": "Cooked_Agave",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseExplosiveDamage_+%\")": 8,
-            "(Value=\"BaseFoodConsumption_+%\")": -15
+            "(Value=\"BaseMaximumHealth_+\")": 75,
+            "(Value=\"BaseFoodConsumption_+%\")": -15,
+            "(Value=\"BaseExplosiveDamage_+%\")": 8
           }
         },
         {
@@ -748,9 +753,10 @@
           "Name": "Cooked_Garlic",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 75,
+            "(Value=\"BaseHealthRegen_+%\")": 22,
             "(Value=\"BaseAnimalThreatModifier_+%\")": 8,
-            "(Value=\"BaseFoodConsumption_+%\")": -15,
-            "(Value=\"BaseHealthRegen_+%\")": 22
+            "(Value=\"BaseFoodConsumption_+%\")": -15
           }
         },
         {
@@ -773,9 +779,10 @@
           "Name": "Cooked_Onion",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 8,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
             "(Value=\"BaseFoodConsumption_+%\")": -15,
-            "(Value=\"BaseForagingHarvestingRewards_+%\")": 8
+            "(Value=\"BaseForagingHarvestingRewards_+%\")": 8,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 8
           }
         },
         {
@@ -790,6 +797,7 @@
           "Name": "Cooked_PricklyPear",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 75,
             "(Value=\"BaseChanceToReturnDamage_%\")": 15,
             "(Value=\"BaseDamageReturned_%\")": 22,
             "(Value=\"BaseFoodConsumption_+%\")": -15
@@ -839,6 +847,7 @@
           "Name": "Cooked_Truffle",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
             "(Value=\"BaseAnimalThreatModifier_+%\")": -8,
             "(Value=\"BaseFoodConsumption_+%\")": -15,
             "(Value=\"GrantedAuraTamingSpeed_?\")": 1
@@ -1090,8 +1099,9 @@
           "Name": "Smoked_Garlic",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
             "(Value=\"BaseHealthRegen_+%\")": 38,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 30,
             "(Value=\"BaseWaterConsumption_+%\")": 15
           }
@@ -1531,8 +1541,9 @@
           "Name": "Garlic_Bread",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 75,
             "(Value=\"BaseHealthRegen_+%\")": 52,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 30,
             "(Value=\"BaseFoodConsumption_+%\")": -15
           }
@@ -1552,8 +1563,10 @@
           "Name": "Garlic_Pizza",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
             "(Value=\"BaseHealthRegen_+%\")": 52,
+            "(Value=\"BaseMaximumStamina_+\")": 75,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 30,
             "(Value=\"BaseFoodConsumption_+%\")": -15
           }
@@ -1692,6 +1705,8 @@
           "Name": "Pumpkin_Pie",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 150,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseExposureResistance_+%\")": 15
           }
@@ -1826,6 +1841,7 @@
           "Name": "PricklyPear_Jelly",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 75,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseSharedExperience_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 15,
@@ -1837,8 +1853,9 @@
           "Name": "Garlic_Butter",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 22
+            "(Value=\"BaseMaximumHealth_+\")": 75,
+            "(Value=\"BaseHealthRegen_+%\")": 22,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 8
           }
         },
         {
@@ -1933,6 +1950,7 @@
           "Name": "Glazed_Carrots",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 75,
             "(Value=\"BaseExplosiveDamage_+%\")": 8,
             "(Value=\"BaseProjectileDamage_+%\")": 8
           }
@@ -2016,8 +2034,9 @@
           "Name": "Truffle_Focaccia",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
             "(Value=\"BaseHealthRegen_+%\")": 52,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 15,
             "(Value=\"BaseFoodConsumption_+%\")": -15,
             "(Value=\"BaseSharedExperience_+%\")": 15
@@ -2027,8 +2046,9 @@
           "Name": "Truffle_Fries",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
             "(Value=\"BaseHealthRegen_+%\")": 52,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 15,
             "(Value=\"BaseFoodConsumption_+%\")": -15,
             "(Value=\"BaseSharedExperience_+%\")": 15,
@@ -2039,8 +2059,9 @@
           "Name": "Truffle_Pasta",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
-            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
+            "(Value=\"BaseMaximumHealth_+\")": 188,
             "(Value=\"BaseHealthRegen_+%\")": 52,
+            "(Value=\"BaseAnimalThreatModifier_+%\")": 15,
             "(Value=\"BaseExperience_+%\")": 15,
             "(Value=\"BaseFoodConsumption_+%\")": -15,
             "(Value=\"BaseSharedExperience_+%\")": 15,
@@ -2082,6 +2103,7 @@
           "Name": "Agave_Syrup",
           "GrantedStats": {
             "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 75,
             "(Value=\"BaseExplosiveDamage_+%\")": 8
           }
         },
@@ -2111,6 +2133,175 @@
             "(Value=\"BaseHealthRegen_+%\")": 15,
             "(Value=\"BaseWaterConsumption_+%\")": -15,
             "(Value=\"BaseOxygenConsumption_+%\")": -15
+          }
+        },
+        {
+          "Name": "Mixed_Berries",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 225,
+            "(Value=\"BaseWaterConsumption_+%\")": -15,
+            "(Value=\"BaseExperience_+%\")": 15
+          }
+        },
+        {
+          "Name": "Vitamins",
+          "GrantedStats": {
+            "(Value=\"BaseWoundResistance_%\")": 30,
+            "(Value=\"BasePoisonResistance_%\")": 15,
+            "(Value=\"BaseHyperthermiaResistance_%\")": 15,
+            "(Value=\"BaseHypothermiaResistance_%\")": 15,
+            "(Value=\"BaseFrostbiteResistance_%\")": 15,
+            "(Value=\"BaseHeatstrokeResistance_%\")": 15
+          }
+        },
+        {
+          "Name": "Cooked_Banana",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 60,
+            "(Value=\"BaseMaximumHealth_+\")": 60,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 15
+          }
+        },
+        {
+          "Name": "Dried_Banana_Chips",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 38,
+            "(Value=\"BaseMaximumHealth_+\")": 38,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 15
+          }
+        },
+        {
+          "Name": "Banana_Porridge",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 15,
+            "(Value=\"BaseWaterConsumption_+%\")": -15,
+            "(Value=\"BaseInternalTemperatureModification_+\")": 1500
+          }
+        },
+        {
+          "Name": "Frozen_Banana",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 15,
+            "(Value=\"BaseWaterConsumption_+%\")": -15,
+            "(Value=\"BaseInternalTemperatureModification_+\")": -1500
+          }
+        },
+        {
+          "Name": "Banana_Tart",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 188,
+            "(Value=\"BaseMaximumHealth_+\")": 188,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 45,
+            "(Value=\"BaseExperience_+%\")": 22
+          }
+        },
+        {
+          "Name": "Banana_Toast",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumStamina_+\")": 75,
+            "(Value=\"BaseMaximumHealth_+\")": 150,
+            "(Value=\"BaseTamedCreatureExperience_+%\")": 22,
+            "(Value=\"BaseExperience_+%\")": 22
+          }
+        },
+        {
+          "Name": "Bandage_Poultice",
+          "GrantedStats": {
+            "(Value=\"BaseWoundResistance_%\")": 22
+          }
+        },
+        {
+          "Name": "Dried_Fish_Chunks",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
+            "(Value=\"BaseStaminaRegen_+%\")": 15,
+            "(Value=\"BaseFoodConsumption_+%\")": -22
+          }
+        },
+        {
+          "Name": "Fish_Chowder",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 225,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseStaminaRegen_+%\")": 22,
+            "(Value=\"BaseExposureResistance_+%\")": 15
+          }
+        },
+        {
+          "Name": "Freshwater_Tartare",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 112,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseStaminaRegen_+%\")": 22,
+            "(Value=\"BaseHealthRegen_+%\")": 8,
+            "(Value=\"BaseCaughtFreshwaterFishQuality_+%\")": 15
+          }
+        },
+        {
+          "Name": "Pickled_Saltwater_Fillet",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 225,
+            "(Value=\"BaseStaminaRegen_+%\")": 45,
+            "(Value=\"BaseExposureResistance_+%\")": 15,
+            "(Value=\"BaseSharedExperience_+%\")": 30
+          }
+        },
+        {
+          "Name": "Fish_And_Chips",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 225,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseStaminaRegen_+%\")": 30,
+            "(Value=\"BaseExperience_+%\")": 15
+          }
+        },
+        {
+          "Name": "Smoked_Fillet_Sandwich",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 225,
+            "(Value=\"BaseMaximumStamina_+\")": 112,
+            "(Value=\"BaseStaminaRegen_+%\")": 38,
+            "(Value=\"BaseExposureResistance_+%\")": 15,
+            "(Value=\"BaseFoodConsumption_+%\")": -38
+          }
+        },
+        {
+          "Name": "Coconut_Fish_Curry",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 338,
+            "(Value=\"BaseMaximumStamina_+\")": 225,
+            "(Value=\"BaseStaminaRegen_+%\")": 52,
+            "(Value=\"BaseExposureResistance_+%\")": 22,
+            "(Value=\"BaseHealthRegen_+%\")": 22
+          }
+        },
+        {
+          "Name": "Trophy_Fish_Feast",
+          "GrantedStats": {
+            "(Value=\"BaseFoodStomachSlots_+\")": 1,
+            "(Value=\"BaseMaximumHealth_+\")": 338,
+            "(Value=\"BaseMaximumStamina_+\")": 338,
+            "(Value=\"BaseStaminaRegen_+%\")": 52,
+            "(Value=\"BaseExperience_+%\")": 30,
+            "(Value=\"BaseChanceToCatchUniqueFish_+%\")": 38
           }
         }
       ]

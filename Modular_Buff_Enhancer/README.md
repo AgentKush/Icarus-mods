@@ -2,12 +2,12 @@
 
 # ModularBuffEnhancer
 
-[![Version](https://img.shields.io/badge/v1.1.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.2.0-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Comprehensive buff enhancement - 83 core buffs plus 156 food buffs, all boosted by ~50%. Stronger tonics, better food effects, enhanced bed healing, and more.
+Comprehensive buff enhancement - 84 core buffs plus 172 food buffs, all boosted by ~50%. Stronger tonics, better food effects, enhanced bed healing, and more.
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -26,7 +26,7 @@ A comprehensive enhancement of positive status effects that boosts buff effectiv
 | Category | Buffs Enhanced | Count |
 |----------|----------------|-------|
 | Tonics & Drinks | Health regen, stamina recovery, resistance potions | 40+ |
-| Food Buffs | All cooked meals and prepared dishes | 156 |
+| Food Buffs | All cooked meals and prepared dishes | 172 |
 | Healing | Bed rest, bandages, medical items | 15+ |
 | Comfort | Shelter bonuses, temperature resistance | 10+ |
 | BioLab | Inhaler effects, special consumables | 10+ |
@@ -37,20 +37,21 @@ A comprehensive enhancement of positive status effects that boosts buff effectiv
 | Modifier Type | Boost |
 |---------------|-------|
 | Stat Bonuses | +50% |
-| Duration | +25% |
 | Regeneration Rates | +50% |
 | Resistance Values | +50% |
+
+Buff durations are the game values: the mod changes no buff's own length. A few buffs grant a food buff duration or affliction duration stat, and that stat gets the same +50% as any other stat.
 
 ## Technical Specifications
 
 | Metric | Value |
 |--------|-------|
-| Total Modifications | 239 |
-| Core Buffs | 83 |
-| Food Buffs | 156 |
+| Total Modifications | 256 |
+| Core Buffs | 84 |
+| Food Buffs | 172 |
 
 ### Files Modified
-- `Modifiers-D_ModifierStates.json` (239 entries)
+- `Modifiers-D_ModifierStates.json` (256 entries)
 
 ## Installation
 
@@ -78,6 +79,7 @@ A comprehensive enhancement of positive status effects that boosts buff effectiv
 
 | Version | Changes |
 |---------|---------|
+| 1.2.0 | Fixed 20 food buffs that lost the game's max health or max stamina bonus (now 1.5x). Added 17 buffs: banana and fish dishes, Mixed Berries, Vitamins, Poultice Bandage (239 -> 256). Removed the false "Duration +25%" claim: buff durations are the game values. |
 | 1.1.1 | New icon and banner, drawn from the mod's live data. No gameplay change. |
 | 1.1 | Added 156 food buffs (83 → 239 total modifications) |
 | 1.0 | Initial release with 83 core buffs |
