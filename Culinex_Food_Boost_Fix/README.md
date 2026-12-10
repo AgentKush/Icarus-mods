@@ -2,12 +2,12 @@
 
 # Culinex Food Boost Fix
 
-[![Version](https://img.shields.io/badge/v2.9.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.10-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Fixes Chef's Backpack 25% food effectiveness boost for all 206 foods/drinks/tonics. Adds Raw Meat to Chicken butchery recipe
+Fixes Chef's Backpack 25% food effectiveness boost for all 219 foods/drinks/tonics. Adds Raw Meat to Chicken butchery recipe
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -19,7 +19,7 @@ Fixes the Culinex (Chef's Backpack) 25% food effectiveness boost so it actually 
 
 The vanilla game gives the Chef's Backpack a 25% cooked food effectiveness bonus, but the devs forgot to hook it up to most food items. This means wearing the backpack while cooking has zero effect on the food's buff strength for nearly every recipe in the game.
 
-This mod fixes **206 food items** so the 25% effectiveness boost from the Chef's Backpack properly applies when you cook while wearing it.
+This mod fixes **219 food items** so the 25% effectiveness boost from the Chef's Backpack properly applies when you cook while wearing it.
 
 ### How It Works
 - Equip the Culinex (Chef's) Backpack
@@ -32,7 +32,7 @@ This mod fixes **206 food items** so the 25% effectiveness boost from the Chef's
 
 ## Tooltips
 
-All 206 food items display their Chef's Backpack boosted stats and a Food Rating (S/A/B/C/D) based on efficiency per stomach slot.
+All 219 food items display their Chef's Backpack boosted stats and a Food Rating (S/A/B/C/D) based on efficiency per stomach slot.
 
 ## Compatibility
 
@@ -47,6 +47,16 @@ All 206 food items display their Chef's Backpack boosted stats and a Food Rating
 4. Enable and launch Icarus
 
 ## Changelog
+
+### v2.10 (2026-12-10)
+- Fixed broken text in the food tooltips. The stars, long dashes and curly apostrophes turned into garbage after the mod merge. All text is now plain, and the rating reads like `Food Rating: 4/5 (A)` with the same grade as before.
+- Added 13 foods the mod did not cover: Banana Chips, Banana Porridge, Frozen Banana, Banana Tart, Banana Toast, Dried Fish Chunks, Fish Chowder, Freshwater Tartare, Pickled Saltwater Fillet, Fish and Chips, Smoked Fillet Sandwich, Coconut Fish Curry and Trophy Fish Feast. The mod now covers 219 entries.
+- Fixed Chocolate Cake Piece: it raised food use by 15%. It now lowers it by 15%, like the game.
+- Every entry now copies all of the current game data. 172 entries had lost the game's "remove on click" setting, and Beer used an old icon. Only the boost and the tooltip are the mod's own changes.
+- Tooltips no longer show raw stat names. For example "BaseSharedExperience_+%" now reads "Shared XP", "BaseAnimalThreatModifier_+%" reads "Perceived Threat", and "GrantedAuraTamingSpeed_?" reads "Nearby Juveniles Tame Faster" (109 lines in 77 entries).
+- Fixed odd numbers in the tonic and drink tooltips. "+-62.5% Felling Rewards" now reads "-62% Felling Rewards" and "+-625 Internal Temp" reads "-625 Internal Temp". Values are rounded like the rest of the mod.
+- Meta Soda said it keeps hunger at bay. It now says thirst, like the game.
+- The Chef's Backpack now really boosts 10 tonics, drinks and Cooked Banana. Their tooltips already showed the boost, but the game did not apply it.
 
 ### v2.9.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

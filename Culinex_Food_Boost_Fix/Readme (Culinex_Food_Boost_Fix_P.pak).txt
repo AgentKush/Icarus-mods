@@ -1,6 +1,6 @@
 Culinex_Food_Boost_Fix_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.9.1
+Mod Version: 2.10
 
 Author: AgentKush
 
@@ -12,6 +12,31 @@ Mod Type: EXMOD
 Fixes Culinex (Chef's Backpack) 25% food effectiveness boost to apply to all cooked foods. Also adds raw chicken to the butchery bench.
 
 
+
+Ver 2.10
+Fixed broken text in the food tooltips. The tooltips used special characters
+(stars, long dashes, curly apostrophes) that turned into garbage after the mod
+merge. All text is now plain: the rating reads like "Food Rating: 4/5 (A)" with
+the same grade as before.
+Added 13 foods the mod did not cover: Banana Chips, Banana Porridge, Frozen
+Banana, Banana Tart, Banana Toast, Dried Fish Chunks, Fish Chowder, Freshwater
+Tartare, Pickled Saltwater Fillet, Fish and Chips, Smoked Fillet Sandwich,
+Coconut Fish Curry and Trophy Fish Feast. They now get the Chef's Backpack boost
+and show their boosted stats and rating. The mod now covers 219 entries.
+Fixed Chocolate Cake Piece: it raised food use by 15%. It now lowers it by 15%,
+like the game.
+Every entry now copies all of the current game data. 172 entries had lost the
+game's "remove on click" setting, and Beer used an old icon. Only the boost and
+the tooltip are the mod's own changes.
+Tooltips no longer show raw stat names. For example "BaseSharedExperience_+%"
+now reads "Shared XP" and "BaseAnimalThreatModifier_+%" reads "Perceived
+Threat" (109 lines in 77 entries).
+Fixed odd numbers in the tonic and drink tooltips. "+-62.5% Felling Rewards"
+now reads "-62% Felling Rewards" and "+-625 Internal Temp" reads "-625 Internal
+Temp". Values are rounded like the rest of the mod.
+Meta Soda said it keeps hunger at bay. It now says thirst, like the game.
+The Chef's Backpack now really boosts 10 tonics, drinks and Cooked Banana. Their
+tooltips already showed the boost, but the game did not apply it.
 
 Ver 2.9.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -58,7 +83,7 @@ Ver 1.0
 Initial release with 158 food items.
 
 ## Files Modified:
-  Modifiers-D_ModifierStates  (206 entries)
+  Modifiers-D_ModifierStates  (219 entries)
   Crafting-D_ProcessorRecipes (1 entries)
 
 ## Installation:

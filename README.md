@@ -126,7 +126,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🩹 Modular Affliction Adjuster](Modular_Affliction_Adjuster) | `2.0.1` | 110 afflictions reduced ~50% penalties · +50% escalation time · -50% damage over time |
 | [💊 Modular Buff Enhancer](Modular_Buff_Enhancer) | `1.1.1` | 83 core buffs + 156 food buffs all boosted ~50% — stacks with talent bonuses |
 | [🏃 Easier Corpse Runs](Easier_Corpse_Runs) | `1.0` | Much stronger Death Run boost after a solo respawn — +30% speed, sprinting costs 50% less stamina, -50% threat while sneaking on the run back to your body |
-| [🍳 Culinex Food Boost Fix](Culinex_Food_Boost_Fix) | `2.9.1` | Fixes Chef's Backpack 25% food boost on all 206 foods/drinks/tonics · Adds chicken butchery recipe |
+| [🍳 Culinex Food Boost Fix](Culinex_Food_Boost_Fix) | `2.10` | Fixes Chef's Backpack 25% food boost on all 219 foods/drinks/tonics · Adds chicken butchery recipe |
 | [👁️ More Eye Colours](MoreEyeColours) | `2.0.1` | 60 new eye colors (69 total) — greens, ambers, purples, blues, greys, reds, and exotics |
 | [🐛 Bestiary Fix](Bestiary_Fix) | `1.1.1` | Adds missing Kill/Skin experience events for Sulfur Worm, Sulfur Vesper, Cave Worm, and Vesper |
 
