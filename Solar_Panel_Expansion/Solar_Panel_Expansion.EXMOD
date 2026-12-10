@@ -1,8 +1,8 @@
 {
   "name": "Solar Panel Expansion",
   "author": "AgentKush",
-  "version": "1.2.1",
-  "description": "v1.2.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.2.2",
+  "description": "v1.2.2: Moved the workshop tab down so its top row is no longer cut off at the top of the screen. No gameplay change.",
   "fileName": "Solar_Panel_Expansion",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Solar_Panel_Expansion.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Solar_Panel_Expansion/README.md",
@@ -528,7 +528,7 @@
           },
           "Position": {
             "X": 100,
-            "Y": 100
+            "Y": 250
           },
           "Size": {
             "X": 250,
@@ -546,7 +546,7 @@
           },
           "Position": {
             "X": 100,
-            "Y": 400
+            "Y": 550
           },
           "Size": {
             "X": 250,
@@ -564,7 +564,7 @@
           },
           "Position": {
             "X": 100,
-            "Y": 700
+            "Y": 850
           },
           "Size": {
             "X": 250,
@@ -582,7 +582,7 @@
           },
           "Position": {
             "X": 100,
-            "Y": 1000
+            "Y": 1150
           },
           "Size": {
             "X": 250,

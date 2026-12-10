@@ -40,7 +40,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [♻️ Workshop Recyclers](Workshop_Recyclers) | `5.9.2` | 2 recycling machines + Incinerator · 5,310 recipes · Returns processed materials — every item in the game covered |
 | [🔧 Dev Tools Kit](Dev_Tools_Kit) | `1.1.7` | 11 hidden developer tools — Thor's Hammer (fly mode), Transform Tool, and more. All free! |
 | [👁️ Night Vision Goggles](NightVisionGoggles) | `2.2.1` | Unlocks hidden NV system — craft at Fabricator/Manufacturer/Machining Bench. No decay, durable, lightweight |
-| [☀️ Solar Panel Expansion](Solar_Panel_Expansion) | `1.2.1` | All solar panels and solar backpack in a dedicated Workshop tab with fair pricing |
+| [☀️ Solar Panel Expansion](Solar_Panel_Expansion) | `1.2.2` | All solar panels and solar backpack in a dedicated Workshop tab with fair pricing |
 | [⛏️ Passive Ore Extractor Drills](Passive_Ore_Extractor_Drills) | `7.8.2` | 23 passive ore extractors — one per ore type · Workshop purchasable · Infinite extraction |
 | [💻 UDA Terminal Laptop](UDA_Terminal_Laptop) | `2.2.1` | 🔧 Reskins the Orbital Exchange Interface into a laptop · place indoors and on benches · free recipe |
 | [📍 Survey Markers](Survey_Markers) | `1.0` | A cheap, light Portable Beacon made by hand — 6 Stick, 10 Fiber, 4 Stone for 2 · 0.5 kg · stacks to 20 · name, icon, colour and compass range set as on the beacon |

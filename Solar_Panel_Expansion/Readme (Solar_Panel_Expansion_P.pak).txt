@@ -1,6 +1,6 @@
 Solar_Panel_Expansion_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.2.1
+Mod Version: 1.2.2
 
 Author: AgentKush
 
@@ -11,6 +11,10 @@ Mod Type: EXMOD
 ## Description:
 Adds all solar panels and the solar backpack to a dedicated Workshop tab with fair pricing. Includes Solar Panel, Flat Solar Panel, Lithium variants, and Solar Backpack.
 
+
+Ver 1.2.2
+Moved the workshop tab down so its top row is no longer cut off at the top of the
+screen. No gameplay change.
 
 Ver 1.2.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
