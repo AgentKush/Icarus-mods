@@ -2,7 +2,7 @@
 
 # Creature Difficulty Scaling
 
-[![Version](https://img.shields.io/badge/v2.4.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.5.0-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -17,7 +17,7 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 ## Description
 
-Massively overhauls creature difficulty to scale with high-level play. This mod transforms all 161 spawn zones across every biome to support creature levels up to 500, applies tiered stat buffs to 136 creatures, adds player-level-based scaling rules for dynamic difficulty, and now includes a full affliction system, epic creatures, exotic loot, and biome temperature modifiers.
+Massively overhauls creature difficulty to scale with high-level play. This mod transforms all 161 spawn zones across every biome to support creature levels up to 500, applies tiered stat buffs to 165 creatures (189 creature entries in all), adds player-level-based scaling rules for dynamic difficulty, and now includes a full affliction system, epic creatures, exotic loot, and biome temperature modifiers.
 
 Designed as the combat companion to level cap mods — without this, creatures cap at level 120 even when players can reach 500.
 
@@ -36,7 +36,7 @@ All spawn zones across Olympus, Styx, Prometheus, and Elysium have been rescaled
 | Super Hard | 80-120 | 350-500 |
 | Endgame (Icesheet/Ashlands) | 100-120 | 437-500 |
 
-### 2. Creature Stat Buffs (136 creatures)
+### 2. Creature Stat Buffs (165 creatures)
 Percentage-based buffs applied by creature threat tier:
 
 | Tier | HP | Damage | Resistance | Regen | Speed |
@@ -45,6 +45,8 @@ Percentage-based buffs applied by creature threat tier:
 | Small Predator (Wolves, Spiders) | +50% | +30% | — | +25% | +5% |
 | Medium Predator (Bears, Jaguars) | +100% | +50% | +15% | +50% | +8% |
 | Boss (Mammoths, Sandworms) | +75% | +40% | +20% | +30% | — |
+| Tames (Wolf, Cat, Fox, Bunny...) | +200% | +120% | 60% phys, 55% others | +100% | — |
+| Mounts (Horse, Bear, Moa...) | +150% | — | 55% phys, 50% others | +75% | — |
 
 ### 3. Player-Level Scaling Rules
 Dynamic scaling rules that scale creature stats based on nearby player level:
@@ -63,10 +65,13 @@ Dynamic scaling rules that scale creature stats based on nearby player level:
 
 | Tier | Count | Examples |
 |------|-------|---------|
-| Passive | 38 | Deer, Rabbits, Kea, Sheep, Chamois |
-| Small Predator | 25 | Wolves, Spiders, Slugs, Hyenas |
-| Medium Predator | 47 | Bears, Jaguars, Scorpions, Landsharks, Crocodiles |
-| Boss | 28 | Mammoths, Polar Bear Boss, Sandworms, Rock Golem |
+| Passive | 39 | Deer, Rabbits, Kea, Sheep, Chamois, farm animals, tamed Kiwi |
+| Small Predator | 24 | Wolves, Spiders, Slugs, Hyenas |
+| Medium Predator | 46 | Bears, Jaguars, Scorpions, Landsharks, Crocodiles |
+| Boss | 29 | Mammoths, Polar Bear Boss, Sandworms, Rock Golem |
+| Tames | 10 | Wolf, Cat, Fox, Bunny, Lizard, Tortoise, Orka |
+| Mounts | 17 | Horse, Bear, Buffalo, Moa, Raptor, Woolly Mammoth |
+| Game values (no buff) | 24 | Juveniles, dogs, cubs, quest creatures, speeder bike |
 
 ### 4. Affliction System (22 chances + 8 afflictions + 6 modifiers)
 Creatures now inflict meaningful status effects during combat:
@@ -138,11 +143,11 @@ New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, 
 ## Technical Details
 
 - Modifies **161 spawn zones** in D_AISpawnZones (all biomes, all maps)
-- Modifies **180 creature entries** in D_AIGrowth (full vanilla + DLC coverage — New Frontiers, Styx, Dread)
+- Modifies **189 creature entries** in D_AIGrowth (full vanilla + DLC coverage — New Frontiers, Styx, Dread)
 - Adds **5 scaling rules** to D_ScalingRules
 - **v2.2:** Explicitly buffs 6 tames and 16 mounts so pets can survive high-level hostile creatures
 - **v2.3:** Adds **22 affliction chances**, **8 stat afflictions**, **6 modifier states**, **4 epic creatures**, **2 exotic loot tables**, **19 biome temp modifiers**, **6 prospect stats**, **6 autonomous spawns**
-- 11 data tables modified across 419 total entries
+- 11 data tables modified across 428 total entries
 - All stat buffs are percentage-based, stacking with existing creature stats
 - Spawn zone scaling preserves relative difficulty progression between zones
 - Compatible with any level cap mod (optimized for 500 cap)
@@ -166,6 +171,13 @@ New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, 
 
 ## Changelog
 
+
+### v2.5.0 (2026-12-10)
+- Adds 9 creatures the scaling missed, each at its tier: the bear mount (mount tier), the new bunny, fox, lizard and tortoise pets (tame tier), the tamed Kiwi (farm animal tier, like the Chicken), the icy world-spawn mammoth (boss tier), and the boar and tundra monkey juveniles (kept at game values, like the other tame juveniles).
+- Dog_D carry weight is now the game's 1000; the mod still sent the old 5.
+- The Mammoth, Mammoth Boss, Icy Mammoth and Ice Mammoth Boss move at the game's speed again (200/225/300/300; the mod sent old, slower values), and so does the Irradiated Mutation (125). The wild Kiwi has the game's body weight again (100; the mod sent 500).
+- Creature entries: 189 (up from 180). The 38 game creature rows the mod still skips are not used by any creature the game can spawn.
+- The readme now lists all 11 tables the mod changes.
 
 ### v2.4.2 (2026-12-10)
 - The scaling replaced each creature's whole stat list and dropped game stats it does not scale. It now keeps them: the +1000 carry weight the game gave dogs and cats (Dog, Dog_C, Tame_Cat), the laser weakness of Mange Wolves and the Irradiated Abomination, the poison resistance of irradiated creatures, the Flying Tank's fire and the Flightless Tank's projectile resistance, and the Lava Hunter's target distance.
