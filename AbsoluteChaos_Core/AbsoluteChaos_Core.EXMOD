@@ -1,8 +1,8 @@
 {
   "name": "Absolute Chaos - Core",
   "author": "AgentKush",
-  "version": "0.2.3",
-  "description": "v0.2.3: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "0.2.4",
+  "description": "v0.2.4: Keeps the game's double-XP event switch, which the base stats change used to turn off.",
   "fileName": "AbsoluteChaos_Core",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/AbsoluteChaos_Core.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/AbsoluteChaos_Core/README.md",
@@ -90,7 +90,8 @@
             "(Value=\"HasFallDamageImmunity_?\")": 1,
             "(Value=\"BaseExperience_+%\")": 900,
             "(Value=\"BaseCraftingSpeed_+%\")": 900,
-            "(Value=\"BaseWeightCapacity_+%\")": 500
+            "(Value=\"BaseWeightCapacity_+%\")": 500,
+            "(Value=\"DoubleExperienceEvent_?\")": 1
           },
           "SurvivalTriggers": {
             "RowName": "Player"

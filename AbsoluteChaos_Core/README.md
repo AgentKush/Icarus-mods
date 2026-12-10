@@ -2,7 +2,7 @@
 
 # Absolute Chaos - Core
 
-[![Version](https://img.shields.io/badge/v0.2.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v0.2.4-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -112,6 +112,9 @@ Import `AbsoluteChaos_Core.EXMODZ` via JimK72's Icarus Mod Manager, enable it, a
 
 ## Changelog
 
+
+### v0.2.4 (2026-12-10)
+- The base stats change sends the whole starting stat list and dropped the game's double-XP event switch (added in the 4 December 2026 update), so double-XP events did nothing with the mod on. It now keeps it.
 
 ### v0.2.3 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

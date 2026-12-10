@@ -1,6 +1,6 @@
 AbsoluteChaos_Core_P.pak
 ----------------------------------------------------------------------
-Mod Version: 0.2.3
+Mod Version: 0.2.4
 
 Author: AgentKush
 
@@ -11,6 +11,11 @@ Mod Type: EXMOD
 ## Description:
 Base layer of the Absolute Chaos modpack. Overrides D_CharacterStartingStats.Base_Stats with 76 chaos stat buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP, +900% crafting speed) and zeros research/replication cost on every workshop item. Designed to stack with AgentKush's existing mods.
 
+
+Ver 0.2.4
+The base stats change sends the whole starting stat list and dropped the game's
+double-XP event switch (added in the 4 December 2026 update), so double-XP events did
+nothing with the mod on. It now keeps it.
 
 Ver 0.2.3
 New icon and banner, drawn from the mod's live data. No gameplay change.
