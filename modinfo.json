@@ -447,18 +447,6 @@
       }
     },
     {
-      "name": "Bestiary Fix",
-      "author": "AgentKush",
-      "version": "1.1.1",
-      "compatibility": "All",
-      "description": "Adds missing Kill/Skin experience events for Sulfur Worm, Sulfur Vesper, Cave Worm, and Vesper to help Bestiary tracking.",
-      "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Bestiary_Fix.png",
-      "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Bestiary_Fix/README.md",
-      "files": {
-        "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Bestiary_Fix/Bestiary_Fix.EXMODZ"
-      }
-    },
-    {
       "name": "Passive Ore Extractor Drills",
       "author": "AgentKush",
       "version": "7.8.2",

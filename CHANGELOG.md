@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-10
+
+- **Bestiary Fix** retired. The game now has both of its fixes (Sulfur Worm kill XP and the Geothermal Spider skinning event), so the mod no longer changes anything. Its last release (v1.1.1) cut the game's Sulfur Worm kill XP from 2000 to 500, so remove it if you still have it installed.
+
 ## 2026-06-27
 
 - **Taming & Tames Overhaul** `v1.1` — Added faster mounts (Husbandry_MountSpeed 5%->20%) and cheaper riding (Husbandry_RidingEfficiency doubled).
