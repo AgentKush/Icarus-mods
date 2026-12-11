@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.9.2
+Mod Version: 5.10
 
 Author: AgentKush
 
@@ -9,8 +9,28 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,050 incinerate recipes + 2,257 recycle/deconstruct recipes. 100% material returns on recycling.
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,190 incinerate recipes + 2,361 recycle/deconstruct recipes. 100% material returns on recycling.
 
+
+Ver 5.10
+Updated for the latest game items. Added 104 deconstruct recipes: 80 for new crafted
+items (40 pet collars and bandanas, 19 animal trophies, Chain-Link and Fortified Glass
+pieces, fish ponds, terrariums, faux boulders and log, Birdhouse, Butterfly Hutch, Garden
+Waterfall, Paint Brush) and 24 older items that never had one (Cured Leather Backpack,
+Butcher's Cleaver, Carbon Fishing Rod, Deep Cycler, Auto-Turret: Rifle, Molotov, Crude
+Grenade and Smoke Bomb, fish dishes and more). Each returns exactly the game's recipe
+cost, under the 5.9.1 rules: 5 Sawblades return 3 Iron Ingots, since the game makes 5
+from 3, and a dyed collar or bandana returns the plain one plus 1 Paints. A loop check
+over every game recipe found no way to gain materials.
+Added 140 incinerate recipes: 128 for new items (heads, trophies, workshop pets, collars,
+decor, mission items) and 12 for older items that had none.
+Fixed the Pig Trophy incinerate recipe, which took a Piglet Trophy instead, so Pig
+Trophies can now be burned. 18 older recipes now spell their item names exactly as the
+game does (for example FirePit, WaterBomb, DEV_Fireball); they already worked.
+Not added: Rancher purchases (Captured Bear Cub, Honeycomb), the Woolly Mammoth Fertility
+Serum (made from any meat, so it has no fixed cost), animal carcasses and a spore
+projectile. 5,554 recipes: 2,047 deconstruct, 314 recycle, 3,190 incinerate and 3
+crafting.
 
 Ver 5.9.2
 Removed the incinerate recipes for Fish Roll and Chilled Fish Platter: the game removed
