@@ -2,12 +2,12 @@
 
 # Absolute Chaos - Core
 
-[![Version](https://img.shields.io/badge/v0.2.4-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v0.2.5-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Base layer of the Absolute Chaos modpack. Overrides player Base_Stats with 76 chaos buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP and crafting) and zeros research/replication cost on all 335 workshop items. v0.2.1 drops the empty workshop tab and ships a banner.
+Base layer of the Absolute Chaos modpack. Overrides player Base_Stats with 76 chaos buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP and crafting) and zeros research/replication cost on all 362 workshop items. v0.2.1 drops the empty workshop tab and ships a banner.
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -35,9 +35,9 @@ Every value below was verified against the live ProjectDaedalus export from the 
 - **Respawn delay** 1 second
 - **Map visibility** buildings, health, statuses, SOS all visible
 
-**Workshop items free** — every one of the 343 vanilla workshop items has `ResearchCost` and `ReplicationCost` set to 0 credits. Verified enumeration, not a wildcard.
+**Workshop items free** — every one of the 362 vanilla workshop items has `ResearchCost` and `ReplicationCost` set to 0 (every credit and exotic entry the game lists). Verified enumeration, not a wildcard.
 
-**Known limitation** — because the 343 workshop rows are enumerated by name, any item added in a future Icarus weekly update will still cost credits until Core is rebuilt against the new data export. This is tracked in the v0.3 roadmap.
+**Known limitation** — because the 362 workshop rows are enumerated by name, any item added in a future Icarus weekly update will still cost credits until Core is rebuilt against the new data export. This is tracked in the v0.3 roadmap.
 
 **v0.2.1 note** — the previously-scaffolded empty "Absolute Chaos" workshop tab has been removed. It will return in v0.3 once Chaos Kits are populated.
 
@@ -112,6 +112,10 @@ Import `AbsoluteChaos_Core.EXMODZ` via JimK72's Icarus Mod Manager, enable it, a
 
 ## Changelog
 
+
+### v0.2.5 (2026-12-10)
+- The 19 workshop pets added by recent updates (Meta_Bunny, Meta_Fox, Meta_Lizard, Meta_Tortoise rows) still cost credits and exotics. They are now free like the other 343 items (362 in all), with both their credit and exotic costs set to 0.
+- The Larkwell frag grenade (`Meta_Larkwell_Frag_Grenade`) still cost exotics because its exotic entries were missing; it is now free too.
 
 ### v0.2.4 (2026-12-10)
 - The base stats change sends the whole starting stat list and dropped the game's double-XP event switch (added in the 4 December 2026 update), so double-XP events did nothing with the mod on. It now keeps it.

@@ -1,6 +1,6 @@
 AbsoluteChaos_Core_P.pak
 ----------------------------------------------------------------------
-Mod Version: 0.2.4
+Mod Version: 0.2.5
 
 Author: AgentKush
 
@@ -11,6 +11,12 @@ Mod Type: EXMOD
 ## Description:
 Base layer of the Absolute Chaos modpack. Overrides D_CharacterStartingStats.Base_Stats with 76 chaos stat buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP, +900% crafting speed) and zeros research/replication cost on every workshop item. Designed to stack with AgentKush's existing mods.
 
+
+Ver 0.2.5
+The 19 workshop pets added by recent updates (bunny, fox, lizard and tortoise)
+still cost credits and exotics. They are now free like the other 343 items (362
+in all), with both their credit and exotic costs set to 0. The Larkwell frag
+grenade still cost exotics (its exotic entries were missing); it is now free too.
 
 Ver 0.2.4
 The base stats change sends the whole starting stat list and dropped the game's
@@ -37,7 +43,7 @@ Initial scaffold with guessed row names (flagged as TODO for verification).
 
 ## Files Modified:
   Stats-D_CharacterStartingStats (1 entries)
-  MetaWorkshop-D_WorkshopItems   (343 entries)
+  MetaWorkshop-D_WorkshopItems   (362 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager

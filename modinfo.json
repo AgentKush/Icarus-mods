@@ -437,9 +437,9 @@
     {
       "name": "Absolute Chaos - Core",
       "author": "AgentKush",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "compatibility": "All",
-      "description": "Base layer of the Absolute Chaos modpack. Overrides player Base_Stats with 76 chaos buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP and crafting) and zeros research/replication cost on all 343 workshop items.",
+      "description": "Base layer of the Absolute Chaos modpack. Overrides player Base_Stats with 76 chaos buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP and crafting) and zeros research/replication cost on all 362 workshop items.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/AbsoluteChaos_Core.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/AbsoluteChaos_Core/README.md",
       "files": {

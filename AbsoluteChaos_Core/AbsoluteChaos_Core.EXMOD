@@ -1,8 +1,8 @@
 {
   "name": "Absolute Chaos - Core",
   "author": "AgentKush",
-  "version": "0.2.4",
-  "description": "v0.2.4: Keeps the game's double-XP event switch, which the base stats change used to turn off.",
+  "version": "0.2.5",
+  "description": "v0.2.5: The 19 new workshop pets (bunny, fox, lizard, tortoise) and the Larkwell frag grenade are now free, credits and exotics.",
   "fileName": "AbsoluteChaos_Core",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/AbsoluteChaos_Core.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/AbsoluteChaos_Core/README.md",
@@ -8903,12 +8903,19 @@
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
             }
           ],
           "ReplicationCost": [
             {
               "Meta": {
-                "RowName": "Credits",
+                "RowName": "Exotic1",
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 0
@@ -9047,6 +9054,538 @@
             {
               "Meta": {
                 "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Bunny_A1",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Bunny_A2",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Tortoise_A1",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Tortoise_A2",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Tortoise_A3",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Tortoise_A4",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Fox_A1",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Fox_A2",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A1",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A2",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Fox_A3",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A3",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A4",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A5",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A6",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A7",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A8",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Lizard_A9",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Bunny_B1",
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 0
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 0
