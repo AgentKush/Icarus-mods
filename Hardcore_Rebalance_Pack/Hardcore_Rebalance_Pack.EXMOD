@@ -1,8 +1,8 @@
 {
   "name": "Hardcore Rebalance Pack",
   "author": "AgentKush",
-  "version": "2.2.3",
-  "description": "v2.2.3: The Hammerhead Slug boss's 4% Slugger drop now works without Agent's BioLab: adds the item row the game left out.",
+  "version": "2.2.4",
+  "description": "v2.2.4: Spawn zones keep the game's nests, golems and Great Hunt spawns, wave bosses are epic again and spawn 2 (not 65), Easy/Medium/Hard keep the game's creature health boost and Extreme now gives its +200% HP and +100% melee, mammoths keep their speed, boss and flyer XP is 1.5x, alpha cougar XP fixed, chainsaw nerfed, and missed creatures, prospects, kills, foods and gear now get the hardcore changes.",
   "fileName": "Hardcore_Rebalance_Pack",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Hardcore_Rebalance_Pack.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Hardcore_Rebalance_Pack/README.md",
@@ -87,6 +87,37 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -212,6 +243,41 @@
                   "Value": "Hunter_Bear_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -335,6 +401,41 @@
                 "EpicCreature": {
                   "Value": "Hunter_Bear_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -460,6 +561,41 @@
                   "Value": "Hunter_Bear_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -574,6 +710,41 @@
                 "EpicCreature": {
                   "Value": "Hunter_Bear_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -699,6 +870,45 @@
                   "Value": "Hunter_Bear_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -795,6 +1005,45 @@
                 "EpicCreature": {
                   "Value": "Hunter_Crocodile_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -929,6 +1178,45 @@
                   "Value": "Hunter_Jaguar_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1062,6 +1350,45 @@
                   "Value": "Hunter_Jaguar_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1177,6 +1504,45 @@
                   "Value": "Hunter_Jaguar_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeForestSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Kiwi_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Forest_Poison",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1210,6 +1576,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Ice",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -1271,6 +1656,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_Moa_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Arctic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -1378,6 +1782,29 @@
                   "Value": "Hunter_Mammoth_Boss"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Ape_Arctic",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1412,6 +1839,25 @@
                   "Value": "Hunter_PolarBear_Roaming"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Ice",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1445,6 +1891,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_PolarBear_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeArcticSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Arctic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -1543,6 +2008,29 @@
                   "Value": "Hunter_Mammoth_Boss"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem_Ice",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1613,6 +2101,29 @@
                   "Value": "Hunter_Mammoth_Boss"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemWorldSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "RockGolem_Ice",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -1664,6 +2175,29 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -1797,6 +2331,29 @@
                 "EpicCreature": {
                   "Value": "Hunter_Scorpion_Desert"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -1949,6 +2506,29 @@
                   "Value": "Hunter_EnragedLion_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2091,6 +2671,29 @@
                   "Value": "Hunter_Scorpion_Enraged"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileRockGolemDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Rock_Golem"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "RockGolem_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Caveworm_Spawner",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2133,6 +2736,25 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -2258,6 +2880,25 @@
                   "Value": "Hunter_Scorpion_Desert"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2336,6 +2977,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_Lion_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -2478,6 +3138,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_Scorpion_Enraged"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -2630,6 +3309,25 @@
                   "Value": "Hunter_Scorpion_Enraged"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2718,6 +3416,25 @@
                   "Value": "Hunter_EnragedLion_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 12,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2788,6 +3505,25 @@
                   "Value": "Hunter_Scorpion_Desert"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldJuvenileApeDesertSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Juvenile_Ape"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Ape_Desert",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -2849,7 +3585,10 @@
                   "Value": "Hunter_Scorpion_Desert"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -2964,7 +3703,10 @@
                   "Value": "Hunter_Scorpion_Desert"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -3079,7 +3821,10 @@
                   "Value": "Hunter_Bear_Forest"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -3140,7 +3885,10 @@
                   "Value": "Hunter_Wolf_Forest"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -3246,6 +3994,14 @@
                   "Value": "Hunter_Mammoth_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -3334,7 +4090,10 @@
                   "Value": "Hunter_Scorpion_Desert"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -3430,6 +4189,29 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -3528,6 +4310,29 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -3624,6 +4429,33 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -3722,6 +4554,29 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -3818,6 +4673,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -3916,6 +4783,29 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4013,6 +4903,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4101,6 +5003,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4188,6 +5098,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -4286,6 +5204,25 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4382,6 +5319,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -4480,6 +5436,29 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4577,6 +5556,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4637,6 +5624,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Lion_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -4699,6 +5694,14 @@
                   "Value": "Hunter_Lion_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4759,6 +5762,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Lion_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -4866,6 +5877,33 @@
                   "Value": "Hunter_Wolf_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -4971,6 +6009,22 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -5078,6 +6132,22 @@
                   "Value": "Hunter_Wolf_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Wild_Beehive_Tree",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Spider",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5156,6 +6226,25 @@
                 "EpicCreature": {
                   "Value": "Hunter_Bear_Forest"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldPolarBearInGrasslandsSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Polar_Bear"
+                },
+                "SpawnWeight": 2,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -5245,6 +6334,39 @@
                   "Value": "Hunter_Moa_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Snow_Slug",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5323,6 +6445,39 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Snow_Slug",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -5403,6 +6558,39 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Snow_Slug",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5482,6 +6670,39 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Snow_Slug",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5551,6 +6772,35 @@
                 "EpicCreature": {
                   "Value": "Hunter_SnowStriker_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -5622,6 +6872,18 @@
                   "Value": "Hunter_SnowStriker_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5691,6 +6953,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_SnowStriker_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -5771,6 +7045,35 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5850,6 +7153,35 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -5928,6 +7260,35 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              },
+              "(Value=\"WorldIceMammothSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Mammoth_IceWorldSpawn"
+                },
+                "SpawnWeight": 6,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -6035,7 +7396,21 @@
                   "Value": "Hunter_Mammoth_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -6141,6 +7516,25 @@
                   "Value": "Hunter_Mammoth_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {
+              "(Value=\"WorldSnowSlugSpawn_?\")": {
+                "GreatHuntCampaignSpawner": true,
+                "AISetup": {
+                  "Value": "Snow_Slug"
+                },
+                "SpawnWeight": 5,
+                "EpicCreature": {
+                  "Value": "None"
+                }
+              }
+            },
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -6237,6 +7631,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -6335,6 +7737,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -6431,6 +7841,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -6529,6 +7947,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -6625,6 +8051,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -6723,6 +8157,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -6819,6 +8261,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -6917,6 +8367,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7013,6 +8471,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -7111,6 +8577,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7207,6 +8681,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -7305,6 +8787,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7401,6 +8891,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -7499,6 +8997,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7595,6 +9101,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -7693,6 +9207,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7790,6 +9312,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -7859,6 +9389,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -7930,6 +9468,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8000,6 +9546,14 @@
                   "Value": "Hunter_Needler_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8069,6 +9623,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Needler_Swamp"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -8158,6 +9720,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8245,6 +9815,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -8334,6 +9912,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8421,6 +10007,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -8519,6 +10113,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8616,6 +10218,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8703,6 +10313,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -8792,6 +10410,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8853,6 +10479,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -8913,6 +10547,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -8992,6 +10634,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9081,6 +10731,22 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9169,6 +10835,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9211,6 +10885,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9291,6 +10977,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9370,6 +11068,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9448,6 +11158,22 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9537,6 +11263,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9624,6 +11362,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9713,6 +11463,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9782,6 +11544,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9853,6 +11623,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -9922,6 +11700,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -9993,6 +11779,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -10062,6 +11856,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -10133,6 +11935,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -10203,6 +12013,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -10255,7 +12073,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10307,7 +12128,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10341,7 +12165,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 2,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10384,7 +12211,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10418,7 +12248,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10461,7 +12294,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10504,7 +12340,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10556,7 +12395,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10608,7 +12450,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10651,7 +12496,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10685,7 +12533,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10728,7 +12579,10 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10798,6 +12652,14 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -10849,6 +12711,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Predator_Bird_Few",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -10911,7 +12781,10 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 7,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -10972,7 +12845,10 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 7,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -11050,6 +12926,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11139,6 +13027,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -11218,6 +13118,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -11288,6 +13200,18 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 7,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -11348,6 +13272,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_BatDog_Volcanic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 7,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11437,7 +13373,10 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -11516,7 +13455,10 @@
                   "Value": "Hunter_BatDog_Volcanic"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 7,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -11595,6 +13537,14 @@
                   "Value": "Hunter_Wolf_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Kea",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -11628,6 +13578,14 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 4,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11708,7 +13666,10 @@
                   "Value": "Hunter_Lion_Forest"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -11805,6 +13766,14 @@
                   "Value": "Hunter_Yeti_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -11874,6 +13843,14 @@
                 "EpicCreature": {
                   "Value": "Hunter_Wolf_Arctic"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 8,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -11990,6 +13967,18 @@
                   "Value": "Hunter_Yeti_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12051,7 +14040,10 @@
                   "Value": "None"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -12139,6 +14131,14 @@
                   "Value": "Hunter_Yeti_Arctic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Arctic_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12209,7 +14209,10 @@
                   "Value": "None"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 8,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -12306,6 +14309,26 @@
                   "Value": "Hunter_Rockdog_Volcanic"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "SandScuttle",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12385,6 +14408,26 @@
                   "Value": "None"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "LavaFlyers",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "SandScuttle",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12427,6 +14470,26 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 20,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Geothermal_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "SulphurWorm",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "FleshSac_Floater",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -12471,6 +14534,26 @@
                   "Value": "None"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 10,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Geothermal_Bat",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "SulphurWorm",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "FleshSac_Floater",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12513,6 +14596,18 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "SulphurWorm",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "FleshSac_Floater",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -12665,6 +14760,18 @@
                   "Value": "Hunter_Lion_Forest"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 20,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -12798,7 +14905,10 @@
                   "Value": "Hunter_Hyena_Desert"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -12904,7 +15014,10 @@
                   "Value": "Hunter_Hyena_Desert"
                 }
               }
-            ]
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 8,
+            "RelevantAutonomousSpawners": []
           }
         },
         {
@@ -13028,6 +15141,18 @@
                   "Value": "Hunter_Hyena_Desert"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 15,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -13088,6 +15213,18 @@
                 "EpicCreature": {
                   "Value": "Hunter_Hyena_Desert"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 5,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Desert_Volcanic",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -13186,6 +15323,26 @@
                   "Value": "None"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 20,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -13246,6 +15403,22 @@
                 "EpicCreature": {
                   "Value": "None"
                 }
+              }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 12,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
               }
             ]
           }
@@ -13353,6 +15526,26 @@
                   "Value": "Hunter_Crocodile_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 20,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "NPC_Outpost",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
@@ -13441,12 +15634,30 @@
                   "Value": "Hunter_Crocodile_Swamp"
                 }
               }
+            ],
+            "WorldStatInjection": {},
+            "BiomeSpawnDensity": 12,
+            "RelevantAutonomousSpawners": [
+              {
+                "RowName": "Gas_Flyer_Swamp",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Dragonfly_Nest",
+                "DataTableName": "D_AutonomousSpawns"
+              },
+              {
+                "RowName": "Radiation_Minions_Swamp_Geothermal",
+                "DataTableName": "D_AutonomousSpawns"
+              }
             ]
           }
         },
         {
           "Name": "PRO_Volcanic_SulfurPools",
           "Creatures": {
+            "AISpawnList": [],
+            "WorldStatInjection": {},
             "BiomeSpawnDensity": 8,
             "RelevantAutonomousSpawners": [
               {
@@ -13690,10 +15901,10 @@
               "AdditionalStats": {},
               "LevelOverride": 45,
               "NumberToSpawnAtATime": {
-                "X": 5,
-                "Y": 10
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 45,
+              "TotalToSpawn": 1,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 0,
               "InitialSpawnDelay": 60,
               "TimeBetweenSpawns": {
@@ -13735,21 +15946,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Conifer_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -13786,21 +15997,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Jaguar_Boss",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -13888,21 +16099,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Snow_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -13939,21 +16150,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "SnowLeopard_Alpha",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -14041,21 +16252,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Alpha_Desert_Wolf",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -14092,21 +16303,21 @@
                 "DataTableName": "D_AISetup"
               },
               "Epic": {
-                "RowName": "None",
+                "RowName": "Cougar_Alpha",
                 "DataTableName": "D_EpicCreatures"
               },
               "AdditionalStats": {},
               "LevelOverride": 75,
               "NumberToSpawnAtATime": {
-                "X": 8,
-                "Y": 15
+                "X": 1,
+                "Y": 1
               },
-              "TotalToSpawn": 65,
+              "TotalToSpawn": 2,
               "ExtraSpawnCountPerAdditionalNearbyPlayer": 2,
               "InitialSpawnDelay": 20,
               "TimeBetweenSpawns": {
-                "X": 5,
-                "Y": 8
+                "X": 40,
+                "Y": 50
               }
             }
           ]
@@ -15409,6 +17620,7 @@
         {
           "Name": "NPC_Increase_Medium",
           "WorldStats": {
+            "(Value=\"WorldNPCMaximumHealth_+%\")": 15,
             "(Value=\"WorldNPCMovementSpeed_+%\")": 15,
             "(Value=\"WorldNPCAggressivePerceptionRadius_+%\")": 45,
             "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 55,
@@ -15418,10 +17630,12 @@
         {
           "Name": "NPC_Increase_Hard",
           "WorldStats": {
+            "(Value=\"WorldNPCMaximumHealth_+%\")": 30,
             "(Value=\"WorldNPCMovementSpeed_+%\")": 25,
             "(Value=\"WorldNPCAggressivePerceptionRadius_+%\")": 70,
             "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 75,
-            "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 75
+            "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 75,
+            "(Value=\"WorldNPCMeleeAttack_+%\")": 20
           }
         },
         {
@@ -15452,6 +17666,7 @@
         {
           "Name": "NPC_Increase_Easy",
           "WorldStats": {
+            "(Value=\"WorldNPCMaximumHealth_+%\")": 10,
             "(Value=\"WorldNPCAggressivePerceptionRadius_+%\")": 30,
             "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 35,
             "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 35
@@ -15490,7 +17705,9 @@
             "(Value=\"WorldNPCMovementSpeed_+%\")": 45,
             "(Value=\"WorldNPCAggressivePerceptionRadius_+%\")": 100,
             "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 100,
-            "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 100
+            "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 100,
+            "(Value=\"WorldNPCMaximumHealth_+%\")": 200,
+            "(Value=\"WorldNPCMeleeAttack_+%\")": 100
           }
         },
         {
@@ -48682,6 +50899,821 @@
               "Max": 7
             }
           }
+        },
+        {
+          "Name": "Tier1_Forest_WS_Stockpile2",
+          "TimeDuration": {
+            "Days": {
+              "Min": 10,
+              "Max": 10
+            },
+            "Hours": {
+              "Min": 0,
+              "Max": 0
+            }
+          },
+          "DifficultySetup": {
+            "Easy": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Easy_Creatures",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Three",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Easy",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Medium": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Respawn_One",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Medium",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Hard": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Hard_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Player_XP_125%",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Hard",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Extreme": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Extreme_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            }
+          }
+        },
+        {
+          "Name": "OLY_SQ_Wildlife",
+          "DifficultySetup": {
+            "Easy": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Easy_Creatures",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Three",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Easy",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Medium": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Respawn_One",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Medium",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Hard": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Hard_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Player_XP_125%",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Hard",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Extreme": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Extreme_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            }
+          }
+        },
+        {
+          "Name": "STYX_SQ_Wildlife",
+          "DifficultySetup": {
+            "Easy": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Easy_Creatures",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Three",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Easy",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Medium": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Respawn_One",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Medium",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Hard": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Hard_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Player_XP_125%",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Hard",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Extreme": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Extreme_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            }
+          }
+        },
+        {
+          "Name": "PRO_SQ_Wildlife",
+          "DifficultySetup": {
+            "Easy": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Easy_Creatures",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Three",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Easy",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Medium": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Respawn_One",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Medium",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Hard": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Hard_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Player_XP_125%",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Hard",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Extreme": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Extreme_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            }
+          }
+        },
+        {
+          "Name": "ELY_SQ_Wildlife",
+          "DifficultySetup": {
+            "Easy": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Easy_Creatures",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Three",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Easy",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Easy",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Medium": {
+              "DifficultyStats": [
+                {
+                  "RowName": "Respawn_One",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Medium",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Medium",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Hard": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Hard_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Player_XP_125%",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Hard",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Hard",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            },
+            "Extreme": {
+              "DifficultyStats": [
+                {
+                  "RowName": "NPC_Increase_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "NPC_Increase_Extreme_SpawnRates",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_XP_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Respawn_Zero",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Storms_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Durability_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Survival_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                },
+                {
+                  "RowName": "Hardcore_Respawn_Extreme",
+                  "DataTableName": "D_ProspectStats"
+                }
+              ],
+              "Forecast": {
+                "RowName": "None",
+                "DataTableName": "D_ProspectForecast"
+              }
+            }
+          }
         }
       ]
     },
@@ -53022,10 +56054,6 @@
           "ExperienceGranted": 3000
         },
         {
-          "Name": "Kill_Alpha_Cat",
-          "ExperienceGranted": 3000
-        },
-        {
           "Name": "Kill_Small_Antelope",
           "ExperienceGranted": 780
         },
@@ -53115,7 +56143,7 @@
         },
         {
           "Name": "Kill_Gas_Flyer",
-          "ExperienceGranted": 780
+          "ExperienceGranted": 390
         },
         {
           "Name": "Kill_BlueBack",
@@ -53279,7 +56307,7 @@
         },
         {
           "Name": "Kill_DragonFly",
-          "ExperienceGranted": 2250
+          "ExperienceGranted": 300
         },
         {
           "Name": "Kill_TundraMonkey",
@@ -53291,7 +56319,7 @@
         },
         {
           "Name": "Kill_Irradiated_Mutation",
-          "ExperienceGranted": 4500
+          "ExperienceGranted": 3750
         },
         {
           "Name": "KillFish",
@@ -53390,7 +56418,7 @@
           "ExperienceGranted": 3000
         },
         {
-          "Name": "Kill_Cougar_Alpha",
+          "Name": "Kill_Alpha_Cougar",
           "ExperienceGranted": 3375
         },
         {
@@ -53415,7 +56443,7 @@
         },
         {
           "Name": "Kill_FleshSac_Floater",
-          "ExperienceGranted": 780
+          "ExperienceGranted": 390
         },
         {
           "Name": "Kill_Flightless_Tank",
@@ -53435,7 +56463,7 @@
         },
         {
           "Name": "Kill_Ice_Mammoth_Boss",
-          "ExperienceGranted": 37500
+          "ExperienceGranted": 75000
         },
         {
           "Name": "Kill_Irradiated_Abomination",
@@ -53499,7 +56527,7 @@
         },
         {
           "Name": "Kill_RockGolem",
-          "ExperienceGranted": 37500
+          "ExperienceGranted": 75000
         },
         {
           "Name": "Kill_Rooster",
@@ -53511,7 +56539,7 @@
         },
         {
           "Name": "Kill_Sandwyrm_Queen",
-          "ExperienceGranted": 37500
+          "ExperienceGranted": 75000
         },
         {
           "Name": "Kill_Scorpion_Arctic",
@@ -53564,6 +56592,46 @@
         {
           "Name": "Kill_WoollyMammoth_Juvenile",
           "ExperienceGranted": 780
+        },
+        {
+          "Name": "Kill_WoollyMammoth_Boss",
+          "ExperienceGranted": 18750
+        },
+        {
+          "Name": "Kill_Eagle",
+          "ExperienceGranted": 780
+        },
+        {
+          "Name": "Kill_Boar_Juvenile",
+          "ExperienceGranted": 390
+        },
+        {
+          "Name": "Kill_Tundra_Monkey_Juvenile",
+          "ExperienceGranted": 390
+        },
+        {
+          "Name": "Kill_Orka_Juvenile",
+          "ExperienceGranted": 780
+        },
+        {
+          "Name": "Kill_JuvenileStomper",
+          "ExperienceGranted": 390
+        },
+        {
+          "Name": "Kill_Bunny",
+          "ExperienceGranted": 480
+        },
+        {
+          "Name": "Kill_Tortoise",
+          "ExperienceGranted": 480
+        },
+        {
+          "Name": "Kill_Fox",
+          "ExperienceGranted": 480
+        },
+        {
+          "Name": "Kill_Lizard",
+          "ExperienceGranted": 480
         }
       ]
     },
@@ -55395,7 +58463,103 @@
         },
         {
           "Name": "Chainsaw",
-          "Max_Durability": 117000
+          "Max_Durability": 39000
+        },
+        {
+          "Name": "Steel_Knife",
+          "Max_Durability": 12000
+        },
+        {
+          "Name": "Titanium_Knife",
+          "Max_Durability": 21000
+        },
+        {
+          "Name": "Lithium_Knife",
+          "Max_Durability": 39000
+        },
+        {
+          "Name": "Lithium_Bow",
+          "Max_Durability": 26000
+        },
+        {
+          "Name": "Steel_Spear",
+          "Max_Durability": 15000
+        },
+        {
+          "Name": "Titanium_Spear",
+          "Max_Durability": 21000
+        },
+        {
+          "Name": "Lithium_Spear",
+          "Max_Durability": 65000
+        },
+        {
+          "Name": "Titanium_Sickle",
+          "Max_Durability": 21000
+        },
+        {
+          "Name": "Lithium_Sickle",
+          "Max_Durability": 39000
+        },
+        {
+          "Name": "Steel_Hammer",
+          "Max_Durability": 15000
+        },
+        {
+          "Name": "Titanium_Hammer",
+          "Max_Durability": 28000
+        },
+        {
+          "Name": "Titanium_Crossbow",
+          "Max_Durability": 14000
+        },
+        {
+          "Name": "Lithium_Crossbow",
+          "Max_Durability": 26000
+        },
+        {
+          "Name": "Shield_Steel",
+          "Max_Durability": 2625
+        },
+        {
+          "Name": "Shield_Titanium",
+          "Max_Durability": 5250
+        },
+        {
+          "Name": "Lithium_Shield",
+          "Max_Durability": 13000
+        },
+        {
+          "Name": "Shovel_Titanium",
+          "Max_Durability": 28000
+        },
+        {
+          "Name": "Plough_Steel",
+          "Max_Durability": 22500
+        },
+        {
+          "Name": "Meta_Armor",
+          "Max_Durability": 3300
+        },
+        {
+          "Name": "Meta_Armor_Naneo",
+          "Max_Durability": 4500
+        },
+        {
+          "Name": "Meta_Item_Shengong",
+          "Max_Durability": 30000
+        },
+        {
+          "Name": "Meta_Item_Larkwell",
+          "Max_Durability": 24000
+        },
+        {
+          "Name": "Meta_Item_Printed",
+          "Max_Durability": 18000
+        },
+        {
+          "Name": "Meta_Item_Printed_Deployable",
+          "Max_Durability": 18000
         }
       ]
     },
@@ -57418,6 +60582,292 @@
           "Modifier": {
             "ModifierLifetime": 525
           }
+        },
+        {
+          "Name": "Dried_Fish_Chunks",
+          "Stats": {
+            "(Value=\"BaseFoodRecovery_+\")": 120,
+            "(Value=\"BaseHealthRecovery_+\")": 13
+          },
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Dried_Fish_Chunks"
+            },
+            "ModifierLifetime": 787
+          }
+        },
+        {
+          "Name": "Smoked_Fillet_Sandwich",
+          "Stats": {
+            "(Value=\"BaseFoodRecovery_+\")": 200,
+            "(Value=\"BaseHealthRecovery_+\")": 19
+          },
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Smoked_Fillet_Sandwich"
+            },
+            "ModifierLifetime": 1050
+          }
+        },
+        {
+          "Name": "Coconut_Fish_Curry",
+          "Stats": {
+            "(Value=\"BaseFoodRecovery_+\")": 150,
+            "(Value=\"BaseHealthRecovery_+\")": 13
+          },
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Coconut_Fish_Curry"
+            },
+            "ModifierLifetime": 1050
+          }
+        },
+        {
+          "Name": "Trophy_Fish_Feast",
+          "Stats": {
+            "(Value=\"BaseFoodRecovery_+\")": 200,
+            "(Value=\"BaseHealthRecovery_+\")": 19
+          },
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Trophy_Fish_Feast"
+            },
+            "ModifierLifetime": 1575
+          }
+        },
+        {
+          "Name": "Fish_Chowder",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Fish_Chowder"
+            },
+            "ModifierLifetime": 787
+          }
+        },
+        {
+          "Name": "Freshwater_Tartare",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Freshwater_Tartare"
+            },
+            "ModifierLifetime": 787
+          }
+        },
+        {
+          "Name": "Pickled_Saltwater_Fillet",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Pickled_Saltwater_Fillet"
+            },
+            "ModifierLifetime": 1050
+          }
+        },
+        {
+          "Name": "Fish_And_Chips",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Fish_And_Chips"
+            },
+            "ModifierLifetime": 1050
+          }
+        },
+        {
+          "Name": "Garlic_Butter",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Garlic_Butter"
+            },
+            "ModifierLifetime": 262
+          }
+        },
+        {
+          "Name": "Milk",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Milk"
+            },
+            "ModifierLifetime": 262
+          }
+        },
+        {
+          "Name": "Honey",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Honey"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Food_Strawberry_Candy",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Strawberry_Candy"
+            },
+            "ModifierLifetime": 105
+          }
+        },
+        {
+          "Name": "Food_Watermelon_Lollypop",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Watermelon_Lollypop"
+            },
+            "ModifierLifetime": 262
+          }
+        },
+        {
+          "Name": "Stamina_Enhancement_Tonic",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Stamina_Enhancement_Tonic"
+            },
+            "ModifierLifetime": 105
+          }
+        },
+        {
+          "Name": "Sustenence_Enhancement_Tonic",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Sustenence_Enhancement_Tonic"
+            },
+            "ModifierLifetime": 105
+          }
+        },
+        {
+          "Name": "Raw_Food",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Raw_Food"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Tomato",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Raw_Food"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Raw_WetFood",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Raw_Food"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Health_Regen",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Health_Regen"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Health_Buff",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Health_Buff"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Stamina_Regen",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Stamina_Regen"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Stamina_Buff",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Stamina_Buff"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Stamina_Consumption",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Stamina_Consumption"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Oxygen_Buff",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Oxygen_Buff"
+            },
+            "ModifierLifetime": 52
+          }
+        },
+        {
+          "Name": "Paste_Oxygen_Consumption",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Oxygen_Consumption"
+            },
+            "ModifierLifetime": 157
+          }
+        },
+        {
+          "Name": "Paste_Food_Consumption",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Food_Consumption"
+            },
+            "ModifierLifetime": 157
+          }
+        },
+        {
+          "Name": "Paste_Water_Consumption",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Water_Consumption"
+            },
+            "ModifierLifetime": 157
+          }
+        },
+        {
+          "Name": "Bandage_Poultice",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Bandage_Poultice"
+            },
+            "ModifierLifetime": 262
+          }
+        },
+        {
+          "Name": "Splint_Workshop",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Splint_Worksop"
+            },
+            "ModifierLifetime": 262
+          }
+        },
+        {
+          "Name": "Oxygen_Tank_Larkwell",
+          "Modifier": {
+            "Modifier": {
+              "RowName": "Fresh_Air"
+            },
+            "ModifierLifetime": 17
+          }
         }
       ]
     },
@@ -58094,6 +61544,7 @@
             "(Value=\"BaseExplosiveDamageResistance_%\")": -50,
             "(Value=\"BaseAttacksCauseBluntTrauma_%\")": 75,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
+            "(Value=\"BaseProjectileDamageResistance_%\")": 25,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -58125,6 +61576,7 @@
             "(Value=\"BaseFrostDamageResistance_%\")": -50,
             "(Value=\"BaseElectricDamageResistance_%\")": -50,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 33,
+            "(Value=\"BaseFireDamageResistance_%\")": 100,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -58529,7 +61981,7 @@
             "(Value=\"BasePoisonDamageResistance_%\")": -100,
             "(Value=\"BaseFrostDamageResistance_%\")": 50,
             "(Value=\"BaseMaximumArmor_+\")": 25000,
-            "(Value=\"BaseMovementSpeed_+\")": 275,
+            "(Value=\"BaseMovementSpeed_+\")": 300,
             "(Value=\"BaseHealthPerConnectedPlayer_+\")": 35000,
             "(Value=\"BaseProjectileDamageAgainstBuildings_+%\")": 1000,
             "(Value=\"BaseMaximumHealth_+\")": 40000,
@@ -58564,6 +62016,8 @@
             "(Value=\"BaseMovementSpeed_+\")": 125,
             "(Value=\"BaseAttacksCauseRadiationBurn_%\")": 33,
             "(Value=\"BaseGOAPActionAnchoredWanderDistance_+\")": 6500,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100,
+            "(Value=\"BaseLaserDamageResistance_%\")": -50,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -58591,10 +62045,11 @@
             "(Value=\"BaseHealthRegenDelay_+\")": 2,
             "(Value=\"BaseSlowResistance_%\")": 33,
             "(Value=\"BaseImmobiliseResistance_%\")": 33,
-            "(Value=\"BaseMovementSpeed_+\")": 120,
+            "(Value=\"BaseMovementSpeed_+\")": 125,
             "(Value=\"BaseAttacksCauseRadiationBurn_%\")": 25,
             "(Value=\"BaseLaserDamageResistance_%\")": -100,
             "(Value=\"BaseGOAPActionAnchoredWanderDistance_+\")": 6500,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -58628,6 +62083,7 @@
             "(Value=\"BasePhysicalDamageResistance_%\")": 33,
             "(Value=\"BaseProjectileDamageResistance_%\")": 33,
             "(Value=\"BaseGOAPActionAnchoredWanderDistance_+\")": 6500,
+            "(Value=\"BasePoisonDamageResistance_%\")": 100,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -59270,6 +62726,7 @@
             "(Value=\"BaseFrostDamageResistance_%\")": -200,
             "(Value=\"BaseFireDamageResistance_%\")": 40,
             "(Value=\"BaseFallDamageResistance_%\")": 99,
+            "(Value=\"BaseGOAPMotivationAnchoredTargetDistance_+\")": 25000,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
           }
@@ -59399,7 +62856,7 @@
         {
           "Name": "Mammoth",
           "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 175,
+            "(Value=\"BaseMovementSpeed_+\")": 200,
             "(Value=\"BaseSwimSpeed_+\")": 300,
             "(Value=\"BaseHealthRegenPerMinute_+\")": 130,
             "(Value=\"BaseMinimumFallDamage_%\")": 1,
@@ -59458,7 +62915,7 @@
             "(Value=\"BaseHealthRegenDelay_+\")": 2,
             "(Value=\"BasePoisonDamageResistance_%\")": -100,
             "(Value=\"BaseFrostDamageResistance_%\")": 50,
-            "(Value=\"BaseMovementSpeed_+\")": 200,
+            "(Value=\"BaseMovementSpeed_+\")": 225,
             "(Value=\"BaseMaximumHealth_+%\")": 300,
             "(Value=\"BaseMeleeDamage_+%\")": 120
           }
@@ -59466,7 +62923,7 @@
         {
           "Name": "Mammoth_Icy",
           "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 200,
+            "(Value=\"BaseMovementSpeed_+\")": 300,
             "(Value=\"BaseSwimSpeed_+\")": 300,
             "(Value=\"BaseHealthRegenPerMinute_+\")": 130,
             "(Value=\"BaseMinimumFallDamage_%\")": 1,
@@ -59525,6 +62982,7 @@
             "(Value=\"BaseGOAPActionWanderMinDistance_+\")": 75,
             "(Value=\"BaseGOAPActionWanderMaxDistance_+\")": 300,
             "(Value=\"BaseMovementSpeed_+\")": 187,
+            "(Value=\"BaseLaserDamageResistance_%\")": -100,
             "(Value=\"BaseMaximumHealth_+%\")": 75,
             "(Value=\"BaseMeleeDamage_+%\")": 40
           }
@@ -59554,6 +63012,7 @@
             "(Value=\"BaseImmobiliseResistance_%\")": 10,
             "(Value=\"BaseFrostDamageResistance_%\")": -50,
             "(Value=\"BaseMovementSpeed_+\")": 150,
+            "(Value=\"BaseLaserDamageResistance_%\")": -100,
             "(Value=\"BaseMaximumHealth_+%\")": 300,
             "(Value=\"BaseMeleeDamage_+%\")": 120
           }
@@ -60801,6 +64260,277 @@
             "(Value=\"BaseFireDamageResistance_%\")": -100,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 90
+          }
+        },
+        {
+          "Name": "RockDog",
+          "Base": {
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 50,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 1500,
+            "(Value=\"BaseCharacterMass_+\")": 600,
+            "(Value=\"BaseNPCAttackRadius_+\")": 400,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"CanNPCDamageVoxels_?\")": 1,
+            "(Value=\"BaseMiningRadius_+\")": 100,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseSlowResistance_%\")": 33,
+            "(Value=\"BaseImmobiliseResistance_%\")": 33,
+            "(Value=\"BaseExplosiveDamageResistance_%\")": -25,
+            "(Value=\"BaseFireDamageResistance_%\")": 80,
+            "(Value=\"BaseFrostDamageResistance_%\")": -100,
+            "(Value=\"BaseMovementSpeed_+\")": 150,
+            "(Value=\"BaseMaximumHealth_+%\")": 200,
+            "(Value=\"BaseMeleeDamage_+%\")": 90
+          }
+        },
+        {
+          "Name": "Mammoth_Icy_WorldSpawn",
+          "Base": {
+            "(Value=\"BaseMovementSpeed_+\")": 200,
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 130,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 1000,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 200,
+            "(Value=\"BaseNPCAttackRadius_+\")": 750,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"CanNPCDamageVoxels_?\")": 1,
+            "(Value=\"BaseMiningRadius_+\")": 150,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseSlowResistance_%\")": 40,
+            "(Value=\"BaseImmobiliseResistance_%\")": 40,
+            "(Value=\"BasePoisonDamageResistance_%\")": -100,
+            "(Value=\"BaseFrostDamageResistance_%\")": 100,
+            "(Value=\"BaseFireDamageResistance_%\")": -100,
+            "(Value=\"BaseFrostDamage_+\")": 50,
+            "(Value=\"BaseAttacksCauseFreeze_%\")": 25,
+            "(Value=\"BaseMaximumHealth_+%\")": 200,
+            "(Value=\"BaseMeleeDamage_+%\")": 90
+          }
+        },
+        {
+          "Name": "Buffalo",
+          "Base": {
+            "(Value=\"BaseMovementSpeed_+\")": 130,
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 500,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
+            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
+            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
+            "(Value=\"CanNPCDamageVoxels_?\")": 1,
+            "(Value=\"BaseMiningRadius_+\")": 100,
+            "(Value=\"BasePoisonDamageResistance_%\")": -100,
+            "(Value=\"BaseMaximumHealth_+%\")": 125,
+            "(Value=\"BaseMeleeDamage_+%\")": 60
+          }
+        },
+        {
+          "Name": "Moa",
+          "Base": {
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 100,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseMovementSpeed_+\")": 180,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1000,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 250,
+            "(Value=\"BaseGOAPMotivationProtectiveIncreaseRate_+%\")": 50,
+            "(Value=\"BaseFrostDamageResistance_%\")": -50,
+            "(Value=\"BaseMaximumHealth_+%\")": 75,
+            "(Value=\"BaseMeleeDamage_+%\")": 40
+          }
+        },
+        {
+          "Name": "Arctic_Moa",
+          "Base": {
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 100,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseMovementSpeed_+\")": 180,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1000,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 250,
+            "(Value=\"BaseGOAPMotivationProtectiveIncreaseRate_+%\")": 50,
+            "(Value=\"BaseFrostDamageResistance_%\")": 50,
+            "(Value=\"BasePoisonDamageResistance_%\")": -100,
+            "(Value=\"BaseMaximumHealth_+%\")": 125,
+            "(Value=\"BaseMeleeDamage_+%\")": 60
+          }
+        },
+        {
+          "Name": "SwampBird",
+          "Base": {
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 100,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseMovementSpeed_+\")": 180,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 1500,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 250,
+            "(Value=\"BaseGOAPMotivationProtectiveIncreaseRate_+%\")": 50,
+            "(Value=\"BasePoisonDamageResistance_%\")": 50,
+            "(Value=\"BaseFireDamageResistance_%\")": -100,
+            "(Value=\"BaseMaximumHealth_+%\")": 125,
+            "(Value=\"BaseMeleeDamage_+%\")": 60
+          }
+        },
+        {
+          "Name": "BlueBack",
+          "Base": {
+            "(Value=\"BaseMovementSpeed_+\")": 130,
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 500,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
+            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
+            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
+            "(Value=\"CanNPCDamageVoxels_?\")": 1,
+            "(Value=\"BaseMiningRadius_+\")": 100,
+            "(Value=\"BaseExplosiveDamageResistance_%\")": -25,
+            "(Value=\"BasePoisonDamageResistance_%\")": -100,
+            "(Value=\"BaseFrostDamageResistance_%\")": 50,
+            "(Value=\"BaseMaximumHealth_+%\")": 125,
+            "(Value=\"BaseMeleeDamage_+%\")": 60
+          }
+        },
+        {
+          "Name": "Kiwi",
+          "Base": {
+            "(Value=\"BaseMovementSpeed_+\")": 49,
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 100,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseNPCAttackRadius_+\")": 500,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
+            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
+            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
+            "(Value=\"CanNPCDamageVoxels_?\")": 1,
+            "(Value=\"BaseMiningRadius_+\")": 100,
+            "(Value=\"BasePoisonDamageResistance_%\")": -100,
+            "(Value=\"BaseMaximumHealth_+%\")": 75,
+            "(Value=\"BaseMeleeDamage_+%\")": 40
+          }
+        },
+        {
+          "Name": "Horse",
+          "Base": {
+            "(Value=\"BaseSwimSpeed_+\")": 300,
+            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
+            "(Value=\"BaseMinimumFallDamage_%\")": 1,
+            "(Value=\"BaseMaximumFallDamage_%\")": 100,
+            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
+            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
+            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
+            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
+            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
+            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
+            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
+            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
+            "(Value=\"BaseCharacterMass_+\")": 450,
+            "(Value=\"BaseNPCAttackRadius_+\")": 400,
+            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
+            "(Value=\"BaseHealthRegenDelay_+\")": 2,
+            "(Value=\"BaseMovementSpeed_+\")": 180,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMinimumThreat_+\")": 2000,
+            "(Value=\"BaseGOAPMotivationProtectiveDistanceMaximumThreat_+\")": 750,
+            "(Value=\"BaseGOAPMotivationProtectiveIncreaseRate_+%\")": 50,
+            "(Value=\"BaseMaximumHealth_+%\")": 75,
+            "(Value=\"BaseMeleeDamage_+%\")": 40
           }
         }
       ]

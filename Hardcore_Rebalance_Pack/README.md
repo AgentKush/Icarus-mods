@@ -2,14 +2,14 @@
 
 # Hardcore Rebalance Pack
 
-[![Version](https://img.shields.io/badge/v2.2.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.2.4-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/PAK%20%2B%20EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
 For survivors who think Icarus is too easy
 
-**1364 changes across 17 data tables + 2 blueprint overrides**
+**1442 changes across 18 data tables + 2 blueprint overrides**
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -25,9 +25,9 @@ Transforms Icarus into a brutal survival experience. Every difficulty tier is re
 
 | Tier | Creatures | HP Boost | Melee Boost | Examples |
 |------|-----------|----------|-------------|----------|
-| 1 - Forest/Easy | 23 | +75% | +40% | Wolf, Hyena, Spider, Boar |
-| 2 - Mid-Tier | 37 | +125% | +60% | Bear, Lion, Raptor, Scorpion |
-| 3 - Hard Biome | 42 | +200% | +90% | Mammoth, Lava creatures, Yeti, RockGolem |
+| 1 - Forest/Easy | 26 | +75% | +40% | Wolf, Hyena, Spider, Boar |
+| 2 - Mid-Tier | 41 | +125% | +60% | Bear, Lion, Raptor, Scorpion |
+| 3 - Hard Biome | 44 | +200% | +90% | Mammoth, Lava creatures, Yeti, RockGolem |
 | 4 - Boss/Alpha | 12 | +300% | +120% | Mammoth_Boss, Scorpion_Boss, Sandwyrm_Queen |
 
 ## Changes by Category
@@ -35,7 +35,7 @@ Transforms Icarus into a brutal survival experience. Every difficulty tier is re
 ### Creature AI & Spawns
 | Table | Entries | Description |
 |-------|---------|-------------|
-| D_AIGrowth | 114 | 4-tier creature scaling: +75-300% HP and +40-120% melee across Forest/Mid/Hard/Boss tiers |
+| D_AIGrowth | 123 | 4-tier creature scaling: +75-300% HP and +40-120% melee across Forest/Mid/Hard/Boss tiers |
 | D_AISpawnZones | 161 | Spawn zone configurations across all biomes, including the alpha hunters' spawns |
 | D_AutonomousSpawns | 26 | Independent creature spawn rules |
 | D_HordeWave | 21 | Horde event wave compositions |
@@ -86,24 +86,24 @@ Boss-tier versions of ordinary creatures that roam the world. Each one spawns as
 | Table | Entries | Description |
 |-------|---------|-------------|
 | D_OreDeposit | 21 | Mining takes 25-50% longer depending on ore tier |
-| D_Durable | 22 | High-tier equipment durability nerfed: Steel -25%, Titanium -30%, Lithium -35%, Meta -40% |
-| D_Consumable | 212 | Food healing reduced -35%, buff durations extended +25% in v2.0 (was -30%) to compensate for tougher survival |
+| D_Durable | 46 | High-tier equipment durability nerfed: Steel -25%, Titanium -30%, Lithium -35%, Meta -40% |
+| D_Consumable | 242 | Food healing reduced -35%, buff durations 12.5% shorter than the game (0.875x; was 30% shorter before v2.0) |
 
 ### Survival & Environment
 | Table | Entries | Description |
 |-------|---------|-------------|
 | D_Decayable | 33 | Accelerated food spoilage |
 | D_Combustible | 4 | Modified fire behavior |
-| D_ExperienceEvents | 162 | XP rebalance across activities |
+| D_ExperienceEvents | 171 | XP rebalance across activities |
 
 ### Difficulty Tiers
 | Table | Entries | Description |
 |-------|---------|-------------|
 | D_ProspectStats | 27 | Custom stat modifiers per difficulty (NPC HP/damage/speed, storms, durability, survival, respawn, XP) |
-| D_ProspectList | 197 | All maps have 4 difficulty tiers (Easy/Normal/Hard/Extreme) |
+| D_ProspectList | 202 | All maps have 4 difficulty tiers (Easy/Normal/Hard/Extreme) |
 
 ### Difficulty Scaling (Extreme Tier)
-- **Creatures:** +200% HP, +100% melee damage, +45% speed, +120% perception
+- **Creatures:** +200% HP, +100% melee damage, +45% speed, +100% perception
 - **Spawns:** +120% spawn rate, +150% spawn count
 - **Storms:** +350% lightning frequency, +400% player hit chance, +200% building hit, +250% tree hit
 - **Durability:** +100% durability loss rate
@@ -126,6 +126,27 @@ Boss-tier versions of ordinary creatures that roam the world. Each one spawns as
 For the full hardcore experience and the hardest gameplay possible, install **Creature_Difficulty_Scaling (CDS) v2.2+** alongside this mod. CDS adds level-500 spawn zone scaling, per-player-level stat scaling rules, and tame/mount survival buffs so your pets can actually hold up against HRP's tougher creatures. Running HRP + CDS together delivers the most punishing Icarus experience possible — see the v1.18 changelog for overlap details.
 
 ## Changelog
+
+### v2.2.4 (2026-12-10)
+**Audit fixes against the current game (build 27282474).**
+- **Spawn zones keep the game's extra spawns.** The mod sent only the creature list of each zone, and the Mod Manager replaces the whole block, so 133 zones lost their nests, beehives, rock golems, gas flyers, Kea and outposts, 48 lost their Great Hunt spawns (juvenile golem and ape, polar bear, snow slug, ice mammoth) and 42 fell back to the default spawn density. All 161 zones now send the game's full block; only the mod's spawn weights, alpha hunters and the Sulfur Pools density change.
+- **Wave bosses are epic again.** The second creature of Forest/Arctic/Desert Wave 01 and 02 (alpha wolves, jaguar boss, alpha snow leopard, alpha cougar) had its epic row removed, so it spawned as a plain creature. These 6 bosses also had the pack's creature-list numbers (65 total, 8-15 at a time, 5-8 s apart); they now use the game's 2 total, 1 at a time, 40-50 s apart, keeping the pack's level 75 and +2 per extra player.
+- **Extreme gives the creature boost it promised.** `NPC_Increase_Extreme` (a pack row) sent only speed and perception, so the +200% HP and +100% melee in the Extreme notes never applied. It now sends `WorldNPCMaximumHealth_+%` 200 and `WorldNPCMeleeAttack_+%` 100 (Hard: +30% / +20%), on top of the D_AIGrowth tiers. The notes now say +100% perception, the value the row sends.
+- **Creature resistances kept.** 8 creature rows dropped 9 game stats: irradiated poison immunity, Irradiated Abomination laser weakness, Mange Wolf and alpha laser weakness, Flying Tank fire resistance, Flightless Tank projectile resistance and the LavaHunter chase range. They are back at game values.
+- **Difficulty tiers keep the game's creature boost.** `NPC_Increase_Easy/Medium/Hard` again send the game's `WorldNPCMaximumHealth_+%` (+10/+15/+30%) and, on Hard, `WorldNPCMeleeAttack_+%` (+20%), on top of the mod's speed and perception values and the D_AIGrowth tiers.
+- **Correction to v1.18:** the v1.18 notes call `WorldNPCMaximumHealth_+%` and `WorldNPCMeleeAttack_+%` dead. That was wrong: they are live world stats that the game itself uses on these rows and on `Easy_Creatures`, so removing them only took away a game boost. The v1.18 entry below is kept as history.
+- **Mammoths keep their speed.** 5 creature rows sent a lower movement speed than the game: Ice Mammoth boss 275 (game 300), Irradiated Mutation 120 (125), Woolly Mammoth 175 (200), Mammoth boss 200 (225) and ice mammoth 200 (300). They now use the game values; the mod has no speed rule for creatures.
+- **XP fixed on 7 kills** to 1.5x the game like the rest: Ice Mammoth boss, Rock Golem and Sandwyrm Queen 75000 (were 37500, below the game's 50000), venomfly 300 (was 2250), gas flyer and flesh sac 390 (were 780), Irradiated Mutation 3750 (was 4500).
+- **Test wave 3 boss spawns once.** The polar bear boss had the cubs' numbers (45 total, 5-10 at a time); it is now 1, as in the game.
+- **Forest Stockpile 2 lasts 10 days** (game 15), the same as Forest Stockpile 1.
+- **Alpha cougar XP fixed.** `Kill_Cougar_Alpha` and `Kill_Alpha_Cat` are not game rows, so the alpha cougar gave normal XP. Now `Kill_Alpha_Cougar` = 3375 (1.5x the game's 2250).
+- **Chainsaw nerfed, not buffed.** Durability 39000 (0.65x the game's 60000); it was 117000.
+- **Added to the tier scaling:** Stonejaw and the ice-world mammoth (tier 3); buffalo, arctic moa, swamp bird and blueback (tier 2); moa, kiwi and horse (tier 1). Each sends the game's full stat map plus the tier boost.
+- **Added to the 4 difficulty tiers:** the 4 Wildlife quests (Olympus, Styx, Prometheus, Elysium) and Forest Stockpile 2, which stayed vanilla with no Extreme tier.
+- **+50% XP on 11 more kills:** alpha cougar, Woolly Mammoth boss, eagle, 4 juveniles (boar, gribbler, skulk, stomper) and the 4 new pets (bunny, tortoise, fox, lizard).
+- **30 more foods and medical items** at the pack's rates (health 0.65x, buff time 0.875x): fish dishes, milk, honey, garlic butter, candy, tonics, raw vegetables, the 9 pastes, poultice, splint and the Larkwell oxygen tank.
+- **24 more gear rows** at the pack's durability: Steel 0.75x, Titanium 0.7x, Lithium 0.65x, Meta 0.6x (knives, spears, sickles, hammers, crossbows, shields, bow, shovel, plough, meta armour and meta tools).
+- **Text fixed:** buff durations are 0.875x the game (12.5% shorter), not 25% longer.
 
 ### v2.2.3 (2026-11-22)
 - **The Hammerhead Slug boss's 4% Slugger drop works without Agent's BioLab.** The Slugger is a Great Hunts legendary the game never finished. It has its icon, gun, water tank, firing logic and slime projectile, but no item row, so the drop gave a broken item with a missing icon. The mod now adds the same `LegendaryWeapon_SlugLauncher` row as Agent's BioLab 2.1, built from the game's own Slugger parts. It fires slime from a 30 L water tank at 1 L a shot. With both mods installed, both send the identical row.
