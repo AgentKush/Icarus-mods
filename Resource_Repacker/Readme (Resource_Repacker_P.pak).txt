@@ -1,6 +1,6 @@
 Resource_Repacker_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.5.1
+Mod Version: 1.6
 
 Author: AgentKush
 
@@ -9,7 +9,15 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Adds 19 crafting recipes that repack raw resources back into UDA resource kits. Available at every player crafting bench plus handcrafting (player inventory). Recipes mirror the kit's vanilla byproduct (e.g. 100 Titanium_Ore -> 1 Titanium kit), so the mod is neutral - purely logistics, not duplication.
+Adds 20 crafting recipes that repack raw resources back into UDA resource kits. Available at every player crafting bench plus handcrafting (player inventory). Recipes mirror the kit's vanilla byproduct (e.g. 100 Titanium_Ore -> 1 Titanium kit), so the mod is neutral - purely logistics, not duplication.
+
+Ver 1.6
+Added the Ren kit recipe back: 100 Ren -> 1 UDA Ren Resource Supply kit (the kit opens
+to 100 Ren). It was removed in 1.5 because the kit had no item data; the current game
+build gives it item data again, and Ren already works as a recipe input in vanilla
+shop recipes. Gated behind the Penned Pals Pack (feature level Ursa), the same gate as
+the kit's item data and the 100 Ren it opens to, so the recipe only shows when the kit
+can exist. 20 recipes.
 
 Ver 1.5.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -56,12 +64,15 @@ DLC (Dangerous Horizons)
   - Limestone Kit    100 Limestone
   - Lithium Kit      100 Lithium Ore
 
+DLC (Penned Pals Pack)
+  - Ren Kit          100 Ren
+
 DLC (New Frontiers)
   - Clay Kit         100 Clay
   - Scoria Kit       100 Scoria
   - Obsidian Kit     100 Obsidian
 
-DLC kits are feature-gated to their DLC (Dangerous Horizons or New Frontiers) - on installs without it the recipes do not register at all, so there are no broken-icon recipes. The other 13 work for all players. (v1.3 removed the v1.2 tooltip override that was breaking the DLC kit display.)
+DLC kits are feature-gated to their DLC (Dangerous Horizons, New Frontiers or Penned Pals Pack) - on installs without it the recipes do not register at all, so there are no broken-icon recipes. The other 13 work for all players. (v1.3 removed the v1.2 tooltip override that was breaking the DLC kit display.)
 
 ## Available At
 Every crafting bench AND handcrafting (player inventory):
@@ -80,7 +91,7 @@ Ver 1.0
 Initial release. 18 repack recipes covering Basic, Metal, and Exotic resource kits. Neutral 1:1 input/yield ratios.
 
 ## Files Modified:
-  Crafting-D_ProcessorRecipes  (19 entries - repack recipes)
+  Crafting-D_ProcessorRecipes  (20 entries - repack recipes)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager

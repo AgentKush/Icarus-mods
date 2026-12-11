@@ -93,7 +93,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [💎 Exotic Economy Overhaul](Exotic_Economy_Overhaul) | `2.3.1` | 61 exchange recipes — convert between Ren/Exotics/Uranium/Biomass, buy/sell all materials, bulk ore smelting |
 | [🔨 Tier Upgrade Forge](Tier_Upgrade_Forge) | `1.3.1` | 26 upgrade recipes — trade up through tool and weapon tiers at the Anvil Bench |
 | [⛏️ Waste Not](Waste_Not) | `2.3.1` | Mining yields useful secondary resources instead of Stone · 26 of 33 deposit types · *Originally by CritFail* |
-| [📦 Resource Repacker](Resource_Repacker) | `1.5.1` | Pack raw resources back into UDA kits · 20 neutral-ratio recipes · 30 stations + handcrafting |
+| [📦 Resource Repacker](Resource_Repacker) | `1.6` | Pack raw resources back into UDA kits · 20 neutral-ratio recipes · 30 stations + handcrafting |
 | [🔗 Linked Storage](Linked_Storage) | `1.0` | 🔧 Tap X to stack your backpack into boxes within 40 m · bench X wheel pulls ingredients from them · optional UE4SS companion makes the bench window and Tab menu craft from boxes |
 
 ---

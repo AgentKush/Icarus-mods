@@ -2,7 +2,7 @@
 
 # Resource Repacker
 
-[![Version](https://img.shields.io/badge/v1.5.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.6-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -23,7 +23,7 @@ Repacks raw resources back into the standard UDA kit format. Useful for **cuttin
 
 ## Features
 
-- **19 repack recipes** — one per vanilla resource kit that still has item data, including 6 DLC kits
+- **20 repack recipes** — one per vanilla resource kit that still has item data, including 7 DLC kits
 - **Available everywhere** — every crafting bench, plus handcrafting in your inventory (Character recipe set)
 - **Neutral ratios** — the recipe input matches the kit's vanilla yield (e.g. 100 Titanium_Ore → 1 Titanium kit). No duping.
 - **Vanilla stack sizes** — recipe quantities exactly match base-game kit yields, regardless of any stack-size mods you have running
@@ -67,6 +67,12 @@ Repacks raw resources back into the standard UDA kit format. Useful for **cuttin
 | Limestone Kit | 100 Limestone |
 | Lithium Kit | 100 Lithium Ore |
 
+### DLC — Penned Pals Pack
+
+| Kit | Cost |
+|-----|------|
+| Ren Kit | 100 Ren |
+
 ### DLC — New Frontiers
 
 | Kit | Cost |
@@ -75,9 +81,11 @@ Repacks raw resources back into the standard UDA kit format. Useful for **cuttin
 | Scoria Kit | 100 Scoria |
 | Obsidian Kit | 100 Obsidian |
 
-> **DLC note:** all six DLC kits are feature-gated via `Metadata.RequiredFeatureLevel`, so on a base-game install they don't register at all — no broken-icon recipes, no failed crafts. The other 15 work for everyone. Before v1.5, only Ruby was gated; Limestone, Lithium, Clay, Scoria and Obsidian registered on base-game installs and pointed at items that build strips out.
+> **DLC note:** all seven DLC kits are feature-gated via `Metadata.RequiredFeatureLevel`, so on a base-game install they don't register at all — no broken-icon recipes, no failed crafts. The other 13 work for everyone. Before v1.5, only Ruby was gated; Limestone, Lithium, Clay, Scoria and Obsidian registered on base-game installs and pointed at items that build strips out.
 >
 > **Removed in v1.5:** the Uranium Rod and Ren kits. The Sept-2026 game update deleted their `D_ItemsStatic` rows, so the kit those recipes produced has no mesh, icon or use. Vanilla's own workshop entries for them are broken the same way — nothing a mod can repair.
+>
+> **Ren back in v1.6:** game build 27282474 restored the Ren kit's `D_ItemsStatic` row, so its recipe is back. That row, and the `Ren_Stack_100` it opens to, are gated `Ursa` (the Penned Pals Pack), so the recipe uses the same gate: it only shows when the kit can exist. Uranium Rod (and Salt) still have no item data and stay out.
 
 ## Available At
 
@@ -105,6 +113,9 @@ Repacks raw resources back into the standard UDA kit format. Useful for **cuttin
 
 ## Changelog
 
+
+### v1.6 (2026-12-10)
+- Added the Ren kit recipe back: 100 Ren -> 1 UDA Ren Resource Supply kit (the kit opens to 100 Ren). It was removed in v1.5 because the kit had no item data; the current game build gives it item data again, and Ren already works as a recipe input in vanilla shop recipes. Gated behind the Penned Pals Pack (feature level `Ursa`), the same gate as the kit's item data and the 100 Ren it opens to, so the recipe only shows when the kit can exist. 20 recipes.
 
 ### v1.5.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

@@ -1,8 +1,8 @@
 {
   "name": "Resource Repacker",
   "author": "AgentKush",
-  "version": "1.5.1",
-  "description": "v1.5.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.6",
+  "description": "v1.6: Added the Ren kit back (100 Ren -> 1 kit, needs the Penned Pals Pack like the kit). 20 repack recipes.",
   "fileName": "Resource_Repacker",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Resource_Repacker.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Resource_Repacker/README.md",
@@ -2870,6 +2870,160 @@
           "Metadata": {
             "RequiredFeatureLevel": {
               "RowName": "DangerousHorizons"
+            }
+          }
+        },
+        {
+          "Name": "Meta_Resource_Pack_Ren",
+          "RequiredMillijoules": 2000,
+          "RecipeSets": [
+            {
+              "RowName": "Character",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Crafting_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Anvil_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Anvil_Bench_T3",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Anvil_Bench_T4",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Armor_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Advanced_Armor_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Armor_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Carpentry_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Carpentry_Bench_T4",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Masonry_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Masonry_Bench_T3",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Masonry_Bench_T4",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Machining_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Fabricator",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Manufacturer",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Alteration_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Advanced_Alteration_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Chemistry_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Glassworking_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Herbalism_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Medicine_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Animal_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Butchery_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Advanced_Butchery_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Kitchen_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Advanced_Kitchen_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Trophy_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Rustic_Decorations_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Fishing_Bench_Recipes",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 100
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Resource_Pack_Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 1,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Default"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "Ursa"
             }
           }
         }
