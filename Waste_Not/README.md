@@ -2,7 +2,7 @@
 
 # Waste Not
 
-[![Version](https://img.shields.io/badge/v2.3.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.3.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/CritFail%20%28Updated%20by%20AgentKush%29-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -18,7 +18,7 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 Better secondary resources from mining in Icarus.
 
 **Author:** CritFail (Updated by AgentKush)  
-**Version:** 2.3  
+**Version:** 2.3.2  
 
 ---
 
@@ -72,7 +72,9 @@ Most mineable deposits now drop something useful as a secondary resource instead
 | Sulfur (Dense) | Sulfur |
 | Silica (Dense) | Silica |
 
-**Total: 26 deposit types given a new secondary resource** (of the game's 33)
+**Total: 26 deposit types given a new secondary resource** (of the game's 35)
+
+The mod sends 32 rows: these 26, plus 6 that keep their vanilla values (Limestone Normal and Dense, Salt, Exotic, Frozen Ore, Research). Not touched: the random-resource deposit and the two Lead deposits (Lead Ore has no item in the game yet).
 
 ---
 
@@ -84,6 +86,9 @@ Most mineable deposits now drop something useful as a secondary resource instead
 
 ## Changelog
 
+### v2.3.2 (2026-12-10)
+- Fixed the counts in this readme and the .txt: 26 deposits changed, 32 rows sent, 35 deposit types in the game (was "26 of 33" / "33 covered"). No gameplay change.
+
 ### v2.3.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.
 
@@ -92,7 +97,7 @@ Most mineable deposits now drop something useful as a secondary resource instead
 - Removed the `Random_Normal` row: it gave the random-resource deposit a Stone primary that vanilla leaves unset and was not listed anywhere. That deposit is back to vanilla.
 
 ### v2.2
-- Current release at the time: originally by CritFail, updated by AgentKush for the current game build. Earlier version history was not recorded.
+- Current release at the time. 33 rows sent, including `Random_Normal` (removed in 2.3). Originally by CritFail, updated by AgentKush for the current game build. Earlier version history was not recorded.
 
 ---
 

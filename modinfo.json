@@ -256,9 +256,9 @@
     {
       "name": "Waste Not",
       "author": "CritFail (Updated by AgentKush)",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "compatibility": "All",
-      "description": "Mining yields useful secondary resources instead of Stone. Normal ores give bonus of the same type, dense metal ores drop Exotics. Coal gives Charcoal, Ice gives Oxite. Covers all 33 mineable deposit types.",
+      "description": "Mining yields useful secondary resources instead of Stone. Normal ores give bonus of the same type, dense metal ores drop Exotics. Coal gives Charcoal, Ice gives Oxite. Changes 26 of the game's 35 deposit types.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Waste_Not.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Waste_Not/README.md",
       "files": {
