@@ -316,9 +316,9 @@
     {
       "name": "Creature Drop Enhancer",
       "author": "AgentKush",
-      "version": "1.2.1",
+      "version": "1.3",
       "compatibility": "All",
-      "description": "Doubles all creature butchery and skinning outputs across 62 recipes. 2x leather, bone, fur, meat, and rare drops.",
+      "description": "Doubles all creature butchery and skinning outputs across 84 recipes. 2x leather, bone, fur, meat, and rare drops.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Creature_Drop_Enhancer.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Creature_Drop_Enhancer/README.md",
       "files": {

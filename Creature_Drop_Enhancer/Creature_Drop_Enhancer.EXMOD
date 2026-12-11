@@ -1,8 +1,8 @@
 {
   "name": "Creature Drop Enhancer",
   "author": "AgentKush",
-  "version": "1.2.1",
-  "description": "v1.2.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.3",
+  "description": "v1.3: Doubles skinning drops for 7 more creatures (5 new pets, tame wolf, Orka mount); 84 recipes; Fatty T-Bone name now matches the game.",
   "fileName": "Creature_Drop_Enhancer",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Creature_Drop_Enhancer.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Creature_Drop_Enhancer/README.md",
@@ -962,7 +962,7 @@
             },
             {
               "Element": {
-                "RowName": "Fatty_TBone",
+                "RowName": "Fatty_Tbone",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 4,
@@ -2195,7 +2195,7 @@
           "Outputs": [
             {
               "Element": {
-                "RowName": "Fatty_TBone",
+                "RowName": "Fatty_Tbone",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -3015,6 +3015,264 @@
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Bunny_A",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 8,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Fur",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Bunny_B",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 8,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Fur",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Fox_A",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 8,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Fur",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Lizard_A",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 8,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Leather",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Tortoise_A",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 8,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Leather",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Conifer_Wolf_Tame",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 6,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Leather",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 60,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Fur",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 12,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 40,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Stringy_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 4,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "RequiredMillijoules": 0
+        },
+        {
+          "Name": "Carcass_Orka_Mount",
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Raw_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 24,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Leather",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 60,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bone",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 16,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "White_Meat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 40,
               "DynamicProperties": [],
               "Alterations": []
             }

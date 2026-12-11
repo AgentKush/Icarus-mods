@@ -1,6 +1,6 @@
 Creature_Drop_Enhancer_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.2.1
+Mod Version: 1.3
 
 Author: AgentKush
 
@@ -9,9 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Doubles all creature butchery and skinning outputs across 62 recipes. 2x leather, bone, fur, meat, and rare drops from every creature.
+Doubles all creature butchery and skinning outputs across 84 recipes. 2x leather, bone, fur, meat, and rare drops from every creature.
 
 
+
+Ver 1.3
+Doubled skinning drops for 7 more creatures: the 5 new pets (Bunny A and B, Fox, Lizard, Tortoise), the tame Conifer wolf and the Orka mount. 84 recipes in all. The Fatty T-Bone output name (BatDog carcass and cow butchery) now matches the game spelling.
 
 Ver 1.2.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -25,7 +28,7 @@ Ver 1.0
 Initial release, 62 recipes doubled.
 
 ## Files Modified:
-  Crafting-D_ProcessorRecipes (62 entries)
+  Crafting-D_ProcessorRecipes (84 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager
