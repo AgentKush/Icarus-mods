@@ -171,9 +171,9 @@
     {
       "name": "Faster Crafting",
       "author": "AgentKush",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "compatibility": "All",
-      "description": "Halves crafting time on all 2,235 recipes across every workbench, recomputed from the current game values. Minimum 500 MJ for water recipes.",
+      "description": "Halves crafting time on all 2,327 recipes across every workbench, recomputed from the current game values. Minimum 500 MJ for water recipes.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Faster_Crafting.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Faster_Crafting/README.md",
       "files": {

@@ -68,7 +68,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [FastProcessing 15x](FastProcessing_All_15x) | `5.3` | 15× faster | 2,327 |
 | [FastProcessing 25x](FastProcessing_All_25x) | `5.3` | 25× faster | 2,327 |
 | [FastProcessing Instant](FastProcessing_Instant) | `5.3` | Instant | 2,327 |
-| [⚒️ Faster Crafting](Faster_Crafting) | `1.7.1` | 2× faster | 2,235 |
+| [⚒️ Faster Crafting](Faster_Crafting) | `1.7.2` | 2× faster | 2,327 |
 
 *All six cover every recipe in the game — passive processors and workbench crafting alike. They do **not** stack; pick the speed you want.*
 

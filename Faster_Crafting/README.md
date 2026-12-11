@@ -2,12 +2,12 @@
 
 # Faster Crafting
 
-[![Version](https://img.shields.io/badge/v1.7.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.7.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Halves crafting time on all 2,235 recipes across every workbench. Minimum 500 MJ for water recipes
+Halves crafting time on all 2,327 recipes across every workbench. Minimum 500 MJ for water recipes
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -32,6 +32,9 @@ Import `Faster_Crafting.EXMODZ` via Icarus Mod Manager.
 
 ## Changelog
 
+
+### v1.7.2 (2026-12-10)
+- Added the 92 recipes from recent game updates (new animals, trophies, collars, bandanas, decor, chain link and heavy glass pieces), each 2x faster than vanilla. 2,327 recipes.
 
 ### v1.7.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

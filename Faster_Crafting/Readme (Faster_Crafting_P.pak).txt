@@ -1,6 +1,6 @@
 Faster_Crafting_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.7.1
+Mod Version: 1.7.2
 
 Author: AgentKush
 
@@ -9,8 +9,13 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-All crafting and processing 2x faster. 2235 recipes rebuilt from the November 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
+All crafting and processing 2x faster. 2327 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
 
+
+Ver 1.7.2
+Added the 92 recipes from recent game updates (new animals, trophies,
+collars, bandanas, decor, chain link and heavy glass pieces), each 2x faster
+than vanilla. 2,327 recipes.
 
 Ver 1.7.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -24,7 +29,7 @@ recipes whose vanilla cost the game has changed, removes the 2 recipes the game 
 and adds the 62 it has gained. 2,235 recipes.
 
 Ver 1.6
-Reverted the v4.9 over-correction of the Scoria roof corner recipe — the game's recipe name really is the misspelled "Scoria_Bick_Roof_Corner", so the mod now matches it and that recipe gets the speed boost again.
+Reverted the v4.9 over-correction of the Scoria roof corner recipe - the game's recipe name really is the misspelled "Scoria_Bick_Roof_Corner", so the mod now matches it and that recipe gets the speed boost again.
 
 Ver 1.5
 Fixed two recipe-name typos: Clay_Bick_Roof_Corner -> Clay_Brick_Roof_Corner and
@@ -41,7 +46,7 @@ Ver 1.0
 Initial release, 952 recipes halved.
 
 ## Files Modified:
-  Crafting-D_ProcessorRecipes (2235 entries)
+  Crafting-D_ProcessorRecipes (2327 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager
