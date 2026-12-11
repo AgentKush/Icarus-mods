@@ -1,8 +1,8 @@
 {
   "name": "Faster Harvest Tools",
   "author": "AgentKush",
-  "version": "1.0.1",
-  "description": "v1.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.0.2",
+  "description": "v1.0.2: All tools now get exact 2x values from the current game data (no more rounding to whole numbers).",
   "fileName": "Faster_Harvest_Tools",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Faster_Harvest_Tools.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Faster_Harvest_Tools/README.md",
@@ -17,67 +17,67 @@
           "Name": "Stone_Axe"
         },
         {
-          "Felling_Efficiency": 2,
+          "Felling_Efficiency": 2.5,
           "Felling_Damage": 60,
           "Name": "Meta_Axe_Printed"
         },
         {
-          "Felling_Efficiency": 2,
+          "Felling_Efficiency": 2.5,
           "Felling_Damage": 100,
           "Name": "Metal_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.6,
           "Felling_Damage": 110,
           "Name": "Obsidian_Axe"
         },
         {
-          "Felling_Efficiency": 2,
+          "Felling_Efficiency": 2.5,
           "Felling_Damage": 100,
           "Name": "Meta_Axe_Shengong"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.6,
           "Felling_Damage": 100,
           "Name": "Meta_Axe_Inaris"
         },
         {
-          "Felling_Efficiency": 2,
+          "Felling_Efficiency": 2.5,
           "Felling_Damage": 100,
           "Name": "Meta_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.6,
           "Felling_Damage": 100,
           "Name": "Steel_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.66,
           "Felling_Damage": 150,
           "Name": "Platnium_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.66,
           "Felling_Damage": 150,
           "Name": "Cold_Steel_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.6,
           "Felling_Damage": 120,
           "Name": "Meta_Axe_Larkwell"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.6,
           "Felling_Damage": 120,
           "Name": "Meta_Axe_Shengong_Echo"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.8,
           "Felling_Damage": 160,
           "Name": "Titanium_Axe"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.8,
           "Felling_Damage": 160,
           "Name": "Iron_Wood_Axe"
         },
@@ -86,51 +86,51 @@
           "Name": "Stone_Pickaxe"
         },
         {
-          "Mining_Efficiency": 2,
+          "Mining_Efficiency": 2.3,
           "Name": "Meta_Pickaxe_Printed"
         },
         {
-          "Mining_Efficiency": 2,
+          "Mining_Efficiency": 2.5,
           "Name": "Metal_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.6,
           "Name": "Obsidian_Pickaxe"
         },
         {
-          "Mining_Efficiency": 2,
+          "Mining_Efficiency": 2.5,
           "Name": "Meta_Pickaxe_Shengong"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.66,
           "Name": "Meta_Pickaxe_Inaris"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.6,
           "Name": "Steel_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.66,
           "Name": "Platnium_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.66,
           "Name": "Cold_Steel_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.66,
           "Name": "Meta_Pickaxe_Larkwell"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 1.66,
           "Name": "Meta_Pickaxe_Shengong_Echo"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.8,
           "Name": "Titanium_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 1.8,
           "Name": "Iron_Wood_Pickaxe"
         },
         {
@@ -150,7 +150,7 @@
           "Name": "Bone_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 3.5,
           "Name": "Caveworm_Knife"
         },
         {
@@ -158,7 +158,7 @@
           "Name": "Metal_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.3,
           "Name": "Obsidian_Knife"
         },
         {
@@ -166,11 +166,11 @@
           "Name": "Meta_Knife_Shengong"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Sandworm_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Meta_Knife_Inaris"
         },
         {
@@ -178,12 +178,12 @@
           "Name": "Steel_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 3.5,
           "Name": "Combat_Knife"
         },
         {
           "Reaping_Efficiency": 2,
-          "Skinning_Efficiency": 2,
+          "Skinning_Efficiency": 2.2,
           "Name": "Machete"
         },
         {
@@ -191,7 +191,7 @@
           "Name": "Meta_Knife_Larkwell"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 3.5,
           "Name": "Meta_Knife_Shengong_Echo"
         },
         {
@@ -203,11 +203,11 @@
           "Name": "Cold_Steel_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Titanium_Knife"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Iron_Wood_Knife"
         },
         {
@@ -219,11 +219,11 @@
           "Name": "Bone_Sickle"
         },
         {
-          "Reaping_Efficiency": 2,
+          "Reaping_Efficiency": 2.5,
           "Name": "Meta_Sickle_Printed"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.5,
           "Name": "Meta_Sickle_Larkwell"
         },
         {
@@ -235,32 +235,32 @@
           "Name": "Obsidian_Sickle"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.5,
           "Name": "Platnium_Sickle"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.5,
           "Name": "Cold_Steel_Sickle"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.7,
           "Name": "Titanium_Sickle"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.7,
           "Name": "Iron_Wood_Sickle"
         },
         {
-          "Reaping_Efficiency": 4,
-          "Skinning_Efficiency": 2,
+          "Reaping_Efficiency": 3.5,
+          "Skinning_Efficiency": 2.5,
           "Name": "Meta_Sickle_Inaris_Skinning"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.5,
           "Name": "Meta_Sickle_Shengong"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.5,
           "Name": "Meta_Sickle_Elemental"
         },
         {
@@ -281,32 +281,32 @@
           "Name": "Scyther_Pickaxe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.7,
           "Name": "Meta_Pickaxe_Shengong_Advanced"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.9,
           "Name": "LegendaryWeapon_GolemGauntlet"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Blackwolf_Knife"
         },
         {
-          "Felling_Efficiency": 3,
+          "Felling_Efficiency": 2.8,
           "Felling_Damage": 160,
           "Name": "Lithium_Axe"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.8,
           "Name": "Lithium_Pickaxe"
         },
         {
-          "Skinning_Efficiency": 4,
+          "Skinning_Efficiency": 4.5,
           "Name": "Lithium_Knife"
         },
         {
-          "Reaping_Efficiency": 4,
+          "Reaping_Efficiency": 3.7,
           "Name": "Lithium_Sickle"
         },
         {
@@ -314,12 +314,12 @@
           "Name": "Jackhammer"
         },
         {
-          "Felling_Efficiency": 2,
+          "Felling_Efficiency": 1.8,
           "Felling_Damage": 100,
           "Name": "Chainsaw"
         },
         {
-          "Mining_Efficiency": 3,
+          "Mining_Efficiency": 2.6,
           "Name": "Mining_Laser"
         },
         {
