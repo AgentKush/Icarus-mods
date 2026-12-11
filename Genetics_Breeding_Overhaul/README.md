@@ -2,7 +2,7 @@
 
 # Genetics & Breeding Overhaul
 
-[![Version](https://img.shields.io/badge/v1.0.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.0.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/Homestead%20DLC-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -25,6 +25,8 @@ All values come from the in-game **Genetics talent tree** — this mod doubles t
 - **2x faster gestation & recovery** — `Genetics_GestationSpeed` and `Genetics_RecoverySpeed`.
 - **2x lineage mutation** — `Genetics_Lineage`, for faster bloodline shifts.
 - **2x better wild stock** — `Genetics_WildGenome` / `WildBloodline` / `WildPhenome`, so wild-caught creatures start with better genes.
+- **2x tame XP** — `Genetics_Experience` (now +6/+10/+20%), so tames level faster.
+- **2x reduced threat** — `Genetics_Reduced_Threat` (now -6/-10/-20% animal threat).
 
 Plus a **bloodline rarity rebalance** so selective breeding actually pays off:
 
@@ -37,11 +39,12 @@ No base creature combat stats and no genotype value curves — so it layers clea
 
 ## Files Modified
 
-- `Talents-D_Talents` (11 genetics talents — boosted rewards)
+- `Talents-D_Talents` (13 genetics talents — boosted rewards)
 - `AI-D_GeneticLineages` (2 entries — Wild + Alpha rarity)
 
 ## Version History
 
+- **v1.0.2** - Tame XP (`Genetics_Experience`) and reduced threat (`Genetics_Reduced_Threat`) talents now doubled too. 13 genetics talents in all.
 - **v1.0.1** - New icon and banner, drawn from the mod's live data. No gameplay change.
 - **v1.0** - Initial release. 2x genetics talent rewards (mutation / twins / gestation / recovery / lineage / wild genetics) + bloodline rarity rebalance.
 

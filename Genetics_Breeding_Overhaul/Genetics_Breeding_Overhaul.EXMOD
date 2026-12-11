@@ -1,8 +1,8 @@
 {
   "name": "Genetics & Breeding Overhaul",
   "author": "AgentKush",
-  "version": "1.0.1",
-  "description": "v1.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.0.2",
+  "description": "v1.0.2: Tame XP and reduced threat talents now doubled too (13 genetics talents).",
   "fileName": "Genetics_Breeding_Overhaul",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Genetics_Breeding_Overhaul.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Genetics_Breeding_Overhaul/README.md",
@@ -242,6 +242,52 @@
             {
               "GrantedStats": {
                 "(Value=\"BaseChanceForRarerWildCreaturesCosmetics_%\")": 50
+              },
+              "GrantedFlags": []
+            }
+          ]
+        },
+        {
+          "Name": "Genetics_Experience",
+          "Rewards": [
+            {
+              "GrantedStats": {
+                "(Value=\"BaseTamedCreatureExperience_+%\")": 6
+              },
+              "GrantedFlags": []
+            },
+            {
+              "GrantedStats": {
+                "(Value=\"BaseTamedCreatureExperience_+%\")": 10
+              },
+              "GrantedFlags": []
+            },
+            {
+              "GrantedStats": {
+                "(Value=\"BaseTamedCreatureExperience_+%\")": 20
+              },
+              "GrantedFlags": []
+            }
+          ]
+        },
+        {
+          "Name": "Genetics_Reduced_Threat",
+          "Rewards": [
+            {
+              "GrantedStats": {
+                "(Value=\"BaseAnimalThreatModifier_+%\")": -6
+              },
+              "GrantedFlags": []
+            },
+            {
+              "GrantedStats": {
+                "(Value=\"BaseAnimalThreatModifier_+%\")": -10
+              },
+              "GrantedFlags": []
+            },
+            {
+              "GrantedStats": {
+                "(Value=\"BaseAnimalThreatModifier_+%\")": -20
               },
               "GrantedFlags": []
             }
