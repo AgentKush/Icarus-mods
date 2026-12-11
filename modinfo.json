@@ -304,9 +304,9 @@
     {
       "name": "Stack Size Overhaul",
       "author": "AgentKush",
-      "version": "1.5.1",
+      "version": "1.6",
       "compatibility": "All",
-      "description": "Increases stack sizes on 1,258 items: resources, ammo and ores 5x, everything else 3x, capped at 9999.",
+      "description": "Increases stack sizes on 1,370 items: resources, ammo and ores 5x, everything else 3x, capped at 9999.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Stack_Size_Overhaul.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Stack_Size_Overhaul/README.md",
       "files": {

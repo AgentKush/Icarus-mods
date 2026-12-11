@@ -1,8 +1,8 @@
 {
   "name": "Stack Size Overhaul",
   "author": "AgentKush",
-  "version": "1.5.1",
-  "description": "v1.5.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.6",
+  "description": "v1.6: Fixed 9 crop, seed and gruel stacks that were smaller than vanilla, put 34 older rows back on the 3x rule (grenades, onion/garlic/agave/prickly pear foods, fuel brick, terraforming dust and more), removed a dead Item_Cobalt_Ingot entry, added 110 missing stackable items (1,370 total).",
   "fileName": "Stack_Size_Overhaul",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Stack_Size_Overhaul.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Stack_Size_Overhaul/README.md",
@@ -246,15 +246,15 @@
         },
         {
           "Name": "Item_Frag_Grenade",
-          "MaxStack": 15
+          "MaxStack": 30
         },
         {
           "Name": "Item_Frag_Grenade_Impact",
-          "MaxStack": 15
+          "MaxStack": 30
         },
         {
           "Name": "Item_Smoke_Grenade",
-          "MaxStack": 15
+          "MaxStack": 30
         },
         {
           "Name": "Item_Carbon_Arrow",
@@ -2898,7 +2898,7 @@
         },
         {
           "Name": "Item_Packed_Fuel_Brick",
-          "MaxStack": 300
+          "MaxStack": 75
         },
         {
           "Name": "Item_Animal_Feed_Squash",
@@ -3158,7 +3158,7 @@
         },
         {
           "Name": "Item_Slug_Grenade",
-          "MaxStack": 15
+          "MaxStack": 30
         },
         {
           "Name": "Item_Slug_Slime",
@@ -3298,7 +3298,7 @@
         },
         {
           "Name": "Item_Ape_Grenade",
-          "MaxStack": 15
+          "MaxStack": 30
         },
         {
           "Name": "Item_Cat_Boss_Tonic",
@@ -4233,10 +4233,6 @@
           "MaxStack": 500
         },
         {
-          "Name": "Item_Cobalt_Ingot",
-          "MaxStack": 100
-        },
-        {
           "Name": "Pyritic_Crust_Lithium",
           "MaxStack": 150
         },
@@ -4574,7 +4570,7 @@
         },
         {
           "Name": "Item_Terraforming_Dust",
-          "MaxStack": 600
+          "MaxStack": 1500
         },
         {
           "Name": "Item_AntiRadiation_Tonic",
@@ -4886,147 +4882,147 @@
         },
         {
           "Name": "Item_Agave",
-          "MaxStack": 50
+          "MaxStack": 300
         },
         {
           "Name": "Item_Agave_Seed",
-          "MaxStack": 100
+          "MaxStack": 2000
         },
         {
           "Name": "Item_Agave_Syrup",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Animal_Gruel_Rotten",
-          "MaxStack": 20
+          "MaxStack": 75
         },
         {
           "Name": "Item_Animal_Silage",
-          "MaxStack": 50
+          "MaxStack": 150
         },
         {
           "Name": "Item_Caramelized_Onions",
-          "MaxStack": 50
+          "MaxStack": 30
         },
         {
           "Name": "Item_Cooked_Agave",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Cooked_Garlic",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Cooked_Onion",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Cooked_PricklyPear",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Fertility_Serum_Raptor",
-          "MaxStack": 10
+          "MaxStack": 30
         },
         {
           "Name": "Item_Fertility_Serum_Slinker",
-          "MaxStack": 10
+          "MaxStack": 30
         },
         {
           "Name": "Item_French_Onion_Soup",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Garlic",
-          "MaxStack": 50
+          "MaxStack": 300
         },
         {
           "Name": "Item_Garlic_Bread",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Garlic_Butter",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Garlic_Pizza",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Garlic_Seed",
-          "MaxStack": 100
+          "MaxStack": 2000
         },
         {
           "Name": "Item_Glazed_Carrots",
-          "MaxStack": 10
+          "MaxStack": 30
         },
         {
           "Name": "Item_Onion",
-          "MaxStack": 50
+          "MaxStack": 300
         },
         {
           "Name": "Item_Onion_Rings",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Onion_Seed",
-          "MaxStack": 100
+          "MaxStack": 2000
         },
         {
           "Name": "Item_Onion_Souffle",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_PricklyPear",
-          "MaxStack": 50
+          "MaxStack": 300
         },
         {
           "Name": "Item_PricklyPear_Jelly",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_PricklyPear_Margarita",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_PricklyPear_Muffins",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_PricklyPear_Seed",
-          "MaxStack": 100
+          "MaxStack": 2000
         },
         {
           "Name": "Item_Pumpkin_Pie",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Sandwyrm_Queen_Head",
-          "MaxStack": 5
+          "MaxStack": 15
         },
         {
           "Name": "Item_Smoked_Garlic",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Tequila",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Truffle_Fries",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Truffle_Vodka",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Vodka",
-          "MaxStack": 20
+          "MaxStack": 30
         },
         {
           "Name": "Item_Yeti_Head",
-          "MaxStack": 5
+          "MaxStack": 15
         },
         {
           "Name": "Item_Fertility_Serum_Wolf",
@@ -5055,6 +5051,446 @@
         {
           "Name": "Item_Limestone_Roof_CurvedAngles",
           "MaxStack": 100
+        },
+        {
+          "Name": "Item_Radiation_Grenade",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Molotov",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_EMP_Grenade",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Meta_Frag_Larkwell",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Rock_Golem_Grenade",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Sandwyrm_Wing",
+          "MaxStack": 75
+        },
+        {
+          "Name": "Item_Sawblade",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Radiation_Broodling_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Radiation_Broodling_Trophy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Fertility_Serum_Boar",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Dead_Colonist",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fertility_Serum_Tundra_Monkey",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fertility_Serum_Orka",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fertility_Serum_Storca",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Wood_Floor_Refined_Curved",
+          "MaxStack": 100
+        },
+        {
+          "Name": "Item_Mission_Tranquilizer_Dart",
+          "MaxStack": 300
+        },
+        {
+          "Name": "Item_Fertility_Serum_SwampBird",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_AntiRadiation_Stew",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_RadBoss_Claw",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_RadBoss_Carapace",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Animal_Virus",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_DNA_Serum",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_RadBoss_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Prospector_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Abomination_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Mutation_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Rudimentary_Smoke",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Rudimentary_Grenade",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Mission_Bull",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Weapon_Rack_T2",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Weapon_Rack_T3",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Weapon_Rack_T4",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_RadBoss_Residue",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Mission_Pillar_Sample",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Prop_Colony_Sign",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Prop_Colony_Poster",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Prop_Colony_Pamphlet",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Prop_Colony_Corkboard",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Roast_Rabbit",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Critter",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Fowl",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Fish",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Reptile_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Venison_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Panther_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Pork_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Exotic_Meat_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Mutton_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Roast_Wolf_Piece",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Radiation_Bomber_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Radiation_Bomber_Trophy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Prospector_Trophy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Abomination_Trophy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Irradiated_Mutation_Trophy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Fertility_Serum_Tusker",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Slinker_Jungle_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Prop_Rad_Polaroid",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Prop_Rad_Metal_Sign",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Prop_Rad_Paper_Poster",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Storca_Jungle_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_CreatureBait_Kiwi",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Elegant_Horse_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Tropical_Bird_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Giant_Beetle_Head",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Prop_Glass_Display_Cabinet",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Pyritic_Crust_Lead",
+          "MaxStack": 150
+        },
+        {
+          "Name": "Item_Bandage_Poultice",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Dried_Fish_Chunks",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fish_Chowder",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Freshwater_Tartare",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Pickled_Saltwater_Fillet",
+          "MaxStack": 100
+        },
+        {
+          "Name": "Item_Fish_And_Chips",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fish_Roll",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Smoked_Fillet_Sandwich",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Coconut_Fish_Curry",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Chilled_Fish_Platter",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Trophy_Fish_Feast",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Fish_Paste",
+          "MaxStack": 300
+        },
+        {
+          "Name": "Item_Fertility_Serum_Mammoth_Arctic",
+          "MaxStack": 30
+        },
+        {
+          "Name": "Item_Bunny_Head_A1",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Bunny_Head_A2",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Tortoise_Head_A1",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Tortoise_Head_A2",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Tortoise_Head_A3",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Tortoise_Head_A4",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Fox_Head_A1",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Fox_Head_A2",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A1",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A2",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Chain_Link_Floor",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Chain_Link_Wall",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Chain_Link_Ramp",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Heavy_Glass_Floor",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Heavy_Glass_Wall",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Heavy_Glass_Ramp",
+          "MaxStack": 60
+        },
+        {
+          "Name": "Item_Faux_Log",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Fox_Head_A3",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A3",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A4",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A5",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A6",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A7",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A8",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Lizard_Head_A9",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Faux_Rock_Forest",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Faux_Rock_Arctic",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Faux_Rock_Mossy",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Faux_Rock_Volcanic",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Faux_Rock_Desert",
+          "MaxStack": 15
+        },
+        {
+          "Name": "Item_Bunny_Head_B1",
+          "MaxStack": 15
         }
       ]
     }

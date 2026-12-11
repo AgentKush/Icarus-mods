@@ -105,7 +105,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🥩 No Food Spoilage](No_Food_Spoilage) | `2.3.1` | All food and volatiles never spoil · 33 decayable entries · 122 composter recipes |
 | [⏱️ Extended Spoil Timers](Extended_Spoil_Timers) | `1.2.1` | Food 5× longer · Other decay 3× longer · 32 items *(not compatible with No Food Spoilage)* |
 | [🔩 Indestructible Tools & Weapons](Indestructible_Tools_Weapons) | `1.9.1` | 210 items set to max durability — tools, weapons, armor, buildings, crafting stations |
-| [📦 Stack Size Overhaul](Stack_Size_Overhaul) | `1.5.1` | 1,261 items — most 3×, resources/ammo 5×, cap 9,999 |
+| [📦 Stack Size Overhaul](Stack_Size_Overhaul) | `1.6` | 1,370 items — most 3×, resources/ammo 5×, cap 9,999 |
 | [🪶 Lightweight Hauling](Lightweight_Hauling) | `1.0.1` | 54 resources weigh 50% less — ores, ingots & raw materials for easier hauling |
 | [🐾 Creature Drop Enhancer](Creature_Drop_Enhancer) | `1.2.1` | 2× all butchery and skinning outputs across 77 recipes |
 | [⛏️ Faster Harvest Tools](Faster_Harvest_Tools) | `1.0.2` | 2× yield from every gathering tool — mining, felling, reaping & skinning (74 tools) |
