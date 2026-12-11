@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.6.1
+Mod Version: 5.7
 
 Author: AgentKush
 
@@ -9,7 +9,18 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-2727 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+2849 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+
+Ver 5.7
+Added 122 kits for new game items: the 19 new workshop pets (3 bunnies, 3 foxes,
+9 lizards and 4 tortoises), vestiges and trophies for the bunny, fox, lizard and
+tortoise (38), 40 pet collars and bandanas, the MXC Dehumidifier and the Inaris
+Lantern (missed earlier) from the workshop, the fish pond and large fish pond,
+3 terrariums, 5 faux boulders, faux log, butterfly hutch, birdhouse and garden
+waterfall, chain-link and fortified glass floor, wall and ramp, the paint brush,
+the captured bear cub and the woolly mammoth fertility serum. Each kit sits in the
+next free slots of its category and is priced like the closest existing kit.
+2849 individual item kits.
 
 Ver 5.6.1
 Removed the Fish Roll and Chilled Fish Platter kits: the game removed both foods in its
@@ -120,14 +131,14 @@ Added 657 new kits.
      on every player's PC.
 
 ## Files Modified:
-  Items-D_ItemsStatic          (2728 entries)
-  Traits-D_Itemable            (2728 entries)
-  Items-D_ItemTemplate         (2728 entries)
-  Traits-D_Consumable          (2728 entries)
+  Items-D_ItemsStatic          (2849 entries)
+  Traits-D_Itemable            (2849 entries)
+  Items-D_ItemTemplate         (2849 entries)
+  Traits-D_Consumable          (2849 entries)
   Talents-D_TalentArchetypes   (1 entry)
   Talents-D_TalentTrees        (1 entry)
-  Talents-D_Talents            (2728 entries)
-  MetaWorkshop-D_WorkshopItems (2728 entries)
+  Talents-D_Talents            (2849 entries)
+  MetaWorkshop-D_WorkshopItems (2849 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager
