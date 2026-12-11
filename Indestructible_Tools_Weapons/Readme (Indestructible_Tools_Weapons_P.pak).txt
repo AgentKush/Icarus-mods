@@ -1,6 +1,6 @@
 Indestructible_Tools_Weapons_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.9.1
+Mod Version: 1.10
 
 Author: AgentKush
 
@@ -9,8 +9,13 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-All tools, weapons, armor, buildings, doors, and crafting stations will never break. Sets durability to max cap (12,700,000).
+All tools, weapons, armor, buildings, doors, and crafting stations will never break. Sets durability to 12,700,000 (lightning rods 2,000,000).
 
+
+Ver 1.10
+Added the stone fortifications (Deployable_3000), the Carbon Fishing Rod and the T3 Backpack (213 total).
+The Sandwyrm chainsaw, Sandwyrm bow and Speeder bike now keep their game repair items.
+The target dummy, fire arrow, wood flare and rag torch no longer ask for stone to repair.
 
 Ver 1.9.1
 New icon and banner, drawn from the mod's live data. No gameplay change.
@@ -43,7 +48,7 @@ Ver 1.0
 Initial release.
 
 ## Files Modified:
-  Traits-D_Durable (210 entries)
+  Traits-D_Durable (213 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager

@@ -292,9 +292,9 @@
     {
       "name": "Indestructible Tools & Weapons",
       "author": "AgentKush",
-      "version": "1.9.1",
+      "version": "1.10",
       "compatibility": "All",
-      "description": "Maximum durability on all tools, weapons, armor, buildings, doors and crafting stations - 199 items modified to never break.",
+      "description": "Very high durability (12,700,000) on tools, weapons, armor, buildings, doors and crafting stations - 213 items modified to never break.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Indestructible_Tools_Weapons.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Indestructible_Tools_Weapons/README.md",
       "files": {

@@ -1,8 +1,8 @@
 {
   "name": "Indestructible Tools & Weapons",
   "author": "AgentKush",
-  "version": "1.9.1",
-  "description": "v1.9.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.10",
+  "description": "v1.10: Adds stone fortifications, carbon fishing rod and T3 backpack (213 total); Sandwyrm chainsaw, Sandwyrm bow and Speeder bike keep their repair items; target dummy, fire arrow, flare and torch no longer ask for stone to repair.",
   "fileName": "Indestructible_Tools_Weapons",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Indestructible_Tools_Weapons.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Indestructible_Tools_Weapons/README.md",
@@ -1206,6 +1206,19 @@
           ]
         },
         {
+          "Name": "Carbon_Fishing_Rod",
+          "Max_Durability": 12700000,
+          "ItemsForRepair": [
+            {
+              "Item": {
+                "RowName": "Carbon_Fiber",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Amount": 1
+            }
+          ]
+        },
+        {
           "Name": "Plough_Steel",
           "Max_Durability": 12700000,
           "ItemsForRepair": [
@@ -2074,6 +2087,19 @@
           ]
         },
         {
+          "Name": "T3_Backpack",
+          "Max_Durability": 12700000,
+          "ItemsForRepair": [
+            {
+              "Item": {
+                "RowName": "Advanced_Leather",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Amount": 1
+            }
+          ]
+        },
+        {
           "Name": "Solar_Backpack",
           "Max_Durability": 12700000,
           "ItemsForRepair": [
@@ -2381,6 +2407,11 @@
           "Destroyed_At_Zero": true
         },
         {
+          "Name": "Deployable_3000",
+          "Max_Durability": 12700000,
+          "Destroyed_At_Zero": true
+        },
+        {
           "Name": "Deployable_5000",
           "Max_Durability": 12700000,
           "Destroyed_At_Zero": true
@@ -2435,70 +2466,62 @@
         },
         {
           "Name": "LegendaryWeapon_Sandwyrm_Chainsaw",
-          "ItemsForRepair": [],
+          "ItemsForRepair": [
+            {
+              "Item": {
+                "RowName": "Meta_Repair_Item",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Amount": 1
+            }
+          ],
           "Max_Durability": 12700000
         },
         {
           "Name": "Sandwyrm_Bow",
-          "ItemsForRepair": [],
+          "ItemsForRepair": [
+            {
+              "Item": {
+                "RowName": "Sandwyrm_Egg",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Amount": 1
+            }
+          ],
           "Max_Durability": 12700000
         },
         {
           "Name": "Speeder_Bike",
-          "ItemsForRepair": [],
+          "ItemsForRepair": [
+            {
+              "Item": {
+                "RowName": "Compounds",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Amount": 1
+            }
+          ],
           "Max_Durability": 12700000
         },
         {
           "Name": "Target_Dummy",
           "Max_Durability": 12700000,
-          "ItemsForRepair": [
-            {
-              "Item": {
-                "RowName": "Stone",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Amount": 1
-            }
-          ]
+          "ItemsForRepair": []
         },
         {
           "Name": "Fire_Arrow",
           "Max_Durability": 12700000,
-          "ItemsForRepair": [
-            {
-              "Item": {
-                "RowName": "Stone",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Amount": 1
-            }
-          ]
+          "ItemsForRepair": []
         },
         {
           "Name": "Wood_Flare",
           "Max_Durability": 12700000,
-          "ItemsForRepair": [
-            {
-              "Item": {
-                "RowName": "Stone",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Amount": 1
-            }
-          ]
+          "ItemsForRepair": []
         },
         {
           "Name": "Wood_Rag_Torch",
           "Max_Durability": 12700000,
-          "ItemsForRepair": [
-            {
-              "Item": {
-                "RowName": "Stone",
-                "DataTableName": "D_ItemsStatic"
-              },
-              "Amount": 1
-            }
-          ]
+          "ItemsForRepair": []
         },
         {
           "Name": "Lithium_Axe",
