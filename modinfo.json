@@ -673,6 +673,18 @@
       "files": {
         "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Linked_Storage/Linked_Storage.EXMODZ"
       }
+    },
+    {
+      "name": "Workshop Scroll Bar",
+      "author": "AgentKush",
+      "version": "1.0",
+      "compatibility": "All",
+      "description": "A scroll bar for the Workshop side tabs, so every tab stays on screen however many tab mods you run. UI only: your own screen, no saves touched.",
+      "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Scroll_Bar.png",
+      "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Scroll_Bar/README.md",
+      "files": {
+        "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Scroll_Bar/Workshop_Scroll_Bar.EXMODZ"
+      }
     }
   ]
 }

@@ -54,5 +54,6 @@
   "UDA_Terminal_Laptop": "The exchange terminal as a placeable laptop",
   "War_Beasts": "Tames that hit harder and survive fights",
   "Waste_Not": "Mining gives useful resources, not Stone",
-  "Workshop_Recyclers": "Recycle, deconstruct and incinerate items"
+  "Workshop_Recyclers": "Recycle, deconstruct and incinerate items",
+  "Workshop_Scroll_Bar": "A scroll bar for the Workshop side tabs"
 }

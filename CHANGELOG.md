@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-11
+
+- **Workshop Scroll Bar** `v1.0` — NEW MOD. The Workshop side tabs get a scroll bar, so every tab stays on screen and clickable however many Workshop tab mods you run (tested with 33 tabs). UI only: it replaces the game's Workshop screen (`UMG_TalentView_Workshop`) and touches no saves.
+
 ## 2026-12-10
 
 - **Bestiary Fix** retired. The game now has both of its fixes (Sulfur Worm kill XP and the Geothermal Spider skinning event), so the mod no longer changes anything. Its last release (v1.1.1) cut the game's Sulfur Worm kill XP from 2000 to 500, so remove it if you still have it installed.

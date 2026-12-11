@@ -1,10 +1,10 @@
 <div align="center">
 
-<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=6" alt="AgentKush's Icarus Mods — 56 free mods for Icarus: First Cohort" width="840"></a>
+<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=7" alt="AgentKush's Icarus Mods — 57 free mods for Icarus: First Cohort" width="840"></a>
 
 # AgentKush's Icarus Mods
 
-[![Mods](https://img.shields.io/badge/56_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
+[![Mods](https://img.shields.io/badge/57_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
 [![Data Entries](https://img.shields.io/badge/44%2C230-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
 [![Recipes](https://img.shields.io/badge/20%2C058-Recipes-0d1117?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1e2e)]()
 [![Free](https://img.shields.io/badge/100%25-Free_to_Use-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1e2e)]()
@@ -44,6 +44,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [⛏️ Passive Ore Extractor Drills](Passive_Ore_Extractor_Drills) | `7.8.2` | 23 passive ore extractors — one per ore type · Workshop purchasable · Infinite extraction |
 | [💻 UDA Terminal Laptop](UDA_Terminal_Laptop) | `2.2.1` | 🔧 Reskins the Orbital Exchange Interface into a laptop · place indoors and on benches · free recipe |
 | [📍 Survey Markers](Survey_Markers) | `1.0` | A cheap, light Portable Beacon made by hand — 6 Stick, 10 Fiber, 4 Stone for 2 · 0.5 kg · stacks to 20 · name, icon, colour and compass range set as on the beacon |
+| [📜 Workshop Scroll Bar](Workshop_Scroll_Bar) | `1.0` | A scroll bar for the Workshop side tabs — every tab stays on screen and clickable however many Workshop tab mods you run (tested with 33 tabs) · UI only, your screen only |
 
 ## 🏗️ Building & Construction
 
@@ -159,6 +160,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | **Not compatible** | Hardcore Rebalance Pack ↔ Extended Spoil Timers |
 | **Overlap** | War Beasts ↔ Taming & Tames Overhaul — both set the `Husbandry_MountSpeed` talent; last merged wins |
 | **Overlap** | Linked Storage ↔ any mod that sets the tap-X list (WorldAltPressInteracts) on storage or bench rows — last merged wins |
+| **Not compatible** | Workshop Scroll Bar ↔ any mod that replaces the Workshop screen (`UMG_TalentView_Workshop`) — only one can load |
 | **All players + server** | Extended Wire · Turret Variants · Hardcore Rebalance · Performance Optimizer · Linked Storage |
 | Everything else | Fully compatible with each other |
 
