@@ -2,12 +2,12 @@
 
 # Fast Processing (10x)
 
-[![Version](https://img.shields.io/badge/v5.2.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-All crafting and processing 10x faster. 2,235 recipes rebuilt from the November 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs
+All crafting and processing 10x faster. 2,327 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -45,6 +45,9 @@ Covers all base game recipes plus compatibility with:
 
 ## Changelog
 
+
+### v5.3 (2026-12-10)
+- Sped up the 92 recipes added by recent game updates: pet collars and bandanas, new animal carcasses and trophies, Rancher recipes, Arctic Mammoth fertility serums, terrariums, fish ponds, faux rocks and other decor, and the Heavy Glass and Chain Link floor, wall and ramp. Same rule as before: 10x faster than vanilla, never slower, water recipes keep the 500 MJ minimum. 2,327 recipes.
 
 ### v5.2.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.

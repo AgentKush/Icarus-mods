@@ -1,8 +1,8 @@
 {
   "name": "Fast Processing (10x)",
   "author": "AgentKush",
-  "version": "5.2.1",
-  "description": "v5.2.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "5.3",
+  "description": "v5.3: Sped up the 92 recipes added by recent game updates (pets, trophies, pet collars and bandanas, decor, Heavy Glass and Chain Link pieces). 2,327 recipes.",
   "fileName": "FastProcessing_All_10x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/FastProcessing_All_10x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/FastProcessing_All_10x/README.md",
@@ -8950,6 +8950,374 @@
         {
           "Name": "Armor_Stand_T4",
           "RequiredMillijoules": 2500
+        },
+        {
+          "Name": "Rancher_Eggs",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Rancher_Wool",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Rancher_Honey",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Rancher_Milk",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Rancher_Bear",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Fertility_Serum_Mammoth_Arctic",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Fertility_Serum_Mammoth_Arctic_Exotic",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Carcass_Bunny_A",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Bunny_Trophy_A1",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Bunny_Trophy_A2",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Carcass_Tortoise_A",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Tortoise_Trophy_A1",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Tortoise_Trophy_A2",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Tortoise_Trophy_A3",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Tortoise_Trophy_A4",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Carcass_Fox_A",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Fox_Trophy_A1",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Fox_Trophy_A2",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Carcass_Lizard_A",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Lizard_Trophy_A1",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A2",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Chain_Link_Floor",
+          "RequiredMillijoules": 750
+        },
+        {
+          "Name": "Chain_Link_Wall",
+          "RequiredMillijoules": 750
+        },
+        {
+          "Name": "Chain_Link_Ramp",
+          "RequiredMillijoules": 750
+        },
+        {
+          "Name": "Heavy_Glass_Floor",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Heavy_Glass_Wall",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Heavy_Glass_Ramp",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Pet_Collar_Basic_Brown",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Basic_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Fish_Pond",
+          "RequiredMillijoules": 400
+        },
+        {
+          "Name": "Fish_Pond_Large",
+          "RequiredMillijoules": 800
+        },
+        {
+          "Name": "Terrarium_A",
+          "RequiredMillijoules": 400
+        },
+        {
+          "Name": "Terrarium_B",
+          "RequiredMillijoules": 400
+        },
+        {
+          "Name": "Terrarium_C",
+          "RequiredMillijoules": 400
+        },
+        {
+          "Name": "Faux_Log",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Butterfly_Hutch",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Birdhouse",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Fox_Trophy_A3",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A3",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Garden_Waterfall",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Paint_Brush",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Lizard_Trophy_A4",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A5",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A6",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A7",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A8",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Lizard_Trophy_A9",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Basic_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Basic_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Basic_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern1_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern1_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern1_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern1_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern2_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern2_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern2_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern2_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern3_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern3_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern3_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern3_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern4_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern4_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern4_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Bandana_Pattern4_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Red",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Green",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Blue",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Black",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_White",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Cyan",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Basic_Pink",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Brown_Gold",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Brown_Silver",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Brown_Black",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Black_Gold",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Black_Silver",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Black_Black",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_White_Gold",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_White_Silver",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_White_Black",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Pink_Gold",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Pink_Silver",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Pet_Collar_Studded_Pink_Black",
+          "RequiredMillijoules": 150
+        },
+        {
+          "Name": "Faux_Rock_Forest",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Faux_Rock_Arctic",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Faux_Rock_Mossy",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Faux_Rock_Volcanic",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Faux_Rock_Desert",
+          "RequiredMillijoules": 500
+        },
+        {
+          "Name": "Carcass_Bunny_B",
+          "RequiredMillijoules": 250
+        },
+        {
+          "Name": "Bunny_Trophy_B1",
+          "RequiredMillijoules": 150
         }
       ]
     }
