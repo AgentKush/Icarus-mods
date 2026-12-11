@@ -1,8 +1,8 @@
 {
   "name": "Lightweight Hauling",
   "author": "AgentKush",
-  "version": "1.0.1",
-  "description": "v1.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.1.0",
+  "description": "v1.1.0: 47 more items at half weight: 18 ores, metals and raw materials (Raw Uranium, Volatile Raw Exotic, Active Lithium, Steel Bloom and more) and 29 creature loot items (hides, scales, tusks, horns, sacs, scorpion parts, Quarrite parts); removed a junk Cobalt Ingot row. Now 100 resources, including the dairy Butter and Cream (half weight since the first release).",
   "fileName": "Lightweight_Hauling",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Lightweight_Hauling.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Lightweight_Hauling/README.md",
@@ -28,8 +28,28 @@
           "Weight": 125
         },
         {
+          "Name": "Item_Animal_Fat",
+          "Weight": 250
+        },
+        {
+          "Name": "Item_Ape_Bicep",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Ape_Hide",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Bauxite",
           "Weight": 200
+        },
+        {
+          "Name": "Item_Black_Fur",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Black_Wolf_Tooth",
+          "Weight": 25
         },
         {
           "Name": "Item_Bone",
@@ -44,15 +64,19 @@
           "Weight": 125
         },
         {
+          "Name": "Item_Caveworm_Scale",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Charcoal",
+          "Weight": 50
+        },
+        {
           "Name": "Item_Clay",
           "Weight": 125
         },
         {
           "Name": "Item_Coal_Ore",
-          "Weight": 250
-        },
-        {
-          "Name": "Item_Cobalt_Ingot",
           "Weight": 250
         },
         {
@@ -76,6 +100,10 @@
           "Weight": 25
         },
         {
+          "Name": "Item_Crushed_Bone",
+          "Weight": 5
+        },
+        {
           "Name": "Item_Crushed_Limestone",
           "Weight": 100
         },
@@ -84,12 +112,32 @@
           "Weight": 100
         },
         {
+          "Name": "Item_Elephant_Tusk",
+          "Weight": 3750
+        },
+        {
+          "Name": "Item_Exotic_Red_Raw",
+          "Weight": 1250
+        },
+        {
           "Name": "Item_Fiber",
           "Weight": 5
         },
         {
+          "Name": "Item_Flightless_Tank_Horn",
+          "Weight": 3750
+        },
+        {
+          "Name": "Item_Frozen_Ore",
+          "Weight": 125
+        },
+        {
           "Name": "Item_Frozen_Wood",
           "Weight": 75
+        },
+        {
+          "Name": "Item_Frozen_Wool",
+          "Weight": 500
         },
         {
           "Name": "Item_Fur",
@@ -108,8 +156,20 @@
           "Weight": 10
         },
         {
+          "Name": "Item_Ice_Armor_Fragment",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Iron_Nail",
           "Weight": 6
+        },
+        {
+          "Name": "Item_Lava_Hunter_Horn",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Lava_Hunter_Magma",
+          "Weight": 500
         },
         {
           "Name": "Item_Leather",
@@ -124,6 +184,14 @@
           "Weight": 200
         },
         {
+          "Name": "Item_Lithium_Refined",
+          "Weight": 50
+        },
+        {
+          "Name": "Item_Mammoth_Tusk",
+          "Weight": 7500
+        },
+        {
           "Name": "Item_Meta_Coal",
           "Weight": 300
         },
@@ -136,6 +204,10 @@
           "Weight": 150
         },
         {
+          "Name": "Item_Organic_Resin",
+          "Weight": 5
+        },
+        {
           "Name": "Item_Oxite",
           "Weight": 200
         },
@@ -146,6 +218,14 @@
         {
           "Name": "Item_Platinum_Ore",
           "Weight": 200
+        },
+        {
+          "Name": "Item_Poison_Sack",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Polarbear_Pelt",
+          "Weight": 250
         },
         {
           "Name": "Item_Raw_Iron_Wood",
@@ -168,8 +248,44 @@
           "Weight": 125
         },
         {
+          "Name": "Item_Rock_Golem_Core",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Fragment",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Coal",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Copper",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Exotic",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Gold",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Iron",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Rock_Golem_Juvenile_Armor_Oxite",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Ruby_Ore",
           "Weight": 125
+        },
+        {
+          "Name": "Item_Ruby_Shaped",
+          "Weight": 50
         },
         {
           "Name": "Item_Salt",
@@ -180,16 +296,60 @@
           "Weight": 25
         },
         {
+          "Name": "Item_Sandworm_Scale",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Sandworm_Tendon",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Sandwyrm_Egg",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Sandwyrm_Wing",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Scoria",
           "Weight": 175
+        },
+        {
+          "Name": "Item_Scorpion_Carapace",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Scorpion_Pincer",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Scorpion_Tail",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Shaped_Obsidian",
+          "Weight": 150
         },
         {
           "Name": "Item_Silica",
           "Weight": 200
         },
         {
+          "Name": "Item_Slug_Skin",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Slug_Slime",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Spider_Silk",
           "Weight": 5
+        },
+        {
+          "Name": "Item_Steel_Bloom",
+          "Weight": 125
         },
         {
           "Name": "Item_Steel_Ingot",
@@ -208,6 +368,10 @@
           "Weight": 200
         },
         {
+          "Name": "Item_Super_Cooled_Ice",
+          "Weight": 150
+        },
+        {
           "Name": "Item_Titanium_Ingot",
           "Weight": 125
         },
@@ -220,8 +384,28 @@
           "Weight": 125
         },
         {
+          "Name": "Item_Tree_Sap",
+          "Weight": 5
+        },
+        {
+          "Name": "Item_Uranium_Inert",
+          "Weight": 125
+        },
+        {
+          "Name": "Item_Uranium_Raw",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Venom_Sac",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Wood",
           "Weight": 75
+        },
+        {
+          "Name": "Item_Wood_Refined",
+          "Weight": 38
         },
         {
           "Name": "Item_Wool",
