@@ -114,7 +114,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🐺 War Beasts](War_Beasts) | `1.0.1` | Husbandry combat talents 3× — tamed creatures hit harder, survive longer & move faster. First taming-combat mod |
 | [🧬 Genetics & Breeding Overhaul](Genetics_Breeding_Overhaul) | `1.0.2` | 2× genetics talent rewards (mutation/twins/gestation/recovery) · rarer Wild · achievable Alpha bloodline |
 | [🔬 Genetic Mastery](Genetic_Mastery) | `1.0.1` | Elite trait lineages 4× more common — powerful genetics in far more wild & bred creatures. Stacks with Genetics & Breeding |
-| [💰 Better Mission Rewards](Better_Mission_Rewards) | `1.0.1` | 2× credits · 2× account XP · 2× faction reputation across all faction missions |
+| [💰 Better Mission Rewards](Better_Mission_Rewards) | `1.0.2` | 2× credits · 2× account XP · 2× faction reputation across all faction missions |
 | [🌾 Fish and Farming Boost](Fish_Farming_Boost) | `1.3.2` | 403 changes — 2× crop growth, +50% harvests, doubled fish spawns, +50% fish quality in all 70 zones, DLC plants included |
 
 ---

@@ -1,6 +1,6 @@
 Better_Mission_Rewards_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.0.1
+Mod Version: 1.0.2
 
 Author: AgentKush
 
@@ -13,6 +13,11 @@ Doubles mission payouts so you grind fewer missions for the same progress.
 Credits, account experience, and faction reputation are all 2x across every
 faction mission. Talent unlocks (TalentsRewarded) are left untouched so nothing
 is skipped or broken.
+
+Ver 1.0.2
+Added 5 missions the mod missed, all rewards 2x: the new Wildlife missions on
+Olympus, Styx, Prometheus and Elysium (200 Ren + 50 Exotics each, was 100 + 25)
+and OLY_Forest_WS_Stockpile2 (300 Ren, 100 account XP, 20 faction XP).
 
 Ver 1.0.1
 New icon and banner, drawn from the mod's live data. No gameplay change.

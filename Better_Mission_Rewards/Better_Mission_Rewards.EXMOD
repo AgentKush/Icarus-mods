@@ -1,8 +1,8 @@
 {
   "name": "Better Mission Rewards",
   "author": "AgentKush",
-  "version": "1.0.1",
-  "description": "v1.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.0.2",
+  "description": "v1.0.2: Adds the 4 new Wildlife missions and OLY_Forest_WS_Stockpile2, all rewards 2x.",
   "fileName": "Better_Mission_Rewards",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Better_Mission_Rewards.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Better_Mission_Rewards/README.md",
@@ -2990,6 +2990,96 @@
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 150
+            }
+          ]
+        },
+        {
+          "Name": "OLY_Forest_WS_Stockpile2",
+          "CurrencyRewarded": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 300
+            }
+          ],
+          "AccountExperience": 100,
+          "FactionExperience": 20
+        },
+        {
+          "Name": "OLY_SQ_Wildlife",
+          "CurrencyRewarded": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 200
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
+            }
+          ]
+        },
+        {
+          "Name": "STYX_SQ_Wildlife",
+          "CurrencyRewarded": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 200
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
+            }
+          ]
+        },
+        {
+          "Name": "PRO_SQ_Wildlife",
+          "CurrencyRewarded": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 200
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
+            }
+          ]
+        },
+        {
+          "Name": "ELY_SQ_Wildlife",
+          "CurrencyRewarded": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 200
+            },
+            {
+              "Meta": {
+                "RowName": "Exotic1",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
             }
           ]
         }

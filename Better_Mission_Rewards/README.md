@@ -2,7 +2,7 @@
 
 # Better Mission Rewards
 
-[![Version](https://img.shields.io/badge/v1.0.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.0.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -30,6 +30,7 @@ Covers all faction missions across every map (Olympus, Styx, Prometheus, and DLC
 
 ## Version History
 
+- **v1.0.2** - Added 5 missions the mod missed, all rewards 2x: the new Wildlife missions (Olympus, Styx, Prometheus, Elysium; 200 Ren + 50 Exotics each) and OLY_Forest_WS_Stockpile2.
 - **v1.0.1** - New icon and banner, drawn from the mod's live data. No gameplay change.
 - **v1.0** - Initial release. 2× credits / account XP / faction reputation across all faction missions.
 
