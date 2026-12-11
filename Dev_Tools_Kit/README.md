@@ -2,7 +2,7 @@
 
 # Dev Tools Kit
 
-[![Version](https://img.shields.io/badge/v1.1.7-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.1.8-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -51,13 +51,14 @@ All items appear in a new **"Developer Tools"** category in the Workshop.
 
 | Metric | Value |
 |--------|-------|
-| Total Modifications | 47 |
+| Total Modifications | 48 |
 | Workshop Items Added | 11 |
 | Talent Entries | 11 |
 | Talent Trees | 1 |
 | D_Itemable Entries | 6 |
 | D_ItemsStatic Entries | 11 |
 | D_ItemTemplate Entries | 6 |
+| D_Meshable Entries | 1 |
 
 ### Files Modified
 - `Talents-D_TalentArchetypes.json`
@@ -65,6 +66,7 @@ All items appear in a new **"Developer Tools"** category in the Workshop.
 - `Talents-D_Talents.json`
 - `MetaWorkshop-D_WorkshopItems.json`
 - `Traits-D_Itemable.json`
+- `Traits-D_Meshable.json`
 - `Items-D_ItemsStatic.json`
 - `Items-D_ItemTemplate.json`
 
@@ -99,6 +101,7 @@ All items appear in a new **"Developer Tools"** category in the Workshop.
 
 | Version | Changes |
 |---------|---------|
+| 1.1.8 | Debug Target keeps the game's Field Guide blacklist tag (FieldGuide.BlackList), so it no longer shows up in the Field Guide. It keeps its Item.Deployable and Item.Meta tags. |
 | 1.1.7 | Moved the workshop tab down so its top row is no longer cut off at the top of the screen. No gameplay change. |
 | 1.1.6 | New icon and banner, drawn from the mod's live data. No gameplay change. |
 | 1.1.5 | **June 2026 update fix.** The update’s mesh consolidation broke Debug Target and Test Seed. Repointed Debug Target to the pivot-cube mesh and Test Seed to the seed mesh. |

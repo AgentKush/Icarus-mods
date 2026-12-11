@@ -1,8 +1,8 @@
 {
   "name": "Dev Tools Kit",
   "author": "AgentKush",
-  "version": "1.1.7",
-  "description": "v1.1.7: Moved the workshop tab down so its top row is no longer cut off at the top of the screen. No gameplay change.",
+  "version": "1.1.8",
+  "description": "v1.1.8: Debug Target keeps the game's Field Guide blacklist tag, so it no longer shows in the Field Guide.",
   "fileName": "Dev_Tools_Kit",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Dev_Tools_Kit.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Dev_Tools_Kit/README.md",
@@ -394,6 +394,9 @@
           },
           "Manual_Tags": {
             "GameplayTags": [
+              {
+                "TagName": "FieldGuide.BlackList"
+              },
               {
                 "TagName": "Item.Deployable"
               },

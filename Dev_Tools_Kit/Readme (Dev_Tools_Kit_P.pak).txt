@@ -1,6 +1,6 @@
 Dev_Tools_Kit_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.1.7
+Mod Version: 1.1.8
 
 Author: AgentKush
 
@@ -11,6 +11,11 @@ Mod Type: EXMOD
 ## Description:
 Unlocks 11 hidden developer tools from the workshop including Thor Hammer (fly mode), Fireball, Inspection Tool, Transform Tool, Destroy Tool, Debug Target, and more. Free to research and craft!
 
+
+Ver 1.1.8
+Debug Target keeps the game's Field Guide blacklist tag (FieldGuide.BlackList), so it
+no longer shows up in the Field Guide. It still has its Item.Deployable and Item.Meta
+tags, so it stays in the workshop.
 
 Ver 1.1.7
 Moved the workshop tab down so its top row is no longer cut off at the top of the
