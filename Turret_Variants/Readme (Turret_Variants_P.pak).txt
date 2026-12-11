@@ -1,6 +1,6 @@
 Turret_Variants_P.pak
 ----------------------------------------------------------------------
-Mod Version: 3.7.4
+Mod Version: 3.7.5
 
 Author: AgentKush
 
@@ -12,6 +12,14 @@ Mod Type: EXMOD
 Adds 15 new automated turret variants with unique characteristics. v3.0: LOS fix PAK + proper ammo type matching (arrows, bolts, javelins, stones, biofuel) + tighter targeting.
 
 
+
+Ver 3.7.5
+The bow and crossbow turret ammo lists no longer name 6 arrows and bolts that are not in the
+game: the Larkwell Whistling bolt and arrow, the Tranquilizer bolt, the Larkwell Bait arrow and
+the Metal Alloy bolt and arrow. The game's own lists name them too, but no such items exist, so
+they did nothing. The Bow turret now lists 33 arrows and the Crossbow turrets 15 bolts; every
+real arrow and bolt still loads, and the Marrowraith arrow and bolt still load once Agent's
+Hidden Things adds them.
 
 Ver 3.7.4
 The Flamethrower turret works. It was built on the game's own flamethrower turret item (the

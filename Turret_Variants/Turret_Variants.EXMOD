@@ -1,8 +1,8 @@
 {
   "name": "Turret Variants",
   "author": "AgentKush",
-  "version": "3.7.4",
-  "description": "v3.7.4: The Flamethrower turret works: it is now its own biofuel flamethrower (fill from a jerrycan or a pipe, needs power), and the game's own flamethrower turret is no longer replaced.",
+  "version": "3.7.5",
+  "description": "v3.7.5: The bow and crossbow turret ammo lists no longer name 6 arrows and bolts that are not in the game.",
   "fileName": "Turret_Variants",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Turret_Variants.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Turret_Variants/README.md",
@@ -3833,10 +3833,6 @@
               "DataTableName": "D_ItemsStatic"
             },
             {
-              "RowName": "Meta_Bolt_Larkwell_Whistling",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
               "RowName": "Metal_Bolt",
               "DataTableName": "D_ItemsStatic"
             },
@@ -3850,10 +3846,6 @@
             },
             {
               "RowName": "Titanium_Bolt",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
-              "RowName": "Tranquilizer_Bolt",
               "DataTableName": "D_ItemsStatic"
             },
             {
@@ -3890,10 +3882,6 @@
             },
             {
               "RowName": "Uranium_Bolt",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
-              "RowName": "Metal_Alloy_Bolt",
               "DataTableName": "D_ItemsStatic"
             }
           ]
@@ -3954,10 +3942,6 @@
               "DataTableName": "D_ItemsStatic"
             },
             {
-              "RowName": "Meta_Arrow_Larkwell_Bait",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
               "RowName": "Meta_Arrow_Larkwell_Ballistic",
               "DataTableName": "D_ItemsStatic"
             },
@@ -3971,10 +3955,6 @@
             },
             {
               "RowName": "Meta_Arrow_Larkwell_Tazer",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
-              "RowName": "Meta_Arrow_Larkwell_Whistling",
               "DataTableName": "D_ItemsStatic"
             },
             {
@@ -4039,10 +4019,6 @@
             },
             {
               "RowName": "Uranium_Arrow",
-              "DataTableName": "D_ItemsStatic"
-            },
-            {
-              "RowName": "Metal_Alloy_Arrow",
               "DataTableName": "D_ItemsStatic"
             }
           ]
