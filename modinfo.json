@@ -232,9 +232,9 @@
     {
       "name": "Exotic Economy Overhaul",
       "author": "AgentKush",
-      "version": "2.3.1",
+      "version": "2.4",
       "compatibility": "All",
-      "description": "Full currency exchange system with 61 recipes. Buy and sell materials with Ren, convert between exotics and currencies, cross-convert ingots, and bulk smelt ores at the correct furnaces/benches.",
+      "description": "Full currency exchange system with 77 recipes. Buy and sell materials with Ren, convert between exotics and currencies, cross-convert ingots, and bulk smelt every furnace recipe 10 at a time in Bulk Stone/Concrete Furnaces, the Electric Furnace and a Bulk Nuclear Centrifuge.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Exotic_Economy_Overhaul.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Exotic_Economy_Overhaul/README.md",
       "files": {

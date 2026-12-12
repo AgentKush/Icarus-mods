@@ -1,12 +1,13 @@
 {
   "name": "Exotic Economy Overhaul",
   "author": "AgentKush",
-  "version": "2.3.1",
-  "description": "v2.3.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "2.4",
+  "description": "v2.4: Bulk smelting rebuilt: Bulk Stone Furnace, Bulk Concrete Furnace and Bulk Nuclear Centrifuge; the Electric Furnace is bulk-only; every bulk recipe is the normal recipe x10 per batch at 2x the energy.",
   "fileName": "Exotic_Economy_Overhaul",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Exotic_Economy_Overhaul.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Exotic_Economy_Overhaul/README.md",
   "week": "All",
+  "Level2": "True",
   "Rows": [
     {
       "CurrentFile": "Crafting-D_ProcessorRecipes.json",
@@ -2211,14 +2212,14 @@
         },
         {
           "Name": "Bulk_Metal_Smelt",
-          "RequiredMillijoules": 125000,
+          "RequiredMillijoules": 25000,
           "RecipeSets": [
             {
-              "RowName": "Stone_Furnace",
+              "RowName": "Bulk_Stone_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2235,6 +2236,11 @@
               "Count": 20
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Refined_Metal"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2248,23 +2254,18 @@
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Refined_Metal"
-            }
           }
         },
         {
           "Name": "Bulk_Copper_Smelt",
-          "RequiredMillijoules": 125000,
+          "RequiredMillijoules": 25000,
           "RecipeSets": [
             {
-              "RowName": "Stone_Furnace",
+              "RowName": "Bulk_Stone_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2281,6 +2282,11 @@
               "Count": 20
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Refined_Copper"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2294,19 +2300,14 @@
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Refined_Copper"
-            }
           }
         },
         {
           "Name": "Bulk_Gold_Smelt",
-          "RequiredMillijoules": 125000,
+          "RequiredMillijoules": 25000,
           "RecipeSets": [
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2323,6 +2324,11 @@
               "Count": 20
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Refined_Gold"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2336,11 +2342,6 @@
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Refined_Gold"
-            }
           }
         },
         {
@@ -2348,7 +2349,7 @@
           "RequiredMillijoules": 200000,
           "RecipeSets": [
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2362,9 +2363,14 @@
                 "RowName": "Titanium_Ore",
                 "DataTableName": "D_ItemsStatic"
               },
-              "Count": 20
+              "Count": 50
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Titanium_Ingot"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2378,11 +2384,6 @@
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Titanium_Ingot"
-            }
           }
         },
         {
@@ -2390,7 +2391,7 @@
           "RequiredMillijoules": 200000,
           "RecipeSets": [
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2404,9 +2405,14 @@
                 "RowName": "Platinum_Ore",
                 "DataTableName": "D_ItemsStatic"
               },
-              "Count": 20
+              "Count": 50
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Platinum_Ingot"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2420,19 +2426,14 @@
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Platinum_Ingot"
-            }
           }
         },
         {
           "Name": "Bulk_Bauxite_Refine",
-          "RequiredMillijoules": 150000,
+          "RequiredMillijoules": 30000,
           "RecipeSets": [
             {
-              "RowName": "Concrete_Furnace",
+              "RowName": "Bulk_Concrete_Furnace",
               "DataTableName": "D_RecipeSets"
             },
             {
@@ -2446,32 +2447,35 @@
                 "RowName": "Bauxite",
                 "DataTableName": "D_ItemsStatic"
               },
-              "Count": 30
+              "Count": 10
             }
           ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Aluminium"
+            }
+          },
           "Outputs": [
             {
               "Element": {
                 "RowName": "Aluminium",
                 "DataTableName": "D_ItemTemplate"
               },
-              "Count": 15,
+              "Count": 10,
               "DynamicProperties": [],
               "Alterations": []
             }
           ],
           "Audio": {
             "RowName": "Ovens"
-          },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Aluminium"
-            }
           }
         },
         {
           "Name": "Bulk_Lithium_Refine",
-          "RequiredMillijoules": 150000,
+          "Requirement": {
+            "RowName": "Refined_Lithium"
+          },
+          "RequiredMillijoules": 60000,
           "RecipeSets": [
             {
               "RowName": "Chemistry_Bench",
@@ -2484,9 +2488,29 @@
                 "RowName": "Lithium_Ore",
                 "DataTableName": "D_ItemsStatic"
               },
+              "Count": 40
+            },
+            {
+              "Element": {
+                "RowName": "Oxite",
+                "DataTableName": "D_ItemsStatic"
+              },
               "Count": 20
             }
           ],
+          "ResourceInputs": [
+            {
+              "Type": {
+                "Value": "Water"
+              },
+              "RequiredUnits": 2000
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Lithium_Refined"
+            }
+          },
           "Outputs": [
             {
               "Element": {
@@ -2499,11 +2523,11 @@
             }
           ],
           "Audio": {
-            "RowName": "Composter"
+            "RowName": "ChemistryBench"
           },
-          "ItemIconOverride": {
-            "ItemStaticData": {
-              "RowName": "Lithium_Refined"
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
             }
           }
         },
@@ -2542,6 +2566,1627 @@
           "ItemIconOverride": {
             "ItemStaticData": {
               "RowName": "Ruby_Shaped"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Glass",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Silica",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Glass"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Glass",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          }
+        },
+        {
+          "Name": "Bulk_Carbon_Fiber",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Carbon_Paste",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Carbon_Fiber"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Carbon_Fiber",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          }
+        },
+        {
+          "Name": "Bulk_Composites",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Composite_Paste",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Composites"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Composites",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          }
+        },
+        {
+          "Name": "Bulk_Steel_Ingot",
+          "RequiredMillijoules": 30000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Steel_Bloom",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Steel_Ingot"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Steel_Ingot",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          }
+        },
+        {
+          "Name": "Bulk_Clay_Brick",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Clay",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ResourceInputs": [
+            {
+              "Type": {
+                "Value": "Water"
+              },
+              "RequiredUnits": 1000
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Clay_Brick"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Clay_Brick",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "NewFrontiers"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Shaped_Obsidian",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Obsidian",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 20
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Shaped_Obsidian"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Shaped_Obsidian",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "NewFrontiers"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Cold_Steel_Ingot",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Steel_Ingot",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            },
+            {
+              "Element": {
+                "RowName": "Super_Cooled_Ice",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Cold_Steel_Ingot"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Cold_Steel_Ingot",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "NewFrontiers"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Scoria_Brick",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Scoria",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Scoria_Brick"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Scoria_Brick",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "NewFrontiers"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Frozen_Ore",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Frozen_Ore",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "bSelectOutputItemRandomly": true,
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Unknown_Ore"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Metal_Ore",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Copper_Ore",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Gold_Ore",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Silica",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Coal_Ore",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Sulfur",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Super_Cooled_Ice",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Obsidian",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Bauxite",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Scoria",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "MasonryBench"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "NewFrontiers"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Limestone_Glass",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Crushed_Limestone",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 40
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Glass"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Glass",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
+            }
+          }
+        },
+        {
+          "Name": "Bulk_Glass2",
+          "RequiredMillijoules": 25000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Sand",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 100
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Glass"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Glass",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Ovens"
+          }
+        },
+        {
+          "Name": "Bulk_Frozen_Wood",
+          "RequiredMillijoules": 15000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Bulk_Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Frozen_Wood",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 10
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Wood"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Wood",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "Campfire"
+          }
+        },
+        {
+          "Name": "Bulk_Uranium",
+          "RequiredMillijoules": 200000,
+          "RecipeSets": [
+            {
+              "RowName": "Bulk_Uranium_Converter",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Uranium_Raw",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 50
+            }
+          ],
+          "ResourceInputs": [
+            {
+              "Type": {
+                "Value": "Water"
+              },
+              "RequiredUnits": 5000
+            }
+          ],
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Uranium_Rod"
+            }
+          },
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Uranium_Rod",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Uranium_Inert",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Radioactive_Waste",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "MachiningBench"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
+            }
+          }
+        },
+        {
+          "Name": "Craft_Bulk_Stone_Furnace",
+          "Requirement": {
+            "RowName": "Stone_Furnace"
+          },
+          "RequiredMillijoules": 10000,
+          "RecipeSets": [
+            {
+              "RowName": "Crafting_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Machining_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Fabricator",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Manufacturer",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Stick",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 8
+            },
+            {
+              "Element": {
+                "RowName": "Wood",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 24
+            },
+            {
+              "Element": {
+                "RowName": "Stone",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 160
+            },
+            {
+              "Element": {
+                "RowName": "Leather",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 24
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Bulk_Stone_Furnace",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 1,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "CraftingBench"
+          },
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Bulk_Stone_Furnace"
+            }
+          }
+        },
+        {
+          "Name": "Craft_Bulk_Concrete_Furnace",
+          "Requirement": {
+            "RowName": "Concrete_Furnace"
+          },
+          "RequiredMillijoules": 10000,
+          "RecipeSets": [
+            {
+              "RowName": "Machining_Bench",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Fabricator",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Manufacturer",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Refined_Metal",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 24
+            },
+            {
+              "Element": {
+                "RowName": "Rope",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 16
+            },
+            {
+              "Element": {
+                "RowName": "Epoxy",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 24
+            },
+            {
+              "Element": {
+                "RowName": "Concrete_Mix",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 40
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Bulk_Concrete_Furnace",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 1,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "MachiningBench"
+          },
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Bulk_Concrete_Furnace"
+            }
+          }
+        },
+        {
+          "Name": "Craft_Bulk_Uranium_Converter",
+          "Requirement": {
+            "RowName": "Uranium_Converter"
+          },
+          "RequiredMillijoules": 100000,
+          "RecipeSets": [
+            {
+              "RowName": "Manufacturer",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Titanium_Plate",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 80
+            },
+            {
+              "Element": {
+                "RowName": "Composites",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 70
+            },
+            {
+              "Element": {
+                "RowName": "Electronics",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 80
+            },
+            {
+              "Element": {
+                "RowName": "Plastics",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 60
+            },
+            {
+              "Element": {
+                "RowName": "Epoxy",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 40
+            },
+            {
+              "Element": {
+                "RowName": "Platinum_Ingot",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 50
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Bulk_Uranium_Converter",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 1,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "MachiningBench"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
+            }
+          },
+          "ItemIconOverride": {
+            "ItemStaticData": {
+              "RowName": "Bulk_Uranium_Converter"
+            }
+          }
+        },
+        {
+          "Name": "Refined_Metal",
+          "RecipeSets": [
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Refined_Copper",
+          "RecipeSets": [
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Refined_Gold",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Glass",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Carbon_Fiber",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Aluminum",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Composites",
+          "RecipeSets": []
+        },
+        {
+          "Name": "Titanium_Ingot",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Platinum_Ingot",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Steel_Ingot",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Clay_Brick",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Shaped_Obsidian",
+          "RecipeSets": [
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Cold_Steel_Ingot",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Scoria_Brick",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Frozen_Ore",
+          "RecipeSets": [
+            {
+              "RowName": "Campfire",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Firepit",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "PotBellyStove",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Kitchen_Stove",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Stove",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Limestone_Glass",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Glass2",
+          "RecipeSets": [
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        },
+        {
+          "Name": "Frozen_Wood",
+          "RecipeSets": [
+            {
+              "RowName": "Campfire",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Firepit",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "PotBellyStove",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Kitchen_Stove",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Electric_Stove",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Stone_Furnace",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Concrete_Furnace",
+              "DataTableName": "D_RecipeSets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Crafting-D_RecipeSets.json",
+      "File_Items": [
+        {
+          "Name": "Bulk_Stone_Furnace",
+          "RecipeSetName": "NSLOCTEXT(\"D_RecipeSets\", \"Bulk_Stone_Furnace-RecipeSetName\", \"Bulk Stone Furnace\")",
+          "RecipeSetIcon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/ITEM_Kit_Stone_Furnace.ITEM_Kit_Stone_Furnace",
+          "ExperienceMultiplier": 0.20000000298023224
+        },
+        {
+          "Name": "Bulk_Concrete_Furnace",
+          "RecipeSetName": "NSLOCTEXT(\"D_RecipeSets\", \"Bulk_Concrete_Furnace-RecipeSetName\", \"Bulk Concrete Furnace\")",
+          "RecipeSetIcon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/ITEM_Kit_Concrete_Furnace.ITEM_Kit_Concrete_Furnace",
+          "ExperienceMultiplier": 0.20000000298023224
+        },
+        {
+          "Name": "Bulk_Uranium_Converter",
+          "RecipeSetName": "NSLOCTEXT(\"D_RecipeSets\", \"Bulk_Uranium_Converter-RecipeSetName\", \"Bulk Nuclear Centrifuge\")",
+          "RecipeSetIcon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/T_ITEM_Uranium_Converter.T_ITEM_Uranium_Converter",
+          "ExperienceMultiplier": 0.20000000298023224,
+          "bAllowRefundOfRecipesOnDestroy": false,
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Traits-D_Processing.json",
+      "File_Items": [
+        {
+          "Name": "Bulk_Stone_Furnace",
+          "DefaultRecipeSet": {
+            "RowName": "Bulk_Stone_Furnace"
+          },
+          "bRequiresShelter": true,
+          "AutoSelectRecipe": true,
+          "ManualActivation": true,
+          "MaxMilliwattage": 1500
+        },
+        {
+          "Name": "Bulk_Concrete_Furnace",
+          "DefaultRecipeSet": {
+            "RowName": "Bulk_Concrete_Furnace"
+          },
+          "bRequiresShelter": true,
+          "AutoSelectRecipe": true,
+          "ManualActivation": true,
+          "MaxMilliwattage": 2000
+        },
+        {
+          "Name": "Bulk_Uranium_Converter",
+          "DefaultRecipeSet": {
+            "RowName": "Bulk_Uranium_Converter"
+          },
+          "bRequiresShelter": true,
+          "AutoSelectRecipe": true,
+          "ManualActivation": true,
+          "MaxMilliwattage": 2500,
+          "AutoTurnOffDeviceWhileNotProcessing": false
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Traits-D_Itemable.json",
+      "File_Items": [
+        {
+          "Name": "Item_Bulk_Stone_Furnace",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Stone_Furnace-DisplayName\", \"Bulk Stone Furnace\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/ITEM_Kit_Stone_Furnace.ITEM_Kit_Stone_Furnace",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Stone_Furnace-Description\", \"A stone furnace that smelts in bulk: every Stone Furnace recipe x10 per batch, at twice the energy of one normal craft.\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Stone_Furnace-FlavorText\", \"Bronze-age technology, spread to the stars.\")",
+          "Weight": 30000
+        },
+        {
+          "Name": "Item_Bulk_Concrete_Furnace",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Concrete_Furnace-DisplayName\", \"Bulk Concrete Furnace\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/ITEM_Concrete_Furnace_V2.ITEM_Concrete_Furnace_V2",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Concrete_Furnace-Description\", \"A concrete furnace that smelts in bulk: every Concrete Furnace recipe x10 per batch, at twice the energy of one normal craft.\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Concrete_Furnace-FlavorText\", \"Icarus's oxygen levels may slow combustion, but ceramic insulation produces temperatures sufficient for smelting more advanced alloys.\")",
+          "Weight": 40000
+        },
+        {
+          "Name": "Item_Bulk_Uranium_Converter",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Uranium_Converter-DisplayName\", \"Bulk Nuclear Centrifuge\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/T_ITEM_Uranium_Converter.T_ITEM_Uranium_Converter",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Uranium_Converter-Description\", \"A centrifuge that refines uranium in bulk: 50 raw uranium per batch, at twice the energy of one normal craft.\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Bulk_Uranium_Converter-FlavorText\", \"Just keep spinning.\")",
+          "Weight": 50000
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Items-D_ItemsStatic.json",
+      "File_Items": [
+        {
+          "Name": "Bulk_Stone_Furnace",
+          "Meshable": {
+            "RowName": "Mesh_Generic_Crafting"
+          },
+          "Itemable": {
+            "RowName": "Item_Bulk_Stone_Furnace"
+          },
+          "Interactable": {
+            "RowName": "Deployable_No_Power_Toggle"
+          },
+          "Focusable": {
+            "RowName": "Focusable_1H"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Actionable": {
+            "RowName": "Deployable"
+          },
+          "Usable": {
+            "RowName": "Place"
+          },
+          "Deployable": {
+            "RowName": "Stone_Furnace"
+          },
+          "Durable": {
+            "RowName": "Deployable_1000"
+          },
+          "Inventory": {
+            "RowName": "Processor"
+          },
+          "Processing": {
+            "RowName": "Bulk_Stone_Furnace"
+          },
+          "Thermal": {
+            "RowName": "Stone_Furnace"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Generator": {
+            "RowName": "Basic_Energy_Generator"
+          },
+          "Weight": {
+            "RowName": "HeavyDeployable"
+          },
+          "Resource": {
+            "RowName": "Simple_Internal_Flow_Only"
+          },
+          "Audio": {
+            "RowName": "StoneDeployable"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              },
+              {
+                "TagName": "Item.Crafting.Furnace"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              },
+              {
+                "TagName": "Item.Crafting.Furnace"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Actionable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              },
+              {
+                "TagName": "Traits.Deployable"
+              },
+              {
+                "TagName": "Traits.Durable"
+              },
+              {
+                "TagName": "Traits.Inventory"
+              },
+              {
+                "TagName": "Traits.Processing"
+              },
+              {
+                "TagName": "Traits.Thermal"
+              }
+            ],
+            "ParentTags": []
+          }
+        },
+        {
+          "Name": "Bulk_Concrete_Furnace",
+          "Meshable": {
+            "RowName": "Mesh_Generic_Machining"
+          },
+          "Itemable": {
+            "RowName": "Item_Bulk_Concrete_Furnace"
+          },
+          "Interactable": {
+            "RowName": "Deployable_No_Power_Toggle"
+          },
+          "Focusable": {
+            "RowName": "Focusable_1H"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Actionable": {
+            "RowName": "Deployable"
+          },
+          "Usable": {
+            "RowName": "Place"
+          },
+          "Deployable": {
+            "RowName": "Concrete_Furnace_V2"
+          },
+          "Durable": {
+            "RowName": "Deployable_1500"
+          },
+          "Inventory": {
+            "RowName": "Processor_T3"
+          },
+          "Processing": {
+            "RowName": "Bulk_Concrete_Furnace"
+          },
+          "Thermal": {
+            "RowName": "Concrete_Furnace"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Generator": {
+            "RowName": "Basic_Energy_Generator"
+          },
+          "Weight": {
+            "RowName": "ExtremeDeployable"
+          },
+          "Resource": {
+            "RowName": "Generic_Furnace"
+          },
+          "Audio": {
+            "RowName": "StoneDeployable"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              },
+              {
+                "TagName": "Item.Crafting.Furnace"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              },
+              {
+                "TagName": "Item.Crafting.Furnace"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Actionable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              },
+              {
+                "TagName": "Traits.Deployable"
+              },
+              {
+                "TagName": "Traits.Durable"
+              },
+              {
+                "TagName": "Traits.Inventory"
+              },
+              {
+                "TagName": "Traits.Processing"
+              },
+              {
+                "TagName": "Traits.Thermal"
+              }
+            ],
+            "ParentTags": []
+          }
+        },
+        {
+          "Name": "Bulk_Uranium_Converter",
+          "Meshable": {
+            "RowName": "Mesh_Generic_Manufacturer"
+          },
+          "Itemable": {
+            "RowName": "Item_Bulk_Uranium_Converter"
+          },
+          "Interactable": {
+            "RowName": "Deployable"
+          },
+          "Focusable": {
+            "RowName": "Focusable_1H"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Actionable": {
+            "RowName": "Deployable"
+          },
+          "Usable": {
+            "RowName": "Place"
+          },
+          "Deployable": {
+            "RowName": "Uranium_Converter"
+          },
+          "Durable": {
+            "RowName": "Deployable_2000"
+          },
+          "Inventory": {
+            "RowName": "Processor_NoFuel_T4"
+          },
+          "Processing": {
+            "RowName": "Bulk_Uranium_Converter"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Weight": {
+            "RowName": "HeavyDeployable"
+          },
+          "Resource": {
+            "RowName": "Electric_Furnace"
+          },
+          "Audio": {
+            "RowName": "MetalDeployable_Dense"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Audio.Shelter.Check"
+              },
+              {
+                "TagName": "Item.Bench"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Actionable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              },
+              {
+                "TagName": "Traits.Deployable"
+              },
+              {
+                "TagName": "Traits.Durable"
+              },
+              {
+                "TagName": "Traits.Inventory"
+              },
+              {
+                "TagName": "Traits.Processing"
+              }
+            ],
+            "ParentTags": []
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "CurrentFile": "Items-D_ItemTemplate.json",
+      "File_Items": [
+        {
+          "Name": "Bulk_Stone_Furnace",
+          "ItemStaticData": {
+            "RowName": "Bulk_Stone_Furnace"
+          }
+        },
+        {
+          "Name": "Bulk_Concrete_Furnace",
+          "ItemStaticData": {
+            "RowName": "Bulk_Concrete_Furnace"
+          }
+        },
+        {
+          "Name": "Bulk_Uranium_Converter",
+          "ItemStaticData": {
+            "RowName": "Bulk_Uranium_Converter"
+          },
+          "Metadata": {
+            "RequiredFeatureLevel": {
+              "RowName": "DangerousHorizons"
             }
           }
         }
