@@ -1,6 +1,6 @@
 Workshop_Scroll_Bar
 ----------------------------------------------------------------------
-Mod Version: 1.0
+Mod Version: 1.1
 Author: AgentKush
 Compatible with Icarus: All Weeks (built from game build 27305688, the 2026-12-11 update)
 Mod Type: EXMOD (no data rows) + Blueprint override (UI only)
@@ -14,7 +14,7 @@ first and last tabs fall off the screen and cannot be clicked.
 This mod puts the tab list in a scroll box:
 - While the tabs fit, the list looks and sits exactly as in the game.
 - When there are more, the list stops above the key prompts and below the currencies box,
-  and a thin scroll bar shows on its right.
+  and a thin purple scroll bar shows on its right.
 - Mouse wheel over the tab list: scrolls the list (about one tab per wheel step).
   Mouse wheel and drag over the tree graph still move the graph as before.
 - A tab cut off at the edge opens on the first click.
@@ -22,6 +22,9 @@ This mod puts the tab list in a scroll box:
 
 No game code is changed and no data rows are sent: the game's own tab list is moved into
 the scroll box. Works with any number of tab mods.
+
+Ver 1.1
+The scroll bar is now thinner and purple, like the Workshop's own scroll bar.
 
 Ver 1.0
 First release. Tested with 33 Workshop tabs.

@@ -44,7 +44,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [⛏️ Passive Ore Extractor Drills](Passive_Ore_Extractor_Drills) | `7.8.2` | 23 passive ore extractors — one per ore type · Workshop purchasable · Infinite extraction |
 | [💻 UDA Terminal Laptop](UDA_Terminal_Laptop) | `2.2.1` | 🔧 Reskins the Orbital Exchange Interface into a laptop · place indoors and on benches · free recipe |
 | [📍 Survey Markers](Survey_Markers) | `1.0` | A cheap, light Portable Beacon made by hand — 6 Stick, 10 Fiber, 4 Stone for 2 · 0.5 kg · stacks to 20 · name, icon, colour and compass range set as on the beacon |
-| [📜 Workshop Scroll Bar](Workshop_Scroll_Bar) | `1.0` | A scroll bar for the Workshop side tabs — every tab stays on screen and clickable however many Workshop tab mods you run (tested with 33 tabs) · UI only, your screen only |
+| [📜 Workshop Scroll Bar](Workshop_Scroll_Bar) | `1.1` | A scroll bar for the Workshop side tabs — every tab stays on screen and clickable however many Workshop tab mods you run (tested with 33 tabs) · UI only, your screen only |
 
 ## 🏗️ Building & Construction
 

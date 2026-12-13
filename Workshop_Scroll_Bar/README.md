@@ -2,7 +2,7 @@
 
 # Workshop Scroll Bar
 
-[![Version](https://img.shields.io/badge/v1.0-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/Blueprint%20(UI)-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -52,7 +52,7 @@ A Blueprint override of the game's Workshop screen, `/Game/BP/UI/Talents/Worksho
 | Room under the last tab | 35, so the last tab's "required level" line is not cut off |
 | Mouse wheel | 2 x the engine step (64 units, about one 60-unit tab) |
 | Controller / keyboard focus | Scrolls the focused tab into view (animated), 35 units from the edge |
-| Scroll bar | Game default, shown only when the tabs do not fit |
+| Scroll bar | Thin and purple, like the Workshop's own scroll bar; shown only when the tabs do not fit |
 | Edge shadows | Off (the dark fade at the top and bottom edge of a scroll box), as in the game's own recipe list |
 
 - **No game code changed**: all 12 functions of the screen are byte-identical to the game's.
@@ -80,6 +80,9 @@ UI only: it changes only your own screen. The server and the other players do no
 - **Unreal Engine 5:** Icarus has announced a move to UE5 (no date yet). That update will change the format of the game files, so this UE4 file will not load there and the Workshop may fail to open. **Turn this mod off when the UE5 update arrives** until a UE5 build of this mod is out.
 
 ## Changelog
+
+### v1.1 (2026-12-13)
+- The scroll bar is now thinner and purple, like the Workshop's own scroll bar.
 
 ### v1.0 (2026-12-11)
 - First release. Tested with 33 Workshop tabs: the list scrolls, a cut-off tab opens on the first click, and the graph pans and zooms as before.

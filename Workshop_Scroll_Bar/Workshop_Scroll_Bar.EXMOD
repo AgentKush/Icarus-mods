@@ -1,8 +1,8 @@
 {
   "name": "Workshop Scroll Bar",
   "author": "AgentKush",
-  "version": "1.0",
-  "description": "v1.0: First release. The Workshop side tabs get a scroll bar, so every tab stays on screen and reachable however many Workshop tab mods you run.",
+  "version": "1.1",
+  "description": "v1.1: The scroll bar is now thinner and purple, like the Workshop's own scroll bar.",
   "fileName": "Workshop_Scroll_Bar",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Scroll_Bar.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Scroll_Bar/README.md",
