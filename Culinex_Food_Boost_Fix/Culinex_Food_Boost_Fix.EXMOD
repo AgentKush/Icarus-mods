@@ -1,8 +1,8 @@
 {
   "name": "Culinex Food Boost Fix",
   "author": "AgentKush",
-  "version": "2.10",
-  "description": "v2.10: Plain-text tooltips with readable stat names, 13 new banana and fish foods, and fixes for Chocolate Cake and outdated food data.",
+  "version": "2.10.1",
+  "description": "v2.10.1: README no longer claims a stack with the Larkwell White set food bonus (that set is now the LM Deepground cave set).",
   "fileName": "Culinex_Food_Boost_Fix",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Culinex_Food_Boost_Fix.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Culinex_Food_Boost_Fix/README.md",

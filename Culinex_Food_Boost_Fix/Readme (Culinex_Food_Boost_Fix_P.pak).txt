@@ -1,6 +1,6 @@
 Culinex_Food_Boost_Fix_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.10
+Mod Version: 2.10.1
 
 Author: AgentKush
 
@@ -12,6 +12,11 @@ Mod Type: EXMOD
 Fixes Culinex (Chef's Backpack) 25% food effectiveness boost to apply to all cooked foods. Also adds raw chicken to the butchery bench.
 
 
+
+Ver 2.10.1
+Docs only: the README no longer says the boost stacks with the Larkwell White
+armor set's food bonus. Since game build 27368224 that set is the cave set
+"LM Deepground" and gives no food bonus. No gameplay change.
 
 Ver 2.10
 Fixed broken text in the food tooltips. The tooltips used special characters

@@ -2,7 +2,7 @@
 
 # Culinex Food Boost Fix
 
-[![Version](https://img.shields.io/badge/v2.10-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.10.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -25,7 +25,6 @@ This mod fixes **219 food items** so the 25% effectiveness boost from the Chef's
 - Equip the Culinex (Chef's) Backpack
 - Cook any food while wearing it
 - The resulting food will have 25% stronger buff stats
-- Also works with Larkwell White Armor set bonus (+20%) — they stack to +45%
 
 ### Bonus Feature
 - Adds Raw Chicken recipe to the Butchery Bench and Advanced Butchery Bench
@@ -47,6 +46,9 @@ All 219 food items display their Chef's Backpack boosted stats and a Food Rating
 4. Enable and launch Icarus
 
 ## Changelog
+
+### v2.10.1 (2026-12-14)
+- Docs only: removed the line saying the boost stacks with the Larkwell White armor set's +20% food bonus. Since game build 27368224 that set is the cave set "LM Deepground" and gives no food bonus. No gameplay change.
 
 ### v2.10 (2026-12-10)
 - Fixed broken text in the food tooltips. The stars, long dashes and curly apostrophes turned into garbage after the mod merge. All text is now plain, and the rating reads like `Food Rating: 4/5 (A)` with the same grade as before.

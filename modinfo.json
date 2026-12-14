@@ -364,7 +364,7 @@
     {
       "name": "Culinex Food Boost Fix",
       "author": "AgentKush",
-      "version": "2.10",
+      "version": "2.10.1",
       "compatibility": "All",
       "description": "Fixes the Chef's Backpack 25% food effectiveness boost so it works on all 219 foods, drinks and tonics. Adds Raw Meat to the Chicken butchery recipe.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Culinex_Food_Boost_Fix.png",
