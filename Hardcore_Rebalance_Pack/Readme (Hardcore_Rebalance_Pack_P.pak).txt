@@ -1,6 +1,6 @@
 Hardcore_Rebalance_Pack_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.2.4
+Mod Version: 2.2.5
 
 Author: AgentKush
 
@@ -112,6 +112,11 @@ Requires JimK72's Icarus Mod Manager: https://github.com/Jimk72/Icarus_Software
   3. Import via Mod Manager
 
 ## Changelog:
+  v2.2.5 - Creature AI blueprint (BP_IcarusNPCGOAPController) rebuilt from the current
+           game file (build 27368224) with only this mod's 3 changes: sight 17000 (game
+           10000), lose-sight 180000 (game 135000), hearing 25500 (game 15000). 2 AI functions
+           now use the game's current creature-setup size (808 bytes; the 2.2.2 copy had 792
+           from before the late-November update). The Enraged override was checked and is current
   v2.2.4 - Spawn zones keep the game's extra spawns: the mod sent only the creature list, so
            133 zones lost their nests, hives, golems, gas flyers and outposts, 48 lost their
            Great Hunt spawns (juvenile golem/ape, polar bear, snow slug, ice mammoth) and 42 lost

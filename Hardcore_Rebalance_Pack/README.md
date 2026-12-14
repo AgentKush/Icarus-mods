@@ -2,7 +2,7 @@
 
 # Hardcore Rebalance Pack
 
-[![Version](https://img.shields.io/badge/v2.2.4-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.2.5-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/PAK%20%2B%20EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -126,6 +126,12 @@ Boss-tier versions of ordinary creatures that roam the world. Each one spawns as
 For the full hardcore experience and the hardest gameplay possible, install **Creature_Difficulty_Scaling (CDS) v2.2+** alongside this mod. CDS adds level-500 spawn zone scaling, per-player-level stat scaling rules, and tame/mount survival buffs so your pets can actually hold up against HRP's tougher creatures. Running HRP + CDS together delivers the most punishing Icarus experience possible — see the v1.18 changelog for overlap details.
 
 ## Changelog
+
+### v2.2.5 (2026-12-14)
+**Creature AI blueprint rebuilt for the current game (build 27368224).**
+- `BP_IcarusNPCGOAPController` is again the game's current file with only this mod's 3 perception changes put back: sight radius 17000 (game 10000), lose-sight radius 180000 (game 135000) and hearing range 25500 (game 15000).
+- The 2.2.2 copy was built from the 19 November game. The late-November update (build 26861028) made the game's creature-setup data bigger, so `RecalculateGOAPState` and `ShouldReactToPerceivedDamageNoise` in the mod's copy still used the old size (792 bytes; the game now uses 808). They now match the game. Nothing else in the file changed.
+- `BP_IcarusGOAPMotivation_Enraged` was checked again and is current: it matches the game file apart from the mod's own two values.
 
 ### v2.2.4 (2026-12-10)
 **Audit fixes against the current game (build 27282474).**

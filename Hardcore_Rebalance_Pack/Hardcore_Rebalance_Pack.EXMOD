@@ -1,8 +1,8 @@
 {
   "name": "Hardcore Rebalance Pack",
   "author": "AgentKush",
-  "version": "2.2.4",
-  "description": "v2.2.4: Spawn zones keep the game's nests, golems and Great Hunt spawns, wave bosses are epic again and spawn 2 (not 65), Easy/Medium/Hard keep the game's creature health boost and Extreme now gives its +200% HP and +100% melee, mammoths keep their speed, boss and flyer XP is 1.5x, alpha cougar XP fixed, chainsaw nerfed, and missed creatures, prospects, kills, foods and gear now get the hardcore changes.",
+  "version": "2.2.5",
+  "description": "v2.2.5: Creature AI blueprint rebuilt from the current game file (build 27368224) with only the mod's sight 17000, lose-sight 180000 and hearing 25500; 2 AI functions use the game's current creature-setup size (808 bytes, was 792).",
   "fileName": "Hardcore_Rebalance_Pack",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Hardcore_Rebalance_Pack.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Hardcore_Rebalance_Pack/README.md",
