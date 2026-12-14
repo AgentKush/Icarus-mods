@@ -1,8 +1,8 @@
 {
   "name": "Armor Set Bonuses Enhanced",
   "author": "AgentKush",
-  "version": "2.0.1",
-  "description": "v2.0.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "2.0.2",
+  "description": "v2.0.2: Larkwell White is now the game's LM Deepground cave set, boosted; 3pc gives cave speed and threat.",
   "fileName": "Armor_Set_Bonuses_Enhanced",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Armor_Set_Bonuses_Enhanced.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Armor_Set_Bonuses_Enhanced/README.md",
@@ -183,10 +183,10 @@
         {
           "Name": "Larkwell_Armor_White_3",
           "RequiredGear": 3,
-          "Description": "NSLOCTEXT(\"D_ArmourSetBonus\", \"Larkwell_Armor_White_3-Description\", \"Larkwell White Armor Set (3pc)\")",
+          "Description": "NSLOCTEXT(\"D_ArmourSetBonus\", \"Larkwell_Armor_White_3-Description\", \"LM Deepground (3pc)\")",
           "StatsGranted": {
-            "(Value=\"BaseCookedFoodModifierEffectiveness_+%\")": 12,
-            "(Value=\"BaseHarvestingRewards_+%\")": 12
+            "(Value=\"BaseCaveMovementSpeed_+%\")": 7,
+            "(Value=\"BaseCaveAnimalThreatModifier_+%\")": -15
           }
         },
         {
@@ -499,11 +499,13 @@
         {
           "Name": "Larkwell_Armor_White",
           "RequiredGear": 5,
-          "Description": "NSLOCTEXT(\"D_ArmourSetBonus\", \"Larkwell_Armor_White-Description\", \"Larkwell White Armor Set\")",
+          "Description": "NSLOCTEXT(\"D_ArmourSetBonus\", \"Larkwell_Armor_White-Description\", \"LM Deepground\")",
           "StatsGranted": {
-            "(Value=\"BaseCookedFoodModifierEffectiveness_+%\")": 35,
-            "(Value=\"BaseHarvestingRewards_+%\")": 35,
-            "(Value=\"BaseSleepQuality_%\")": 35
+            "(Value=\"BaseCaveMovementSpeed_+%\")": 18,
+            "(Value=\"BaseCaveAnimalThreatModifier_+%\")": -38,
+            "(Value=\"BaseCaveFoodConsumption_+%\")": -23,
+            "(Value=\"BaseCaveWaterConsumption_+%\")": -23,
+            "(Value=\"BaseFallDamageResistance_%\")": 30
           }
         },
         {

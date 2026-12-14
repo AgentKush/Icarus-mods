@@ -82,7 +82,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [🎯 Turret Variants](Turret_Variants) | `3.7.5` | 🔧 15 automated turret variants · LOS fix (no wall-shooting) · Proper ammo matching |
 | [💣 Trap and Defense Expansion](Trap_Defense_Expansion) | `1.3.1` | 23 defense recipes · Unlocks 4 elemental landmines (Poison/Burn/Shock/Freeze) |
 | [🪃 Ammo Crafting Overhaul](Ammo_Crafting_Overhaul) | `1.2.3` | 50× batches of every craftable arrow and bolt, plus basic and special rounds · 8 ammo conversion recipes |
-| [🛡️ Armor Set Bonuses Enhanced](Armor_Set_Bonuses_Enhanced) | `2.0.1` | 3-piece partial bonuses for mix-and-match builds + boosted 5-piece bonuses across all 33 sets |
+| [🛡️ Armor Set Bonuses Enhanced](Armor_Set_Bonuses_Enhanced) | `2.0.2` | 3-piece partial bonuses for mix-and-match builds + boosted 5-piece bonuses across all 33 sets |
 | [🧥 Armor Attachment Expansion](Armor_Attachment_Expansion) | `1.0.1` | 25 new craftable armor attachments (5 per body part) · stacks with talents · Alteration Bench |
 | [🫁 Survival Attachments](Survival_Attachments) | `1.1.1` | Food/oxygen/water attachments + doubles attachment slots on every armor piece · 3 new recipes |
 | [💥 Hunter's Critical Strike](Hunters_Critical_Strike) | `1.0.1` | Weak-point hits deal far more critical damage — 2× standard/metal, +50% elite. First-ever crit-system mod |

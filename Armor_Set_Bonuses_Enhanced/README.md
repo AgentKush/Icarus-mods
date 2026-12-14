@@ -2,7 +2,7 @@
 
 # Armor Set Bonuses Enhanced
 
-[![Version](https://img.shields.io/badge/v2.0.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.0.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -78,7 +78,7 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 |---|---|---|
 | Larkwell Alpha | +7% Sprint Speed, +15% Stamina Regen | +18% Sprint Speed, -75% Jump Stamina Cost, +44% Stamina Regen |
 | LM Beastmaster | +12% Tamed Melee, +25% Tamed Health Regen | +18% Tamed Speed, +35% Tamed Melee, +70% Tamed Health Regen |
-| Larkwell White | +12% Food Effectiveness, +12% Harvesting | +35% Food Effectiveness, +35% Harvesting, +35% Sleep Quality |
+| LM Deepground (Larkwell White) | +7% Cave Speed, -15% Cave Animal Threat | +18% Cave Speed, -38% Cave Animal Threat, -23% Cave Food/Water Use, +30% Fall Damage Resist |
 | Hazmat | +30% Exposure Resist, +30% Pneumonia Resist | +75% Exposure Resist, +75% Pneumonia Resist |
 | Containment | +7% Exposure Resist | +15% Exposure Resist |
 | Resurgent (Synthetic) | +25% Poison/Wound Resist | +60% Poison/Wound/Deep Wound Resist |
@@ -97,6 +97,9 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 Import `Armor_Set_Bonuses_Enhanced.EXMODZ` via Icarus Mod Manager.
 
 ## Changelog
+
+### v2.0.2 (2026-12-14)
+- Larkwell White follows the game update: it is now the LM Deepground cave set. 5-piece: +18% cave speed, -38% cave animal threat, -23% cave food and water use, +30% fall damage resist (the game gives 10, -25, -15, -15, 20). 3-piece: +7% cave speed, -15% cave animal threat.
 
 ### v2.0.1 (2026-11-08)
 - New icon and banner, drawn from the mod's live data. No gameplay change.
