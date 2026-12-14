@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.10",
-  "description": "v5.10: Added 104 deconstruct and 140 incinerate recipes for the new game items (pet collars and bandanas, trophies, heads, workshop pets, decor and building pieces) and 24 older crafted items; each deconstruct returns exactly what the item costs. Pig Trophies can now be incinerated. 5,554 recipes.",
+  "version": "5.11",
+  "description": "v5.11: Recycle and incinerate recipes for the 5 Larkwell White (LM Deepground) armour pieces and for the Workshop Flashlight, Powerbank, Printed Oxite Dissolver and Sawblade bundle; each returns its Workshop cost. 5,572 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -8711,6 +8711,191 @@
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 75,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Larkwell_Armor_White_Head",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Head",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Exotic_Red",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Larkwell_Armor_White_Chest",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Chest",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Exotic_Red",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Larkwell_Armor_White_Arms",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Arms",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Exotic_Red",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Larkwell_Armor_White_Legs",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Legs",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Exotic_Red",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Larkwell_Armor_White_Feet",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Feet",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Exotic_Red",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
             }
@@ -123116,6 +123301,154 @@
           }
         },
         {
+          "Name": "Recycle_Meta_Flashlight",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Flashlight",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Powerbank",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Powerbank",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Oxite_Dissolver_Printed",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Oxite_Dissolver_Printed",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Recycle_Meta_Sawblades",
+          "RequiredMillijoules": 1000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Workshop_Sawblade_Bundle",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
           "Name": "Craft_Incinerator",
           "Requirement": {
             "RowName": "Incinerator"
@@ -154709,6 +155042,106 @@
             {
               "Element": {
                 "RowName": "Larkwell_Armor_Black_Feet",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Larkwell_Armor_White_Head",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Head",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Larkwell_Armor_White_Chest",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Chest",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Larkwell_Armor_White_Arms",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Arms",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Larkwell_Armor_White_Legs",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Legs",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Larkwell_Armor_White_Feet",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Larkwell_Armor_White_Feet",
                 "DataTableName": "D_ItemsStatic"
               },
               "Count": 1
@@ -186969,6 +187402,86 @@
             {
               "Element": {
                 "RowName": "Wood_Floor_Refined_Curved",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Meta_Flashlight",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Flashlight",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Meta_Powerbank",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Powerbank",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Meta_Oxite_Dissolver_Printed",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Meta_Oxite_Dissolver_Printed",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Workshop_Sawblade_Bundle",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Workshop_Sawblade_Bundle",
                 "DataTableName": "D_ItemsStatic"
               },
               "Count": 1
