@@ -2,12 +2,12 @@
 
 # Agents Individual Item Kits
 
-[![Version](https://img.shields.io/badge/v5.7-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.8-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-2,849 individual item kits with real game icons across 20 categorized workshop tabs. Fair pricing based on complexity (5-300 credits).
+2,854 individual item kits with real game icons across 20 categorized workshop tabs. Fair pricing based on complexity (5-300 credits).
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -17,11 +17,11 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 ## Overview
 
-A comprehensive Workshop expansion featuring 2,849 individual item kits, each with its real in-game icon and organized into 20 dedicated workshop tabs. Every kit contains a single item, enabling precise inventory management and eliminating the need to craft items from scratch.
+A comprehensive Workshop expansion featuring 2,854 individual item kits, each with its real in-game icon and organized into 20 dedicated workshop tabs. Every kit contains a single item, enabling precise inventory management and eliminating the need to craft items from scratch.
 
 ## Features
 
-- **2,849 Individual Items** - Every craftable item and raw material available separately
+- **2,854 Individual Items** - Every craftable item and raw material available separately
 - **Real Game Icons** - Each kit displays its actual in-game item icon for easy identification
 - **20 Workshop Tabs** - Items sorted into logical categories (Armor, Weapons, Building, Food, etc.)
 - **Armor Sorted by Slot** - Head → Chest → Arms → Legs → Feet per set for clean mix-and-match
@@ -64,7 +64,7 @@ On a dedicated server it is the server, not your PC, that builds the items you o
 | Category | Items | Category | Items |
 |----------|-------|----------|-------|
 | Raw Resources | 123 | Shields | 10 |
-| Refined Materials | 71 | Armor | 201 |
+| Refined Materials | 71 | Armor | 206 |
 | Seeds | 51 | Attachments | 195 |
 | Food | 327 | Tools | 109 |
 | Drinks & Medicine | 116 | Gear | 68 |
@@ -87,21 +87,21 @@ On a dedicated server it is the server, not your PC, that builds the items you o
 
 | Metric | Value |
 |--------|-------|
-| Individual Items | 2,849 |
+| Individual Items | 2,854 |
 | Workshop Category Groups | 20 |
 | Icon Coverage | 100% (all icons verified against game data) |
 | Price Range | 5-300 credits |
 | Grid Layout | 5 rows × unlimited columns per category |
 
 ### Files Modified
-- `Items-D_ItemsStatic.json` (2,849 entries)
-- `Traits-D_Itemable.json` (2,849 entries)
-- `Items-D_ItemTemplate.json` (2,849 entries)
-- `Traits-D_Consumable.json` (2,849 entries)
+- `Items-D_ItemsStatic.json` (2,854 entries)
+- `Traits-D_Itemable.json` (2,854 entries)
+- `Items-D_ItemTemplate.json` (2,854 entries)
+- `Traits-D_Consumable.json` (2,854 entries)
 - `Talents-D_TalentArchetypes.json` (1 entry)
 - `Talents-D_TalentTrees.json` (1 entry)
-- `Talents-D_Talents.json` (2,849 entries)
-- `MetaWorkshop-D_WorkshopItems.json` (2,849 entries)
+- `Talents-D_Talents.json` (2,854 entries)
+- `MetaWorkshop-D_WorkshopItems.json` (2,854 entries)
 
 ## Installation
 
@@ -124,6 +124,7 @@ On a dedicated server it is the server, not your PC, that builds the items you o
 
 | Version | Changes |
 |---------|---------|
+| 5.8 | Added kits for the 5 LM Deepground armor pieces (the Larkwell White set: head, chest, arms, legs and feet) that the 14 December 2026 game update released. They sit in the next free slots of the Armor group and cost the same as the other Larkwell armor kits (35 Ren to research, 18 to buy). Later groups moved one column right to keep the gap between groups. 2,854 individual item kits. |
 | 5.7 | Added 122 kits for new game items: the 19 new workshop pets (3 bunnies, 3 foxes, 9 lizards and 4 tortoises), vestiges and trophies for the bunny, fox, lizard and tortoise (38), 40 pet collars and bandanas, the MXC Dehumidifier and the Inaris Lantern (missed earlier) from the workshop, the fish pond and large fish pond, 3 terrariums, 5 faux boulders, faux log, butterfly hutch, birdhouse and garden waterfall, chain-link and fortified glass floor, wall and ramp, the paint brush, the captured bear cub and the woolly mammoth fertility serum. Each kit sits in the next free slots of its category and is priced like the closest existing kit. 2,849 individual item kits. |
 | 5.6.1 | Removed the Fish Roll and Chilled Fish Platter kits: the game removed both foods in its 26 November 2026 update, so the kits could no longer give anything. Restore_Kit_Research lists them as retired. 2,727 individual item kits. |
 | 5.6 | Updated for the 19 November 2026 game update. Added a kit for the new Advanced Armor Stand, the powered T4 stand that slowly repairs stored armor. 2,729 individual item kits across 20 workshop categories. |

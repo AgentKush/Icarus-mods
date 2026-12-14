@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.7
+Mod Version: 5.8
 
 Author: AgentKush
 
@@ -9,7 +9,13 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-2849 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+2854 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+
+Ver 5.8
+Added kits for the 5 LM Deepground armor pieces (the Larkwell White set: head,
+chest, arms, legs and feet) that the 14 December 2026 game update released. They
+sit in the next free slots of the Armor group and cost the same as the other
+Larkwell armor kits (35 Ren to research, 18 to buy). 2854 individual item kits.
 
 Ver 5.7
 Added 122 kits for new game items: the 19 new workshop pets (3 bunnies, 3 foxes,
@@ -131,14 +137,14 @@ Added 657 new kits.
      on every player's PC.
 
 ## Files Modified:
-  Items-D_ItemsStatic          (2849 entries)
-  Traits-D_Itemable            (2849 entries)
-  Items-D_ItemTemplate         (2849 entries)
-  Traits-D_Consumable          (2849 entries)
+  Items-D_ItemsStatic          (2854 entries)
+  Traits-D_Itemable            (2854 entries)
+  Items-D_ItemTemplate         (2854 entries)
+  Traits-D_Consumable          (2854 entries)
   Talents-D_TalentArchetypes   (1 entry)
   Talents-D_TalentTrees        (1 entry)
-  Talents-D_Talents            (2849 entries)
-  MetaWorkshop-D_WorkshopItems (2849 entries)
+  Talents-D_Talents            (2854 entries)
+  MetaWorkshop-D_WorkshopItems (2854 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager
