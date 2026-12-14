@@ -1,8 +1,8 @@
 {
   "name": "Turret Variants",
   "author": "AgentKush",
-  "version": "3.7.5",
-  "description": "v3.7.5: The bow and crossbow turret ammo lists no longer name 6 arrows and bolts that are not in the game.",
+  "version": "3.7.6",
+  "description": "v3.7.6: The LOS fix pak is rebuilt from the current game file, so the turret sight pawn keeps the game's eye height of 0.",
   "fileName": "Turret_Variants",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Turret_Variants.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Turret_Variants/README.md",

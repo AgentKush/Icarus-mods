@@ -1,6 +1,6 @@
 Turret_Variants_P.pak
 ----------------------------------------------------------------------
-Mod Version: 3.7.5
+Mod Version: 3.7.6
 
 Author: AgentKush
 
@@ -12,6 +12,13 @@ Mod Type: EXMOD
 Adds 15 new automated turret variants with unique characteristics. v3.0: LOS fix PAK + proper ammo type matching (arrows, bolts, javelins, stones, biofuel) + tighter targeting.
 
 
+
+Ver 3.7.6
+The LOS fix pak (Turret_Variants_LOS_Fix_P.pak) is rebuilt from the current game file (build
+27368224). The old copy was made from an older game file and was missing the game's eye height
+of 0 for the turret sight pawn, so the pawn used the engine default eye height instead. The pak
+now matches the game's file except for this mod's two values: lose-sight radius 100m (game
+125m) and vision cone 90 degrees (game 120). Nothing else changes.
 
 Ver 3.7.5
 The bow and crossbow turret ammo lists no longer name 6 arrows and bolts that are not in the
