@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.11",
-  "description": "v5.11: Recycle and incinerate recipes for the 5 Larkwell White (LM Deepground) armour pieces and for the Workshop Flashlight, Powerbank, Printed Oxite Dissolver and Sawblade bundle; each returns its Workshop cost. 5,572 recipes.",
+  "version": "5.11.1",
+  "description": "v5.11.1: The 5 Larkwell White (LM Deepground) armour pieces now also recycle into 100 Ren, matching the game's new Workshop cost of 50 Red Exotics + 100 Credits. 5,572 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -8750,6 +8750,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -8785,6 +8794,15 @@
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
               "DynamicProperties": [],
               "Alterations": []
             }
@@ -8824,6 +8842,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -8861,6 +8888,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -8896,6 +8932,15 @@
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 100,
               "DynamicProperties": [],
               "Alterations": []
             }

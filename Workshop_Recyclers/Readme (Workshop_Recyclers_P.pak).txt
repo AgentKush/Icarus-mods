@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.11
+Mod Version: 5.11.1
 
 Author: AgentKush
 
@@ -12,15 +12,24 @@ Mod Type: EXMOD
 Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,199 incinerate recipes + 2,370 recycle/deconstruct recipes. 100% material returns on recycling.
 
 
+Ver 5.11.1 (2026-12-17)
+The game's 15 December 2026 update added 100 Credits to the Workshop cost of the 5
+Larkwell White (LM Deepground) armour pieces, which now cost 50 Red Exotics + 100
+Credits. Recycling a White piece now returns 100 Ren as well as 50 Red Exotics, so it
+gives back the full cost again. Incinerating them is unchanged. A loop check over every
+game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323
+recycle, 3,199 incinerate and 3 crafting.
+
 Ver 5.11 (2026-12-14)
 Added recycle and incinerate recipes for the 5 Larkwell White armour pieces, which the
-game released on 14 December 2026 as the "LM Deepground" set. Each piece recycles into
-its Workshop cost, 50 Red Exotics (versions up to 5.7 had these recipes with the old
-prices; 5.8 removed them while the items had no item data). Also added recycle and
-incinerate recipes for 4 Workshop items that never had any: the Flashlight (100 Ren),
-Powerbank (100 Ren), Printed Oxite Dissolver (50 Ren) and Sawblade bundle (100 Ren).
-A loop check over every game recipe found no way to gain materials. 5,572 recipes:
-2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting.
+game released on 14 December 2026 as the "LM Deepground" set. Each piece recycled into
+its Workshop cost at the time, 50 Red Exotics; the game added 100 Credits to that cost
+on 15 December 2026, and 5.11.1 adds the matching 100 Ren (versions up to 5.7 had these
+recipes with the old prices; 5.8 removed them while the items had no item data). Also
+added recycle and incinerate recipes for 4 Workshop items that never had any: the
+Flashlight (100 Ren), Powerbank (100 Ren), Printed Oxite Dissolver (50 Ren) and Sawblade
+bundle (100 Ren). A loop check over every game recipe found no way to gain materials.
+5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting.
 
 Ver 5.10
 Updated for the latest game items. Added 104 deconstruct recipes: 80 for new crafted
