@@ -139,9 +139,10 @@
         "name": "Better_Lights",
         "author": "JimK72",
         "url": "https://raw.githubusercontent.com/Jimk72/Icarus_Mods/main/Better_Lights.EXMODZ",
-        "size_bytes": 98995,
+        "size_bytes": 99044,
         "role": "qol-lighting",
-        "sha256": null
+        "sha256": null,
+        "note": "Bundled copy in public/ differs from the upstream URL: work lamp (BP_Worklamp_Directional) rebuilt on game build 27435392 (AgentKush patch)."
       },
       {
         "name": "Better_Pistol_Turret",

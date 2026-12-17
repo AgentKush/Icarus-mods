@@ -112,7 +112,7 @@ Optional additions from this repo that fit the chaos theme but aren't core to th
 | **Elevators** | 14 MB | Building chaos | Functioning elevators. Massive QoL for tall bases. |
 | **Battery_Powered_Storage** | 538 KB | QoL storage | Upgrade chests with power. |
 | **Camera_Distance** | 2.5 MB | QoL camera | Extended view/camera distance. |
-| **Better_Lights** | 99 KB | QoL lighting | Better light sources (fetched — verified working). |
+| **Better_Lights** | 99 KB | QoL lighting | Better light sources (fetched — verified working). Better_Lights: work lamp rebuilt on game build 27435392 (AgentKush patch). |
 | **Better_Pistol_Turret** | 25 KB | Auto-defense | Buffed pistol turret (fetched — verified working). |
 | **Extraction_5_Seconds** | 152 KB | Chaos extraction | Prospect extraction timer → 5 s (fetched — verified working). |
 
