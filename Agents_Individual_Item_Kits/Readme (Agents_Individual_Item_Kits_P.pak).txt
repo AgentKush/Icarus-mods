@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.8
+Mod Version: 5.8.1
 
 Author: AgentKush
 
@@ -11,8 +11,14 @@ Mod Type: EXMOD
 ## Description:
 2854 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
 
+Ver 5.8.1
+17 December 2026: the 15 Larkwell armor kits now use the names the December
+2026 game update gave the pieces (Tachyon, Beastmaster and Deepground), for
+example Tachyon Head Armor Kit. Names only: research, costs and layout are
+unchanged. 2854 individual item kits.
+
 Ver 5.8
-Added kits for the 5 LM Deepground armor pieces (the Larkwell White set: head,
+Added kits for the 5 Deepground armor pieces (the Larkwell White set: head,
 chest, arms, legs and feet) that the 14 December 2026 game update released. They
 sit in the next free slots of the Armor group and cost the same as the other
 Larkwell armor kits (35 Ren to research, 18 to buy). 2854 individual item kits.

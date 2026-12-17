@@ -2,7 +2,7 @@
 
 # Agents Individual Item Kits
 
-[![Version](https://img.shields.io/badge/v5.8-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.8.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -124,7 +124,8 @@ On a dedicated server it is the server, not your PC, that builds the items you o
 
 | Version | Changes |
 |---------|---------|
-| 5.8 | Added kits for the 5 LM Deepground armor pieces (the Larkwell White set: head, chest, arms, legs and feet) that the 14 December 2026 game update released. They sit in the next free slots of the Armor group and cost the same as the other Larkwell armor kits (35 Ren to research, 18 to buy). Later groups moved one column right to keep the gap between groups. 2,854 individual item kits. |
+| 5.8.1 | 17 December 2026: the 15 Larkwell armor kits now use the names the December 2026 game update gave the pieces. The Larkwell Martinez Tachyon, LM Beastmaster and LM Deepground kits are now Tachyon, Beastmaster and Deepground kits, for example Tachyon Head Armor Kit, and each kit says "Kit item contains 1x Tachyon Head Armor". Names only: research IDs, costs and layout are unchanged, so nothing has to be researched again. 2,854 individual item kits. |
+| 5.8 | Added kits for the 5 Deepground armor pieces (the Larkwell White set: head, chest, arms, legs and feet) that the 14 December 2026 game update released. They sit in the next free slots of the Armor group and cost the same as the other Larkwell armor kits (35 Ren to research, 18 to buy). Later groups moved one column right to keep the gap between groups. 2,854 individual item kits. |
 | 5.7 | Added 122 kits for new game items: the 19 new workshop pets (3 bunnies, 3 foxes, 9 lizards and 4 tortoises), vestiges and trophies for the bunny, fox, lizard and tortoise (38), 40 pet collars and bandanas, the MXC Dehumidifier and the Inaris Lantern (missed earlier) from the workshop, the fish pond and large fish pond, 3 terrariums, 5 faux boulders, faux log, butterfly hutch, birdhouse and garden waterfall, chain-link and fortified glass floor, wall and ramp, the paint brush, the captured bear cub and the woolly mammoth fertility serum. Each kit sits in the next free slots of its category and is priced like the closest existing kit. 2,849 individual item kits. |
 | 5.6.1 | Removed the Fish Roll and Chilled Fish Platter kits: the game removed both foods in its 26 November 2026 update, so the kits could no longer give anything. Restore_Kit_Research lists them as retired. 2,727 individual item kits. |
 | 5.6 | Updated for the 19 November 2026 game update. Added a kit for the new Advanced Armor Stand, the powered T4 stand that slowly repairs stored armor. 2,729 individual item kits across 20 workshop categories. |

@@ -2,8 +2,8 @@
   "name": "Agents Individual Item Kits",
   "author": "AgentKush",
   "fileName": "Agents_Individual_Item_Kits",
-  "version": "5.8",
-  "description": "v5.8: Added kits for the 5 LM Deepground (Larkwell White) armor pieces the 14 December 2026 game update released: head, chest, arms, legs and feet. 2,854 individual item kits.",
+  "version": "5.8.1",
+  "description": "v5.8.1: The 15 Larkwell armor kits now use the game's new piece names (Tachyon, Beastmaster and Deepground). Names only, no gameplay change.",
   "week": "All",
   "Level2": "True",
   "Rows": [
@@ -180729,121 +180729,121 @@
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Alpha_Head",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Head-DisplayName\", \"Larkwell Martinez Tachyon Head Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Head-DisplayName\", \"Tachyon Head Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Alpha_Head.T_ITEM_Larkwell_Armor_Alpha_Head",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Head-Description\", \"Kit item contains 1x Larkwell Martinez Tachyon Head Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Head-Description\", \"Kit item contains 1x Tachyon Head Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Head-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Alpha_Chest",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Chest-DisplayName\", \"Larkwell Martinez Tachyon Chest Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Chest-DisplayName\", \"Tachyon Chest Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Alpha_Chest.T_ITEM_Larkwell_Armor_Alpha_Chest",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Chest-Description\", \"Kit item contains 1x Larkwell Martinez Tachyon Chest Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Chest-Description\", \"Kit item contains 1x Tachyon Chest Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Chest-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Alpha_Arms",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Arms-DisplayName\", \"Larkwell Martinez Tachyon Arm Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Arms-DisplayName\", \"Tachyon Arm Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Alpha_Arms.T_ITEM_Larkwell_Armor_Alpha_Arms",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Arms-Description\", \"Kit item contains 1x Larkwell Martinez Tachyon Arm Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Arms-Description\", \"Kit item contains 1x Tachyon Arm Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Arms-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Alpha_Feet",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Feet-DisplayName\", \"Larkwell Martinez Tachyon Feet Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Feet-DisplayName\", \"Tachyon Feet Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Alpha_Feet.T_ITEM_Larkwell_Armor_Alpha_Feet",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Feet-Description\", \"Kit item contains 1x Larkwell Martinez Tachyon Feet Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Feet-Description\", \"Kit item contains 1x Tachyon Feet Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Feet-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Alpha_Legs",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Legs-DisplayName\", \"Larkwell Martinez Tachyon Legs Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Legs-DisplayName\", \"Tachyon Legs Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Alpha_Legs.T_ITEM_Larkwell_Armor_Alpha_Legs",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Legs-Description\", \"Kit item contains 1x Larkwell Martinez Tachyon Legs Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Legs-Description\", \"Kit item contains 1x Tachyon Legs Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Alpha_Legs-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Black_Head",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Head-DisplayName\", \"LM Beastmaster Head Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Head-DisplayName\", \"Beastmaster Head Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Black_Head.T_ITEM_Larkwell_Armor_Black_Head",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Head-Description\", \"Kit item contains 1x LM Beastmaster Head Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Head-Description\", \"Kit item contains 1x Beastmaster Head Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Head-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Black_Chest",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Chest-DisplayName\", \"LM Beastmaster Chest Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Chest-DisplayName\", \"Beastmaster Chest Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Black_Chest.T_ITEM_Larkwell_Armor_Black_Chest",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Chest-Description\", \"Kit item contains 1x LM Beastmaster Chest Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Chest-Description\", \"Kit item contains 1x Beastmaster Chest Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Chest-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Black_Arms",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Arms-DisplayName\", \"LM Beastmaster Arm Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Arms-DisplayName\", \"Beastmaster Arm Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Black_Arms.T_ITEM_Larkwell_Armor_Black_Arms",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Arms-Description\", \"Kit item contains 1x LM Beastmaster Arm Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Arms-Description\", \"Kit item contains 1x Beastmaster Arm Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Arms-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Black_Feet",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Feet-DisplayName\", \"LM Beastmaster Feet Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Feet-DisplayName\", \"Beastmaster Feet Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Black_Feet.T_ITEM_Larkwell_Armor_Black_Feet",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Feet-Description\", \"Kit item contains 1x LM Beastmaster Feet Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Feet-Description\", \"Kit item contains 1x Beastmaster Feet Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Feet-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_Black_Legs",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Legs-DisplayName\", \"LM Beastmaster Leg Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Legs-DisplayName\", \"Beastmaster Leg Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_Black_Legs.T_ITEM_Larkwell_Armor_Black_Legs",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Legs-Description\", \"Kit item contains 1x LM Beastmaster Leg Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Legs-Description\", \"Kit item contains 1x Beastmaster Leg Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_Black_Legs-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_White_Head",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Head-DisplayName\", \"LM Deepground Head Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Head-DisplayName\", \"Deepground Head Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Head.T_ITEM_Larkwell_Armor_White_Head",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Head-Description\", \"Kit item contains 1x LM Deepground Head Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Head-Description\", \"Kit item contains 1x Deepground Head Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Head-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_White_Chest",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Chest-DisplayName\", \"LM Deepground Chest Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Chest-DisplayName\", \"Deepground Chest Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Chest.T_ITEM_Larkwell_Armor_White_Chest",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Chest-Description\", \"Kit item contains 1x LM Deepground Chest Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Chest-Description\", \"Kit item contains 1x Deepground Chest Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Chest-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_White_Arms",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Arms-DisplayName\", \"LM Deepground Arm Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Arms-DisplayName\", \"Deepground Arm Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Arms.T_ITEM_Larkwell_Armor_White_Arms",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Arms-Description\", \"Kit item contains 1x LM Deepground Arm Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Arms-Description\", \"Kit item contains 1x Deepground Arm Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Arms-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_White_Feet",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Feet-DisplayName\", \"LM Deepground Feet Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Feet-DisplayName\", \"Deepground Feet Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Feet.T_ITEM_Larkwell_Armor_White_Feet",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Feet-Description\", \"Kit item contains 1x LM Deepground Feet Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Feet-Description\", \"Kit item contains 1x Deepground Feet Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Feet-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
           "Name": "Item_Agent_Single_Larkwell_Armor_White_Legs",
-          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-DisplayName\", \"LM Deepground Leg Armor Kit\")",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-DisplayName\", \"Deepground Leg Armor Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Legs.T_ITEM_Larkwell_Armor_White_Legs",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-Description\", \"Kit item contains 1x LM Deepground Leg Armor\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-Description\", \"Kit item contains 1x Deepground Leg Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
