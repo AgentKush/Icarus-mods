@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.11.1",
-  "description": "v5.11.1: The 5 Larkwell White (LM Deepground) armour pieces now also recycle into 100 Ren, matching the game's new Workshop cost of 50 Red Exotics + 100 Credits. 5,572 recipes.",
+  "version": "5.11.2",
+  "description": "v5.11.2: 15 Workshop items now recycle into their full Workshop cost: the ST-700 and CX-400 carbon armour pieces and both Larkwell Martinez backpacks now also return their Exotics, and the Dongtian and Lua Envirosuits and the World Boss Module return the right number of Exotics. 5,572 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -122800,7 +122800,7 @@
                 "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
-              "Count": 83,
+              "Count": 100,
               "DynamicProperties": [],
               "Alterations": []
             }
@@ -122835,6 +122835,15 @@
             {
               "Element": {
                 "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -122877,6 +122886,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -122909,6 +122927,15 @@
             {
               "Element": {
                 "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -122951,6 +122978,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -122983,6 +123019,15 @@
             {
               "Element": {
                 "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -123025,6 +123070,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -123057,6 +123111,15 @@
             {
               "Element": {
                 "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -123099,6 +123162,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -123136,6 +123208,15 @@
               "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -123168,6 +123249,15 @@
             {
               "Element": {
                 "RowName": "Ren",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 50,
@@ -123216,7 +123306,7 @@
                 "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
-              "Count": 83,
+              "Count": 100,
               "DynamicProperties": [],
               "Alterations": []
             }
@@ -123256,6 +123346,15 @@
               "Count": 100,
               "DynamicProperties": [],
               "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
+              "DynamicProperties": [],
+              "Alterations": []
             }
           ],
           "Audio": {
@@ -123291,6 +123390,15 @@
                 "DataTableName": "D_ItemTemplate"
               },
               "Count": 100,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Meta_Resource",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 50,
               "DynamicProperties": [],
               "Alterations": []
             }
@@ -123336,7 +123444,7 @@
                 "RowName": "Meta_Resource",
                 "DataTableName": "D_ItemTemplate"
               },
-              "Count": 66,
+              "Count": 150,
               "DynamicProperties": [],
               "Alterations": []
             }

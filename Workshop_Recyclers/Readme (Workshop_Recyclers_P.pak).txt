@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.11.1
+Mod Version: 5.11.2
 
 Author: AgentKush
 
@@ -11,6 +11,17 @@ Mod Type: EXMOD
 ## Description:
 Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,199 incinerate recipes + 2,370 recycle/deconstruct recipes. 100% material returns on recycling.
 
+
+Ver 5.11.2 (2026-12-17)
+15 Workshop items recycled into less than their Workshop cost. The 10 carbon armour
+pieces (ST-700 and CX-400 sets) cost 50 Credits + 50 Exotics but returned only 50 Ren,
+and the 2 Larkwell Martinez backpacks cost 100 Credits + 50 Exotics but returned only
+100 Ren; they now also return their 50 Exotics. The Shengong "Dongtian" and Inaris "Lua"
+Envirosuits (250 Credits + 100 Exotics) returned 83 Exotics and now return 100, and the
+World Boss Module (200 Credits + 150 Exotics) returned 66 Exotics and now returns 150.
+Every recycle recipe now returns exactly its Workshop cost. A loop check over every game
+recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle,
+3,199 incinerate and 3 crafting.
 
 Ver 5.11.1 (2026-12-17)
 The game's 15 December 2026 update added 100 Credits to the Workshop cost of the 5

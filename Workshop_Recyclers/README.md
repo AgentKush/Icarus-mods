@@ -2,7 +2,7 @@
 
 # Workshop Recyclers
 
-[![Version](https://img.shields.io/badge/v5.11.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.11.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -65,9 +65,9 @@ Workshop items return **100% of their original replication cost** as physical it
 
 | Workshop Currency | Returns As | Count |
 |-------------------|------------|-------|
-| Credits only | Ren | 191 |
+| Credits only | Ren | 179 |
 | Exotics (purple) only | Meta_Resource | 12 |
-| Credits + Exotics | Ren + Meta_Resource | 62 |
+| Credits + Exotics | Ren + Meta_Resource | 74 |
 | Red Exotics only | Exotic_Red | 15 |
 | Credits + Red Exotics | Ren + Exotic_Red | 26 |
 | Biomass + Credits | Biomass + Ren | 8 |
@@ -157,6 +157,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 
 | Version | Changes |
 |---------|---------|
+| 5.11.2 | 2026-12-17. 15 Workshop items recycled into less than their Workshop cost. The 10 carbon armour pieces (ST-700 and CX-400 sets) cost 50 Credits + 50 Exotics but returned only 50 Ren, and the 2 Larkwell Martinez backpacks cost 100 Credits + 50 Exotics but returned only 100 Ren; they now also return their 50 Exotics. The Shengong "Dongtian" and Inaris "Lua" Envirosuits (250 Credits + 100 Exotics) returned 83 Exotics and now return 100, and the World Boss Module (200 Credits + 150 Exotics) returned 66 Exotics and now returns 150. Every recycle recipe now returns exactly its Workshop cost. A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |
 | 5.11.1 | 2026-12-17. The game's 15 December 2026 update added 100 Credits to the Workshop cost of the 5 Larkwell White (LM Deepground) armour pieces, which now cost 50 Red Exotics + 100 Credits. Recycling a White piece now returns 100 Ren as well as 50 Red Exotics, so it gives back the full cost again. Incinerating them is unchanged. A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |
 | 5.11 | 2026-12-14. Added recycle and incinerate recipes for the 5 Larkwell White armour pieces, which the game released on 14 December 2026 as the "LM Deepground" set. Each piece recycled into its Workshop cost at the time, 50 Red Exotics; the game added 100 Credits to that cost on 15 December 2026, and 5.11.1 adds the matching 100 Ren (versions up to 5.7 had these recipes with the old prices; 5.8 removed them while the items had no item data). Also added recycle and incinerate recipes for 4 Workshop items that never had any: the Flashlight (100 Ren), Powerbank (100 Ren), Printed Oxite Dissolver (50 Ren) and Sawblade bundle (100 Ren). A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |
 | 5.10 | Updated for the latest game items. Added 104 deconstruct recipes: 80 for new crafted items (40 pet collars and bandanas, 19 animal trophies, Chain-Link and Fortified Glass pieces, fish ponds, terrariums, faux boulders and log, Birdhouse, Butterfly Hutch, Garden Waterfall, Paint Brush) and 24 older items that never had one (Cured Leather Backpack, Butcher's Cleaver, Carbon Fishing Rod, Deep Cycler, Auto-Turret: Rifle, Molotov, Crude Grenade and Smoke Bomb, fish dishes and more). Each returns exactly the game's recipe cost, under the 5.9.1 rules (5 Sawblades return 3 Iron Ingots, since the game makes 5 from 3); a dyed collar or bandana returns the plain one plus 1 Paints. A loop check over every game recipe found no way to gain materials. Added 140 incinerate recipes: 128 for new items (heads, trophies, workshop pets, collars, decor, mission items) and 12 for older items that had none. Fixed the Pig Trophy incinerate recipe, which took a Piglet Trophy instead, so Pig Trophies can now be burned. 18 older recipes now spell their item names exactly as the game does (for example FirePit, WaterBomb, DEV_Fireball); they already worked. Not added: Rancher purchases (Captured Bear Cub, Honeycomb), the Woolly Mammoth Fertility Serum (made from any meat, no fixed cost), animal carcasses and a spore projectile. 5,554 recipes: 2,047 deconstruct, 314 recycle, 3,190 incinerate and 3 crafting. |
