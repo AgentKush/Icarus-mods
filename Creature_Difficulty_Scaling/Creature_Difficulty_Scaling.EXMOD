@@ -1,8 +1,8 @@
 {
   "name": "Creature Difficulty Scaling",
   "author": "AgentKush",
-  "version": "2.5.0",
-  "description": "v2.5.0: Adds 9 creatures at their tiers (bear mount, bunny, fox, lizard and tortoise pets, Kiwi, icy world-spawn mammoth, 2 juveniles); 4 mammoths, the Irradiated Mutation and the Kiwi get their game speed and weight back; Dog_D carry weight is the game 1000 again.",
+  "version": "2.5.1",
+  "description": "v2.5.1: Tame_Wolf keeps the +1000 carry weight the game added in build 27428008; the mod sent its whole stat list without it.",
   "fileName": "Creature_Difficulty_Scaling",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Creature_Difficulty_Scaling.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Creature_Difficulty_Scaling/README.md",
@@ -6292,7 +6292,8 @@
             "(Value=\"BaseMovementSpeed_+\")": 150,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 120,
-            "(Value=\"BaseHealthRegen_+%\")": 100
+            "(Value=\"BaseHealthRegen_+%\")": 100,
+            "(Value=\"BaseWeightCapacity_+\")": 1000
           }
         }
       ]

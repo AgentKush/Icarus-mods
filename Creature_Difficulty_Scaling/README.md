@@ -2,7 +2,7 @@
 
 # Creature Difficulty Scaling
 
-[![Version](https://img.shields.io/badge/v2.5.0-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.5.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -171,6 +171,9 @@ New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, 
 
 ## Changelog
 
+
+### v2.5.1 (2026-12-17)
+- Tame_Wolf keeps the +1000 carry weight the game added in build 27428008. The mod sends the wolf's whole stat list, which replaces the game's, and it did not have the new stat, so tamed wolves lost it. Added at the game value (1000), like Tame_Cat and Tame_Fox. No other value changed.
 
 ### v2.5.0 (2026-12-10)
 - Adds 9 creatures the scaling missed, each at its tier: the bear mount (mount tier), the new bunny, fox, lizard and tortoise pets (tame tier), the tamed Kiwi (farm animal tier, like the Chicken), the icy world-spawn mammoth (boss tier), and the boar and tundra monkey juveniles (kept at game values, like the other tame juveniles).

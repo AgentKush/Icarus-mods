@@ -1,6 +1,6 @@
 Creature_Difficulty_Scaling_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.5.0
+Mod Version: 2.5.1
 
 Author: AgentKush
 
@@ -11,6 +11,12 @@ Mod Type: EXMOD
 ## Description:
 Dynamic creature level scaling for level 500 cap. Scales all spawn zones up to level 500, buffs creature stats by tier, and adds player-level-based scaling rules. v2.2: Significant tame and mount HP/damage/resistance buffs so pets can stand up to high-level hostile creatures. Full DLC coverage (New Frontiers, Styx, Dread). Compatible with JimK72 Level Cap 500 mod.
 
+
+Ver 2.5.1
+Tame_Wolf keeps the +1000 carry weight the game added in build 27428008. The
+mod sends the wolf's whole stat list, which replaces the game's, and it did not
+have the new stat, so tamed wolves lost it. Added at the game value (1000), like
+Tame_Cat and Tame_Fox. No other value changed.
 
 Ver 2.5.0
 Adds 9 creatures the scaling missed, each at its tier: the bear mount (mount tier),
