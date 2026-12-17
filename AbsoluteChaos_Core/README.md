@@ -2,7 +2,7 @@
 
 # Absolute Chaos - Core
 
-[![Version](https://img.shields.io/badge/v0.2.5-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v0.2.6-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -112,6 +112,9 @@ Import `AbsoluteChaos_Core.EXMODZ` via JimK72's Icarus Mod Manager, enable it, a
 
 ## Changelog
 
+
+### v0.2.6 (2026-12-17)
+- A recent game update added a credit cost to the 5 Larkwell White armour pieces (`Meta_Larkwell_Armor_White_*`). The mod now sets that credit cost to 0 as well, next to the exotic cost, the same way the Alpha and Black sets are written. All 362 items stay free.
 
 ### v0.2.5 (2026-12-10)
 - The 19 workshop pets added by recent updates (Meta_Bunny, Meta_Fox, Meta_Lizard, Meta_Tortoise rows) still cost credits and exotics. They are now free like the other 343 items (362 in all), with both their credit and exotic costs set to 0.

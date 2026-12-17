@@ -1,6 +1,6 @@
 AbsoluteChaos_Core_P.pak
 ----------------------------------------------------------------------
-Mod Version: 0.2.5
+Mod Version: 0.2.6
 
 Author: AgentKush
 
@@ -11,6 +11,11 @@ Mod Type: EXMOD
 ## Description:
 Base layer of the Absolute Chaos modpack. Overrides D_CharacterStartingStats.Base_Stats with 76 chaos stat buffs (5000kg carry, 600 move speed, fall-damage immunity, zero survival drain, +900% XP, +900% crafting speed) and zeros research/replication cost on every workshop item. Designed to stack with AgentKush's existing mods.
 
+
+Ver 0.2.6
+A recent game update added a credit cost to the 5 Larkwell White armour pieces.
+The mod now sets that credit cost to 0 as well, next to the exotic cost, the same
+way the Alpha and Black sets are written. All 362 items stay free.
 
 Ver 0.2.5
 The 19 workshop pets added by recent updates (bunny, fox, lizard and tortoise)
