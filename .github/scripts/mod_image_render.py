@@ -1199,7 +1199,21 @@ def em_hazard(pen):
     rr = 0.10
     outer = pen.SP(inset_convex(tri, rr)).grow(rr * pen.k)
     inner = outer.grow(-0.17 * pen.k)
-    pen.hatch(outer - inner, pitch=pen.hs * 0.9)
+    # hatch each side at the same 45 deg to its own edge, so all three sides match
+    # (one global angle runs nearly parallel to the left edge and steep on the right)
+    band = outer - inner
+    c = pen.p(0.0, sum(v[1] for v in tri) / 3)
+    for i in range(3):
+        a, b = pen.p(*tri[i]), pen.p(*tri[(i + 1) % 3])
+        m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        sector = band
+        for v in (a, b):                           # wedge from the centre through this edge's corners
+            nx, ny = -(v[1] - c[1]), v[0] - c[0]
+            if (m[0] - c[0]) * nx + (m[1] - c[1]) * ny > 0:
+                nx, ny = -nx, -ny
+            sector = sector & S_half(c[0], c[1], nx, ny)
+        d = _rot((b[0] - a[0], b[1] - a[1]), -45.0)
+        pen.hatch(sector, angle=math.degrees(math.atan2(-d[1], d[0])), pitch=pen.hs * 0.9)
     pen.stroke(outer)
     pen.stroke(inner, pen.M * 0.8)
     pen.fill(pen.SP([(-0.095, -0.36), (0.095, -0.36), (0.062, 0.30), (-0.062, 0.30)]).grow(0.01 * pen.k))
