@@ -2,12 +2,12 @@
 
 # Creature Difficulty Scaling
 
-[![Version](https://img.shields.io/badge/v2.5.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.6-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Dynamic creature level scaling for level 500 cap. Scales all spawn zones up to level 500, buffs creature stats by tier, adds player-level-based scaling rules, and a full affliction system with poison, concussion, epic creatures, and biome temperature modifiers
+Creature difficulty for a level 500 cap. Rescales every spawn zone up to level 500, extends the game's creature level curves so health and damage keep growing past level 120, and buffs creatures by tier, with tougher tames and mounts so your pets keep up
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -17,9 +17,11 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 ## Description
 
-Massively overhauls creature difficulty to scale with high-level play. This mod transforms all 161 spawn zones across every biome to support creature levels up to 500, applies tiered stat buffs to 165 creatures (189 creature entries in all), adds player-level-based scaling rules for dynamic difficulty, and now includes a full affliction system, epic creatures, exotic loot, and biome temperature modifiers.
+Overhauls creature difficulty for high-level play. All 161 spawn zones across every map spawn creatures up to level 500, the game's creature level curves are extended so those levels really are stronger, and 157 creatures (181 creature entries in all) get tiered stat buffs on top. It also tunes the game's epic creature types, exotic creature loot, affliction chances, biomes, prospect difficulty stats and autonomous spawns.
 
-Designed as the combat companion to level cap mods — without this, creatures cap at level 120 even when players can reach 500.
+Designed as the combat companion to level cap mods: without it, creatures cap at level 120 even when players can reach 500.
+
+**Never easier than the unmodded game.** Where the game's own value is tougher than the mod's tier value, the mod keeps the game value and adds its boost on top.
 
 ## What This Mod Does
 
@@ -36,121 +38,117 @@ All spawn zones across Olympus, Styx, Prometheus, and Elysium have been rescaled
 | Super Hard | 80-120 | 350-500 |
 | Endgame (Icesheet/Ashlands) | 100-120 | 437-500 |
 
-### 2. Creature Stat Buffs (165 creatures)
-Percentage-based buffs applied by creature threat tier:
+### 2. Creature Level Curves to Level 500 (158 curves)
+The game reads each creature's health, melee damage, XP and wound/bleed chance from a level curve, and those curves stop at level 120 (some earlier). Past their last key the game holds the last value, so a level-500 creature had the stats of a level-120 one. The mod ships 158 extended copies of those curves: each keeps rising at its own final slope up to level 500.
 
-| Tier | HP | Damage | Resistance | Regen | Speed |
+| Creature | Health @120 | Health @500 | Melee @120 | Melee @500 |
+|----------|------------|------------|-----------|-----------|
+| Wolf | 600 | 3,767 | | |
+| Bear | 3,000 | 9,333 | 200 | 517 |
+| Mammoth | 8,000 | 20,667 | | |
+| Large Hammerhead Slug | | | 160 | 350 |
+
+- Every value at the levels the game already defined is unchanged, except 11 curves that end before level 120 and now keep rising up to 120 as well: Ape and Yeti melee (end at 40), Chicken and Sheep health (end at 25, also used by Lamb, Ram and Piglet) and 7 wound/bleed/shock chance curves (end at 90).
+- Chance curves stop at 100%.
+- Tame, mount and farm-animal curves are not extended (that would only make your own animals stronger), and the 2 Pack Wolf curves fall with level, so they stay as the game has them.
+- The 2 generic creature XP curves are extended too, so high-level kills give more XP.
+
+### 3. Creature Stat Buffs (157 creatures)
+Percentage-based buffs by creature threat tier:
+
+| Tier | HP | Damage | Phys. Resistance | Regen | Speed |
 |------|-----|--------|------------|-------|-------|
-| Passive (Deer, Rabbits, etc.) | +25% | — | — | +15% | — |
-| Small Predator (Wolves, Spiders) | +50% | +30% | — | +25% | +5% |
-| Medium Predator (Bears, Jaguars) | +100% | +50% | +15% | +50% | +8% |
+| Passive (Deer, Rabbits, farm animals...) | +25% | — | — | +15% | — |
+| Small Predator (Wolves, Spiders, Slugs) | +50% | +30% | — | +25% | +5% |
+| Medium Predator (Bears, Jaguars, Scorpions) | +100% | +50% | +15% | +50% | +8% |
 | Boss (Mammoths, Sandworms) | +75% | +40% | +20% | +30% | — |
 | Tames (Wolf, Cat, Fox, Bunny...) | +200% | +120% | 60% phys, 55% others | +100% | — |
 | Mounts (Horse, Bear, Moa...) | +150% | — | 55% phys, 50% others | +75% | — |
 
-### 3. Player-Level Scaling Rules
-Dynamic scaling rules that scale creature stats based on nearby player level:
-
-| Scaling Rule | Effect |
-|-------------|--------|
-| Health | +5% per player level (up to +2500% at level 500) |
-| Damage | +3% per player level (up to +1500% at level 500) |
-| Resistance | +2% per player level (capped at +50%) |
-| Speed | +1% per player level (capped at +25%) |
-| Per-Player (multiplayer) | +75% per additional nearby player |
-
-**Note:** The player-level scaling rules use the game's built-in `bScaleByAverageNearbyPlayerLevel` system. These rules are defined in D_ScalingRules and are available for any game system that references them. The primary scaling comes from the massively expanded spawn zone levels, which feed into the game's existing creature growth curves.
+Where the game is already tougher, the game value stays and the tier boost goes on top:
+- Hammerhead Slugs (large and medium) keep the game's +50% speed, plus the tier's +8% (58%).
+- The Irradiated Prospector keeps the game's 33% physical resistance, plus 15% (48%).
+- The Tundra Monkey tame and the Swamp Bird mount keep each game resistance plus the tier's raise for that element (for example, the monkey's 75% frost becomes 90%).
 
 ## Creature Count by Tier
 
 | Tier | Count | Examples |
 |------|-------|---------|
-| Passive | 39 | Deer, Rabbits, Kea, Sheep, Chamois, farm animals, tamed Kiwi |
+| Passive | 36 | Deer, Rabbits, Kea, Sheep, Chamois, farm animals, tamed Kiwi |
 | Small Predator | 24 | Wolves, Spiders, Slugs, Hyenas |
-| Medium Predator | 46 | Bears, Jaguars, Scorpions, Landsharks, Crocodiles |
+| Medium Predator | 45 | Bears, Jaguars, Scorpions, Landsharks, Crocodiles, Hammerhead Slugs |
 | Boss | 29 | Mammoths, Polar Bear Boss, Sandworms, Rock Golem |
 | Tames | 10 | Wolf, Cat, Fox, Bunny, Lizard, Tortoise, Orka |
-| Mounts | 17 | Horse, Bear, Buffalo, Moa, Raptor, Woolly Mammoth |
+| Mounts | 13 | Horse, Bear, Buffalo, Moa, Raptor, Woolly Mammoth |
 | Game values (no buff) | 24 | Juveniles, dogs, cubs, quest creatures, speeder bike |
 
-### 4. Affliction System (22 chances + 8 afflictions + 6 modifiers)
-Creatures now inflict meaningful status effects during combat:
+### 4. Afflictions (18 chances + 6 afflictions + 3 modifiers)
+Most of these are survival effects rather than creature attacks: dirty water, wounds getting worse, hunger, cold and heat. The mod raises their chance and length above the game's:
 
-| Affliction | Chance | Duration | Effect |
-|-----------|--------|----------|--------|
-| Caveworm Poison | 100% | 40s | Poison damage over time |
-| Concussion (Contusion) | 35% | 2400s | From heavy hits (buffalo, etc.) |
-| Food Poisoning | 50% | 900s | From contaminated sources |
-| Dysentery | 25% | 900s | From dirty water |
-| Swamp Parasites | 25% | 600s | Swamp biome hazard |
-| Frostnip Escalation | 50% | — | Cold exposure chains |
-| Heatstroke Escalation | 50% | — | Heat exposure chains |
-| Deep Wound Escalation | 15% | 2400s | Severe bleed progression |
+| Affliction | Game | Mod |
+|-----------|------|-----|
+| Dysentery from drinking water (plain / rain / lava / swamp) | 15% / 5% / 25% / 25%, 300s | 25% / 10% / 40% / 40%, 600s |
+| Dysentery | 15%, 600s | 25%, 900s |
+| Swamp Parasites | 10%, 300s | 25%, 600s |
+| Wound / Deep Wound escalation | 5%, 1800s | 15%, 2400s |
+| Underground escalation | 25%, 600s | 40%, 900s |
+| Hunger escalation | 33%, 300s | 50%, 600s |
+| Frostnip (escalation / low / high) | 33% / 10% / 25% | 50% / 20% / 35% |
+| Heatstroke (escalation / low) | 33% / 10% | 50% / 20% |
+| Hemorrhage | 30s | 60s |
+| Caveworm Poison (creature) | 100%, 20s | 100%, 40s |
 
-**Stat Afflictions:**
+**Stat afflictions (longer than the game):** Poison 65s (60), Poison Sting 35s (30), stackable Poison Sting 20s (15), Komodo Bite 2000s (1800), Sprain 15s (10), Bee Swarm 20s (10).
 
-| Affliction | Duration | Notes |
-|-----------|----------|-------|
-| Poison | 65s | General creature poison |
-| Poison Sting | 35s | Insect/scorpion stings |
-| Poison Sting (Stackable) | 20s | Stacks from swarm attacks |
-| Komodo Bite | 2000s | Long-lasting infection |
-| Bee Swarm | 20s | Bee hive defense |
-| Sprain | 15s | Fall/impact injury |
-| Exotic Debuff | 2500s | Exotic creature encounter |
-| Red Exotic Debuff | 2800s | Red exotic creature encounter |
-
-**Modifier States:**
+**Modifier states:**
 
 | Modifier | Effect |
 |---------|--------|
-| Broken Leg | -50% movement speed, -20% stamina regen |
-| Spore Poison | -20% movement speed |
-| Sandworm Poison | -35% movement speed |
-| Enraged (NPC) | +75 HP, +15% move speed (creature buff) |
-| Splint / Workshop Splint | +10% / +20% fall damage resistance |
+| Broken Leg | The game's -50% movement, -25% stamina regen, +25% food use, -25% carry weight, plus +10% water use |
+| Sandworm Poison | -35% movement speed (game -25%) |
+| Enraged (creatures) | +75 HP, +15% move speed, +50% melee damage, 15% hemorrhage chance |
 
 ### 5. Epic Creatures & Exotic Loot
-4 new epic creature types with custom loot tables:
+The mod tunes the game's 4 existing epic creature types (it does not add new ones):
 
-| Type | Description |
-|------|------------|
-| Exotic Infused | Exotic-enhanced creatures |
-| Red Exotic Infused | Rare red exotic variant |
-| Larger Creature | Oversized creature spawns |
-| Hunting Slugs | Aggressive slug encounters |
+| Type | Game | Mod |
+|------|------|-----|
+| Exotic Infused | +30% size, +30% HP, 25% exotic debuff chance | +40% size, +35% HP, 30% |
+| Red Exotic Infused | +35% size, +30% HP, 25% debuff chance | +55% size, +55% HP, 40% |
+| Larger Creature | +10% size, +25% melee, +20% HP | +35% size, rest as the game |
+| Hunting Slugs | +10% size, +25% melee, +5% speed | +20% size, +35% melee, +8% speed |
 
-**Exotic Creature Loot Drops:**
-- Leather (5-30), Fur (5-20), Bone (4-16), Meta Resource (6-30)
-- 1% chance for Pyritic Crust (Purple Exotic) — rare drop
+**Exotic creature loot** (the game drops 1-3 exotics): Leather 5-30, Fur 5-20, Bone 4-16, plus Exotics 6-30 (purple) or Red Exotics 4-25 and Raw Red Exotics 4-10, and a 1% chance of a Pyritic Crust.
 
-### 6. Biome Temperature Modifiers (19 biomes)
-Custom temperature curves per time of day across all biomes: Conifer, Arctic, Desert, RiverLands, Desert Canyons, Southern Glacier, and all Styx/Prometheus/Elysium zones.
+### 6. Biomes (17 rows)
+More frequent weather in 13 biomes (Conifer, Desert, RiverLands, Desert Canyons and Styx regions). 6 Styx regions are re-themed with a swamp, volcanic, ashlands or geothermal temperature curve, atmosphere and sound, the Olympus Desert gets the volcanic atmosphere, and the Snowy Plateau and Ice Flats get the game's cold and very-cold atmosphere modifiers.
 
-### 7. Prospect Difficulty Stats (6 entries)
-Dynamic creature difficulty and NPC spawn rate scaling per prospect difficulty level:
+### 7. Prospect Difficulty Stats (4 entries)
+Creature stats and NPC spawn rates for the prospect difficulty settings: Easy Creatures, NPC Increase Easy, NPC Increase Hard, Recon Creatures.
 
-| Setting | Effect |
-|---------|--------|
-| Easy Creatures | Reduced creature stats |
-| NPC Increase Easy/Medium/Hard | Scaled NPC spawn rates |
-| Hard + Spawn Rates | Maximum NPC density |
-| Recon Creatures | Scouting encounter tuning |
+### 8. Autonomous Spawns (6)
+More of each around players: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, Spiders, Wild Beehive Trees, NPC Outposts.
 
-### 8. Autonomous Spawns (6 zones)
-New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, Spiders, Wild Beehive Trees, NPC Outposts.
+### 9. Multiplayer Scaling
+The game's per-player rule (`50%_PerPlayer`) gives creatures +75% per extra nearby player instead of +50%.
+
+## Using it with Hardcore Rebalance Pack
+
+Hardcore Rebalance Pack (HRP) edits some of the same rows. The Mod Manager keeps the values of whichever mod loads last, and a stat list is replaced as a whole. When HRP loads last:
+- 121 hostile creatures get HRP's stat list instead of the CDS tier buffs. The extended level curves (section 2) still apply to them, because HRP does not change those files.
+- HRP's Easy Creatures, NPC Increase Easy/Hard and Recon Creatures prospect stats, its Exotic Creature Loot drop and its autonomous spawn counts replace the CDS ones.
+- The PRO Volcanic Sulfur Pools zone goes back to HRP's levels 80-110.
+
+Everything else stacks.
 
 ## Technical Details
 
 - Modifies **161 spawn zones** in D_AISpawnZones (all biomes, all maps)
-- Modifies **189 creature entries** in D_AIGrowth (full vanilla + DLC coverage — New Frontiers, Styx, Dread)
-- Adds **5 scaling rules** to D_ScalingRules
-- **v2.2:** Explicitly buffs 6 tames and 16 mounts so pets can survive high-level hostile creatures
-- **v2.3:** Adds **22 affliction chances**, **8 stat afflictions**, **6 modifier states**, **4 epic creatures**, **2 exotic loot tables**, **19 biome temp modifiers**, **6 prospect stats**, **6 autonomous spawns**
-- 11 data tables modified across 428 total entries
-- All stat buffs are percentage-based, stacking with existing creature stats
-- Spawn zone scaling preserves relative difficulty progression between zones
-- Compatible with any level cap mod (optimized for 500 cap)
+- Modifies **181 creature entries** in D_AIGrowth (vanilla + New Frontiers, Styx, Dread)
+- Ships **158 extended level curves** (`Data/AI/Curves`, `Data/AI`) inside the `.EXMODZ`; the Mod Manager installs them with the data tables
+- 11 data tables, 403 entries
+- All stat buffs are percentage-based and stack with the game's creature stats
+- Compatible with any level cap mod (made for 500)
 
 ## Biome Coverage
 
@@ -171,6 +169,12 @@ New autonomous spawn sources: Caveworm Spawners, Swamp Gas Flyers, Lava Flyers, 
 
 ## Changelog
 
+
+### v2.6 (2026-12-19)
+- Creatures really grow to level 500. The game's creature level curves stop at level 120, so a level-500 creature had level-120 health and damage. The mod now ships 158 of those curves extended to 500 at their own final slope (for example, Bear health 3,000 at 120 rises to 9,333 at 500, Mammoth 8,000 to 20,667). Levels the game already defined are unchanged, except 11 curves that ended early (Ape/Yeti melee, Chicken/Sheep health, 7 wound and bleed chances), which now also keep rising up to 120. Chance curves stop at 100%. Tame and mount curves are not extended. High-level kills give more XP.
+- Nothing is easier than the unmodded game any more. Hammerhead Slugs keep the game's +50% speed plus the tier's 8% (58%; the mod sent 8%). The Irradiated Prospector has 48% physical resistance (game 33% + 15%). The Tundra Monkey tame and Swamp Bird mount keep each game resistance plus the tier's raise. Broken Leg is back to the game's -25% stamina regen, +25% food use and -25% carry weight. The Larger Creature epic type has the game's +25% melee and +20% health. The exotic debuffs last the game's 3600s again (the mod had cut them to 2500s/2800s). The splints no longer give more fall resistance than the game's. The Styx Oasis now uses the Ashlands climate instead of the volcanic one (peak 60°C and the desert's freezing nights; volcanic was milder than the game's desert). Spiders and outposts spawn from the game's full distance again (the mod had shortened it).
+- Removed rows the game never reads: the 4 per-player-level scaling rules (nothing in the game uses them), the Fish Bite, Concussion, Frost Aura and Food Poisoning affliction chances, Spore Poison, the NPC Increase Medium prospect stat, and 8 creature rows no spawnable creature uses (Raccoon, Cave Bat, Eagle, Chick and 4 old mount rows). Also removed rows and fields that only repeated the game's values. No gameplay change from these.
+- The readme now describes what the mod really does: the epic creature types are the game's own 4, tuned; most afflictions are survival effects; and there is a note on running it with Hardcore Rebalance Pack.
 
 ### v2.5.1 (2026-12-17)
 - Tame_Wolf keeps the +1000 carry weight the game added in build 27428008. The mod sends the wolf's whole stat list, which replaces the game's, and it did not have the new stat, so tamed wolves lost it. Added at the game value (1000), like Tame_Cat and Tame_Fox. No other value changed.

@@ -1,8 +1,8 @@
 {
   "name": "Creature Difficulty Scaling",
   "author": "AgentKush",
-  "version": "2.5.1",
-  "description": "v2.5.1: Tame_Wolf keeps the +1000 carry weight the game added in build 27428008; the mod sent its whole stat list without it.",
+  "version": "2.6",
+  "description": "v2.6: creature health, damage and wound chances now keep growing to level 500 (158 extended level curves), and nothing is easier than the unmodded game any more.",
   "fileName": "Creature_Difficulty_Scaling",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Creature_Difficulty_Scaling.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Creature_Difficulty_Scaling/README.md",
@@ -340,28 +340,6 @@
             "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
             "(Value=\"BaseCharacterMass_+\")": 125,
             "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseMaximumHealth_+%\")": 25,
-            "(Value=\"BaseHealthRegen_+%\")": 15
-          }
-        },
-        {
-          "Name": "Raccoon",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 220,
-            "(Value=\"BaseSwimSpeed_+\")": 220,
-            "(Value=\"BaseMaximumHealth_+\")": 25,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 3,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseCharacterMass_+\")": 40,
             "(Value=\"BaseMaximumHealth_+%\")": 25,
             "(Value=\"BaseHealthRegen_+%\")": 15
           }
@@ -1900,25 +1878,6 @@
           }
         },
         {
-          "Name": "Cave_Bat",
-          "Base": {
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseMaximumHealth_+\")": 25,
-            "(Value=\"BaseCharacterMass_+\")": 10,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseMovementSpeed_+\")": 50,
-            "(Value=\"BaseNPCAttackRadius_+\")": 150,
-            "(Value=\"BaseMaximumHealth_+%\")": 25,
-            "(Value=\"BaseHealthRegen_+%\")": 15
-          }
-        },
-        {
           "Name": "Arctic_Bat",
           "Base": {
             "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
@@ -2090,7 +2049,7 @@
             "(Value=\"BaseHealthPerConnectedPlayer_+\")": 1000,
             "(Value=\"BaseProjectileDamageAgainstBuildings_+%\")": 8000,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
-            "(Value=\"BaseMovementSpeed_+%\")": 8,
+            "(Value=\"BaseMovementSpeed_+%\")": 58,
             "(Value=\"BaseMeleeDamageResistance_+%\")": -50,
             "(Value=\"BaseMaximumHealth_+\")": 25000,
             "(Value=\"BaseMaximumHealth_+%\")": 100,
@@ -2127,7 +2086,7 @@
             "(Value=\"BaseMovementSpeed_+\")": 150,
             "(Value=\"BaseHealthPerConnectedPlayer_+\")": 300,
             "(Value=\"BaseProjectileDamageAgainstBuildings_+%\")": 2500,
-            "(Value=\"BaseMovementSpeed_+%\")": 8,
+            "(Value=\"BaseMovementSpeed_+%\")": 58,
             "(Value=\"BaseProjectileDamageResistance_+%\")": 50,
             "(Value=\"BaseMeleeDamageResistance_+%\")": -50,
             "(Value=\"BaseMaximumHealth_+\")": 10000,
@@ -2463,27 +2422,6 @@
           }
         },
         {
-          "Name": "Eagle",
-          "Base": {
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 20,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 4000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 4500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseMaximumHealth_+\")": 25,
-            "(Value=\"BaseCharacterMass_+\")": 10,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseMovementSpeed_+\")": 50,
-            "(Value=\"BaseMaximumHealth_+%\")": 100,
-            "(Value=\"BaseMeleeDamage_+%\")": 50,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 15,
-            "(Value=\"BaseMovementSpeed_+%\")": 8,
-            "(Value=\"BaseHealthRegen_+%\")": 50
-          }
-        },
-        {
           "Name": "IceBreaker",
           "Base": {
             "(Value=\"BaseSwimSpeed_+\")": 300,
@@ -2758,37 +2696,6 @@
             "(Value=\"BaseChickenResourcesConsumedPerEgg_+%\")": 50,
             "(Value=\"BaseFallDamageResistance_%\")": 40,
             "(Value=\"BaseMaximumStomachFullness_+\")": 2,
-            "(Value=\"BaseMaximumHealth_+%\")": 25,
-            "(Value=\"BaseHealthRegen_+%\")": 15
-          }
-        },
-        {
-          "Name": "Chick",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 50,
-            "(Value=\"BaseSwimSpeed_+\")": 50,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 5,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 2500,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 3750,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 3500,
-            "(Value=\"BaseCharacterMass_+\")": 5,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseMaximumFood_+\")": 100,
-            "(Value=\"BaseMaximumWater_+\")": 100,
-            "(Value=\"BaseChickenFoodConsumedPerEgg_+\")": 15,
-            "(Value=\"BaseChickenWaterConsumedPerEgg_+\")": 15,
-            "(Value=\"BaseChickenTimeBetweenEggs_+\")": 1800,
-            "(Value=\"BaseFoodConsumptionPerHour_+\")": 60,
-            "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
-            "(Value=\"BaseChickenResourcesConsumedPerEgg_+%\")": 50,
-            "(Value=\"BaseFallDamageResistance_%\")": 40,
             "(Value=\"BaseMaximumHealth_+%\")": 25,
             "(Value=\"BaseHealthRegen_+%\")": 15
           }
@@ -3317,7 +3224,7 @@
             "(Value=\"BaseMovementSpeed_+\")": 30,
             "(Value=\"BaseAttacksCauseRadiationBurn_%\")": 25,
             "(Value=\"BaseLaserDamageResistance_%\")": -100,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 15,
+            "(Value=\"BasePhysicalDamageResistance_%\")": 48,
             "(Value=\"BaseProjectileDamageResistance_%\")": 33,
             "(Value=\"BaseGOAPActionAnchoredWanderDistance_+\")": 6500,
             "(Value=\"BaseMaximumHealth_+%\")": 100,
@@ -4930,51 +4837,6 @@
           }
         },
         {
-          "Name": "Mount_BlueBack",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 150,
-            "(Value=\"BaseSwimSpeed_+\")": 300,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseCharacterMass_+\")": 500,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseNPCAttackRadius_+\")": 500,
-            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
-            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
-            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
-            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
-            "(Value=\"CanNPCDamageVoxels_?\")": 1,
-            "(Value=\"BaseMiningRadius_+\")": 100,
-            "(Value=\"BaseMaximumStamina_+\")": 300,
-            "(Value=\"BaseStaminaRegenPerMinute_+\")": 2100,
-            "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 5000,
-            "(Value=\"BaseStaminaRegenDelay_+\")": 2000,
-            "(Value=\"BaseFallDamageResistance_%\")": 15,
-            "(Value=\"BaseWeightCapacity_+\")": 300,
-            "(Value=\"BaseMaximumWater_+\")": 300,
-            "(Value=\"BaseMaximumFood_+\")": 300,
-            "(Value=\"BaseMaximumOxygen_+\")": 300,
-            "(Value=\"BaseFireDamageResistance_%\")": 50,
-            "(Value=\"BaseFrostDamageResistance_%\")": 50,
-            "(Value=\"BaseExplosiveDamageResistance_%\")": 50,
-            "(Value=\"BasePoisonDamageResistance_%\")": 50,
-            "(Value=\"BaseWaterConsumptionPerHour_+\")": 60,
-            "(Value=\"BaseFoodConsumptionPerHour_+\")": 50,
-            "(Value=\"BaseMaximumHealth_+%\")": 150,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 55,
-            "(Value=\"BaseHealthRegen_+%\")": 75
-          }
-        },
-        {
           "Name": "Mount_Buffalo",
           "Base": {
             "(Value=\"BaseMovementSpeed_+\")": 170,
@@ -5180,56 +5042,6 @@
           }
         },
         {
-          "Name": "Mount_Horse_Standard",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 200,
-            "(Value=\"BaseSwimSpeed_+\")": 300,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseCharacterMass_+\")": 450,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseNPCAttackRadius_+\")": 200,
-            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
-            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
-            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
-            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
-            "(Value=\"CanNPCDamageVoxels_?\")": 0,
-            "(Value=\"BaseMiningRadius_+\")": 0,
-            "(Value=\"BaseMaximumStamina_+\")": 350,
-            "(Value=\"BaseStaminaRegenPerMinute_+\")": 2100,
-            "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 5000,
-            "(Value=\"BaseStaminaRegenDelay_+\")": 2000,
-            "(Value=\"BaseWeightCapacity_+\")": 200,
-            "(Value=\"BaseMaximumOxygen_+\")": 300,
-            "(Value=\"BaseMaximumFood_+\")": 300,
-            "(Value=\"BaseMaximumWater_+\")": 300,
-            "(Value=\"BaseStaminaConsumed_+%\")": 0,
-            "(Value=\"BaseFoodConsumptionPerHour_+\")": 240,
-            "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
-            "(Value=\"BaseOxygenConsumptionPerHour_+\")": 0,
-            "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 55,
-            "(Value=\"BaseMountCargoSlots_+\")": 3,
-            "(Value=\"BaseFallDamageResistance_%\")": 15,
-            "(Value=\"BaseFireDamageResistance_%\")": 50,
-            "(Value=\"BaseFrostDamageResistance_%\")": 50,
-            "(Value=\"BaseExplosiveDamageResistance_%\")": 50,
-            "(Value=\"BasePoisonDamageResistance_%\")": 50,
-            "(Value=\"BaseMaximumHealth_+%\")": 150,
-            "(Value=\"BaseHealthRegen_+%\")": 75
-          }
-        },
-        {
           "Name": "Mount_Moa",
           "Base": {
             "(Value=\"BaseMovementSpeed_+\")": 235,
@@ -5380,56 +5192,6 @@
           }
         },
         {
-          "Name": "Mount_Snow_Striker",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 180,
-            "(Value=\"BaseSwimSpeed_+\")": 300,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseCharacterMass_+\")": 500,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseNPCAttackRadius_+\")": 500,
-            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
-            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
-            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
-            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
-            "(Value=\"CanNPCDamageVoxels_?\")": 0,
-            "(Value=\"BaseMiningRadius_+\")": 0,
-            "(Value=\"BaseStaminaRegenPerMinute_+\")": 2100,
-            "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 5000,
-            "(Value=\"BaseStaminaRegenDelay_+\")": 2000,
-            "(Value=\"BaseWeightCapacity_+\")": 100,
-            "(Value=\"BaseMaximumOxygen_+\")": 300,
-            "(Value=\"BaseMaximumFood_+\")": 300,
-            "(Value=\"BaseMaximumWater_+\")": 300,
-            "(Value=\"BaseStaminaConsumed_+%\")": 0,
-            "(Value=\"BaseFoodConsumptionPerHour_+\")": 240,
-            "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
-            "(Value=\"BaseOxygenConsumptionPerHour_+\")": 0,
-            "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 55,
-            "(Value=\"NPCRunningAttackRequiresSimilarDirection_?\")": 1,
-            "(Value=\"BaseMaximumStomachFullness_+\")": 2,
-            "(Value=\"BaseFallDamageResistance_%\")": 15,
-            "(Value=\"BaseFireDamageResistance_%\")": 50,
-            "(Value=\"BaseFrostDamageResistance_%\")": 50,
-            "(Value=\"BaseExplosiveDamageResistance_%\")": 50,
-            "(Value=\"BasePoisonDamageResistance_%\")": 50,
-            "(Value=\"BaseMaximumHealth_+%\")": 150,
-            "(Value=\"BaseHealthRegen_+%\")": 75
-          }
-        },
-        {
           "Name": "Mount_SpeederBike",
           "Base": {
             "(Value=\"BaseMovementSpeed_+\")": 235,
@@ -5501,60 +5263,11 @@
             "(Value=\"BasePhysicalDamageResistance_%\")": 55,
             "(Value=\"BaseMaximumStomachFullness_+\")": 2,
             "(Value=\"BaseFallDamageResistance_%\")": 15,
-            "(Value=\"BaseFireDamageResistance_%\")": 50,
+            "(Value=\"BaseFireDamageResistance_%\")": 25,
             "(Value=\"BaseFrostDamageResistance_%\")": 50,
             "(Value=\"BaseExplosiveDamageResistance_%\")": 50,
-            "(Value=\"BasePoisonDamageResistance_%\")": 50,
+            "(Value=\"BasePoisonDamageResistance_%\")": 70,
             "(Value=\"IsMountPrimaryAttackDisabledByDefault_?\")": 1,
-            "(Value=\"BaseMaximumHealth_+%\")": 150,
-            "(Value=\"BaseHealthRegen_+%\")": 75
-          }
-        },
-        {
-          "Name": "Mount_SwampQuad",
-          "Base": {
-            "(Value=\"BaseMovementSpeed_+\")": 180,
-            "(Value=\"BaseSwimSpeed_+\")": 800,
-            "(Value=\"BaseHealthRegenPerMinute_+\")": 10,
-            "(Value=\"BaseMinimumFallDamage_%\")": 1,
-            "(Value=\"BaseMaximumFallDamage_%\")": 100,
-            "(Value=\"BaseMinimumFallDamageVelocity_+\")": 1250,
-            "(Value=\"BaseMaximumFallDamageVelocity_+\")": 1950,
-            "(Value=\"BaseAIPerceptionMaxAge_+\")": 3,
-            "(Value=\"BaseAIDamagePerceptionMaxAge_+\")": 10,
-            "(Value=\"BaseAIPerceptionSightRadius_+\")": 5000,
-            "(Value=\"BaseAIPerceptionLoseSightRadius_+\")": 7500,
-            "(Value=\"BaseAIPerceptionPeripheralVisionAngle_+\")": 115,
-            "(Value=\"BaseAIPerceptionSoundRadius_+\")": 2500,
-            "(Value=\"BaseCharacterMass_+\")": 500,
-            "(Value=\"BaseHealthRegenDelay_+\")": 2,
-            "(Value=\"BaseNPCAttackRadius_+\")": 500,
-            "(Value=\"CanNPCDamageDurableActors_?\")": 1,
-            "(Value=\"BaseNPCMinTargetDistanceForCharge_+\")": 300,
-            "(Value=\"BaseNPCMaxTargetDistanceForCharge_+\")": 1500,
-            "(Value=\"BaseNPCChargeAttackCooldown_+\")": 10,
-            "(Value=\"CanNPCDamageVoxels_?\")": 0,
-            "(Value=\"BaseMiningRadius_+\")": 0,
-            "(Value=\"BaseStaminaRegenPerMinute_+\")": 2100,
-            "(Value=\"BaseStaminaRegenFromEmptyDelay_+\")": 5000,
-            "(Value=\"BaseStaminaRegenDelay_+\")": 2000,
-            "(Value=\"BaseWeightCapacity_+\")": 100,
-            "(Value=\"BaseMaximumOxygen_+\")": 300,
-            "(Value=\"BaseMaximumFood_+\")": 300,
-            "(Value=\"BaseMaximumWater_+\")": 300,
-            "(Value=\"BaseStaminaConsumed_+%\")": 0,
-            "(Value=\"BaseFoodConsumptionPerHour_+\")": 240,
-            "(Value=\"BaseWaterConsumptionPerHour_+\")": 120,
-            "(Value=\"BaseOxygenConsumptionPerHour_+\")": 0,
-            "(Value=\"BaseWaterConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BaseOxygenConsumedPerStaminaUsed_+%\")": 0,
-            "(Value=\"BasePhysicalDamageResistance_%\")": 55,
-            "(Value=\"BaseMaximumStomachFullness_+\")": 2,
-            "(Value=\"BaseFallDamageResistance_%\")": 15,
-            "(Value=\"BaseFireDamageResistance_%\")": 50,
-            "(Value=\"BaseFrostDamageResistance_%\")": 50,
-            "(Value=\"BaseExplosiveDamageResistance_%\")": 50,
-            "(Value=\"BasePoisonDamageResistance_%\")": 50,
             "(Value=\"BaseMaximumHealth_+%\")": 150,
             "(Value=\"BaseHealthRegen_+%\")": 75
           }
@@ -6199,10 +5912,10 @@
             "(Value=\"BaseMaximumStomachFullness_+\")": 2,
             "(Value=\"BaseNPCMeleeAttacksPerMinute_+\")": 100,
             "(Value=\"BaseFallDamageResistance_%\")": 40,
-            "(Value=\"BaseFireDamageResistance_%\")": 55,
-            "(Value=\"BaseFrostDamageResistance_%\")": 55,
-            "(Value=\"BaseExplosiveDamageResistance_%\")": 55,
-            "(Value=\"BasePoisonDamageResistance_%\")": 55,
+            "(Value=\"BaseFireDamageResistance_%\")": 5,
+            "(Value=\"BaseFrostDamageResistance_%\")": 90,
+            "(Value=\"BaseExplosiveDamageResistance_%\")": 25,
+            "(Value=\"BasePoisonDamageResistance_%\")": 25,
             "(Value=\"BaseMovementSpeed_+\")": 60,
             "(Value=\"BaseMaximumHealth_+%\")": 200,
             "(Value=\"BaseMeleeDamage_+%\")": 120,
@@ -7273,50 +6986,6 @@
       "CurrentFile": "Scaling-D_ScalingRules.json",
       "File_Items": [
         {
-          "Name": "5%_PerPlayerLevel_Health",
-          "bScaleByAverageNearbyPlayerLevel": true,
-          "AverageNearbyPlayerLevelScaling": {
-            "InMinValue": 1,
-            "InMaxValue": 500,
-            "OutMinPercentScale": 0,
-            "OutMaxPercentScale": 2500,
-            "bClampOutput": false
-          }
-        },
-        {
-          "Name": "3%_PerPlayerLevel_Damage",
-          "bScaleByAverageNearbyPlayerLevel": true,
-          "AverageNearbyPlayerLevelScaling": {
-            "InMinValue": 1,
-            "InMaxValue": 500,
-            "OutMinPercentScale": 0,
-            "OutMaxPercentScale": 1500,
-            "bClampOutput": false
-          }
-        },
-        {
-          "Name": "2%_PerPlayerLevel_Resistance",
-          "bScaleByAverageNearbyPlayerLevel": true,
-          "AverageNearbyPlayerLevelScaling": {
-            "InMinValue": 1,
-            "InMaxValue": 500,
-            "OutMinPercentScale": 0,
-            "OutMaxPercentScale": 50,
-            "bClampOutput": true
-          }
-        },
-        {
-          "Name": "1%_PerPlayerLevel_Speed",
-          "bScaleByAverageNearbyPlayerLevel": true,
-          "AverageNearbyPlayerLevelScaling": {
-            "InMinValue": 1,
-            "InMaxValue": 500,
-            "OutMinPercentScale": 0,
-            "OutMaxPercentScale": 25,
-            "bClampOutput": true
-          }
-        },
-        {
           "Name": "50%_PerPlayer",
           "bScaleByNearbyPlayerCount": true,
           "NearbyPlayersScaling": {
@@ -7330,16 +6999,6 @@
     {
       "CurrentFile": "Modifiers-D_AfflictionChance.json",
       "File_Items": [
-        {
-          "Name": "Fish_Bite",
-          "ChanceInPercent": 40,
-          "DurationInSeconds": 300
-        },
-        {
-          "Name": "Concussion_Contusion",
-          "ChanceInPercent": 35,
-          "DurationInSeconds": 2400
-        },
         {
           "Name": "Drink_Water",
           "ChanceInPercent": 25,
@@ -7393,18 +7052,8 @@
           "ChanceInPercent": 35
         },
         {
-          "Name": "FrostAura_Escalation",
-          "ChanceInPercent": 100,
-          "DurationInSeconds": 180
-        },
-        {
           "Name": "Dysentery",
           "ChanceInPercent": 25,
-          "DurationInSeconds": 900
-        },
-        {
-          "Name": "Food_Poisoning",
-          "ChanceInPercent": 50,
           "DurationInSeconds": 900
         },
         {
@@ -7464,17 +7113,6 @@
           }
         },
         {
-          "Name": "NPC_Increase_Medium",
-          "WorldStats": {
-            "(Value=\"WorldNPCMaximumHealth_+%\")": 60,
-            "(Value=\"WorldNPCMovementSpeed_+%\")": 15,
-            "(Value=\"WorldNPCAggressivePerceptionRadius_+%\")": 45,
-            "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 55,
-            "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 55,
-            "(Value=\"WorldNPCMeleeAttack_+%\")": 30
-          }
-        },
-        {
           "Name": "NPC_Increase_Hard",
           "WorldStats": {
             "(Value=\"WorldNPCMaximumHealth_+%\")": 110,
@@ -7483,14 +7121,6 @@
             "(Value=\"WorldNPCNeutralPerceptionRadius_+%\")": 75,
             "(Value=\"WorldNPCPassivePerceptionRadius_+%\")": 75,
             "(Value=\"WorldNPCMeleeAttack_+%\")": 65
-          }
-        },
-        {
-          "Name": "NPC_Increase_Hard_SpawnRates",
-          "WorldStats": {
-            "(Value=\"WorldSpawnerWolfSpawnRate_+%\")": 30,
-            "(Value=\"WorldSpawnerLionSpawnRate_+%\")": 30,
-            "(Value=\"WorldSpawnerScorpionSpawnRate_+%\")": 30
           }
         },
         {
@@ -7518,67 +7148,31 @@
           "WeatherFrequency": 6
         },
         {
-          "Name": "Arctic",
-          "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Arctic"
-          }
-        },
-        {
           "Name": "Desert",
           "WeatherFrequency": 6,
           "AtmosphereType": {
             "RowName": "Volcanic"
-          },
-          "Audio": {
-            "RowName": "Desert"
           }
         },
         {
           "Name": "RiverLands",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ConiferTemperatureCurve.ConiferTemperatureCurve'",
-          "WeatherFrequency": 6,
-          "AtmosphereType": {
-            "RowName": "Conifer"
-          },
-          "Audio": {
-            "RowName": "Conifer"
-          }
+          "WeatherFrequency": 6
         },
         {
           "Name": "DesertCanyons",
           "WeatherFrequency": 5
         },
         {
-          "Name": "SouthernGlacier",
-          "WeatherFrequency": 5
-        },
-        {
           "Name": "Styx_TheWall",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ArcticTemperatureCurve.ArcticTemperatureCurve'",
           "WeatherFrequency": 5
         },
         {
           "Name": "Styx_TheGreatRiver",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ConiferTemperatureCurve.ConiferTemperatureCurve'",
-          "WeatherFrequency": 6,
-          "AtmosphereType": {
-            "RowName": "Conifer"
-          },
-          "Audio": {
-            "RowName": "Conifer"
-          }
+          "WeatherFrequency": 6
         },
         {
           "Name": "Styx_SnowyPlateau",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ArcticTemperatureCurve.ArcticTemperatureCurve'",
           "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Arctic"
-          },
-          "Audio": {
-            "RowName": "Arctic"
-          },
           "BiomeModifier": {
             "RowName": "Cold_Atmosphere"
           }
@@ -7586,7 +7180,6 @@
         {
           "Name": "Styx_EnclosedWood",
           "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/SwampTemperatureCurve.SwampTemperatureCurve'",
-          "WeatherFrequency": 5,
           "AtmosphereType": {
             "RowName": "Swamp"
           },
@@ -7596,7 +7189,7 @@
         },
         {
           "Name": "Styx_Oasis",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/VolcanicTemperatureCurve.VolcanicTemperatureCurve'",
+          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/AshlandsTemperatureCurve.AshlandsTemperatureCurve'",
           "WeatherFrequency": 5,
           "AtmosphereType": {
             "RowName": "Volcanic"
@@ -7619,7 +7212,6 @@
         {
           "Name": "Styx_RingLake",
           "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/SwampTemperatureCurve.SwampTemperatureCurve'",
-          "WeatherFrequency": 5,
           "AtmosphereType": {
             "RowName": "Swamp"
           },
@@ -7629,30 +7221,15 @@
         },
         {
           "Name": "Styx_FrozenTraverse",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ArcticTemperatureCurve.ArcticTemperatureCurve'",
-          "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Arctic"
-          },
-          "Audio": {
-            "RowName": "Arctic"
-          }
+          "WeatherFrequency": 5
         },
         {
           "Name": "Styx_AlpineValley",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ArcticTemperatureCurve.ArcticTemperatureCurve'",
-          "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Arctic"
-          },
-          "Audio": {
-            "RowName": "Arctic"
-          }
+          "WeatherFrequency": 5
         },
         {
           "Name": "Styx_Grove",
           "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/VolcanicTemperatureCurve.VolcanicTemperatureCurve'",
-          "WeatherFrequency": 5,
           "AtmosphereType": {
             "RowName": "Geothermal"
           },
@@ -7662,33 +7239,18 @@
         },
         {
           "Name": "Styx_IceFlats",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/ArcticTemperatureCurve.ArcticTemperatureCurve'",
           "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Arctic"
-          },
-          "Audio": {
-            "RowName": "Arctic"
-          },
           "BiomeModifier": {
             "RowName": "Very_Cold_Atmosphere"
           }
         },
         {
           "Name": "Styx_DryRidge",
-          "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/DesertTemperatureCurve.DesertTemperatureCurve'",
-          "WeatherFrequency": 5,
-          "AtmosphereType": {
-            "RowName": "Desert"
-          },
-          "Audio": {
-            "RowName": "Desert"
-          }
+          "WeatherFrequency": 5
         },
         {
           "Name": "Styx_VerdantTerraces",
           "BiomeTemperatureCurve": "CurveFloat'/Game/BP/Biomes/Curves/VolcanicTemperatureCurve.VolcanicTemperatureCurve'",
-          "WeatherFrequency": 5,
           "AtmosphereType": {
             "RowName": "Geothermal"
           },
@@ -7725,9 +7287,9 @@
           "Name": "LargerCreature",
           "AdditionalStats": {
             "(Value=\"BaseCreatureSize_+%\")": 35,
-            "(Value=\"BaseMeleeDamage_+%\")": 15,
+            "(Value=\"BaseMeleeDamage_+%\")": 25,
             "(Value=\"BaseMovementSpeed_+%\")": -5,
-            "(Value=\"BaseMaximumHealth_+%\")": 15
+            "(Value=\"BaseMaximumHealth_+%\")": 20
           }
         },
         {
@@ -7770,28 +7332,18 @@
         },
         {
           "Name": "Spider",
-          "MaxSpawnCount": 15,
-          "MaxDistanceToPlayers": 25000
+          "MaxSpawnCount": 15
         },
         {
           "Name": "NPC_Outpost",
           "MaxNumAroundPlayers": 2,
-          "MaxSpawnCount": 5,
-          "MaxDistanceToPlayers": 25000
+          "MaxSpawnCount": 5
         }
       ]
     },
     {
       "CurrentFile": "Modifiers-D_StatAfflictions.json",
       "File_Items": [
-        {
-          "Name": "ExoticDebuff",
-          "DurationInSeconds": 2500
-        },
-        {
-          "Name": "ExoticDebuff_Red",
-          "DurationInSeconds": 2800
-        },
         {
           "Name": "Poison",
           "DurationInSeconds": 65,
@@ -7843,31 +7395,10 @@
           "Name": "Damage_Broken_Leg",
           "GrantedStats": {
             "(Value=\"BaseMovementSpeed_+%\")": -50,
-            "(Value=\"BaseStaminaRegen_+%\")": -20,
-            "(Value=\"BaseFoodConsumption_+%\")": 20,
+            "(Value=\"BaseStaminaRegen_+%\")": -25,
+            "(Value=\"BaseFoodConsumption_+%\")": 25,
             "(Value=\"BaseWaterConsumption_+%\")": 10,
-            "(Value=\"BaseWeightCapacity_+%\")": -20
-          },
-          "bEffectsNPCs": false
-        },
-        {
-          "Name": "Spore_Poison",
-          "GrantedStats": {
-            "(Value=\"BaseMovementSpeed_+%\")": -20
-          },
-          "bEffectsNPCs": false
-        },
-        {
-          "Name": "Splint",
-          "GrantedStats": {
-            "(Value=\"BaseFallDamageResistance_%\")": 10
-          },
-          "bEffectsNPCs": false
-        },
-        {
-          "Name": "Splint_Worksop",
-          "GrantedStats": {
-            "(Value=\"BaseFallDamageResistance_%\")": 20
+            "(Value=\"BaseWeightCapacity_+%\")": -25
           },
           "bEffectsNPCs": false
         },
