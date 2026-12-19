@@ -168,6 +168,9 @@ def typeset(text):
 _PROF = {}
 
 
+SMALL_TYPE = 12.0          # text at or below this size is drawn supersampled (see Type.draw)
+
+
 class Type:
     """A Bahnschrift instance with tracking and optional optical kerning."""
 
@@ -229,11 +232,35 @@ class Type:
         d = ly.d if isinstance(ly, Layer) else ly
         if fill is None:
             fill = int(round(255 * op))
+        if isinstance(ly, Layer) and self.size <= SMALL_TYPE:
+            self._draw_supersampled(ly, ox, baseline, xs, text, fill)
+            return ox + a, ox + b
         for xi, ch in zip(xs, text):
             if ch in (" ", THIN):
                 continue
             d.text((ox + xi, baseline), ch, font=self.f, fill=fill, anchor="ls")
         return ox + a, ox + b
+
+    def _draw_supersampled(self, ly, ox, baseline, xs, text, fill, ss=4):
+        """Small type: each glyph placed by hand at its own advance would be hinted
+        to whole pixels at this size, so letters drift ("RE V", "TOE P AD"). Set the
+        string at ss x size, unhinted in effect, then box-filter it down."""
+        fb = bahn(self.size * ss, self.wght, self.wdth)
+        asc, desc = fb.getmetrics()
+        fx, fy = ox - math.floor(ox), baseline - math.floor(baseline)
+        width = int(math.ceil((xs[-1] if xs else 0) + self.adv(text[-1] if text else " ") + 4 * self.size)) + 4
+        top = 2 + int(math.ceil(asc / ss))          # whole small pixels above the baseline
+        Wb = (width + 2) * ss
+        Hb = (top + int(math.ceil(desc / ss)) + 3) * ss
+        im = Image.new("L", (Wb, Hb), 0)
+        dd = ImageDraw.Draw(im)
+        base = (top + fy) * ss
+        for xi, ch in zip(xs, text):
+            if ch in (" ", THIN):
+                continue
+            dd.text(((1 + fx + xi) * ss, base), ch, font=fb, fill=fill, anchor="ls")
+        small = im.resize((Wb // ss, Hb // ss), Image.BOX)
+        ly.paste_text_image(small, math.floor(ox) - 1, math.floor(baseline) - top)
 
 
 def _glyph_profile(T, ch):
@@ -1008,7 +1035,13 @@ def em_house(pen):
         pen.line((x0 + 0.11, 0.22), (x0 + 0.11, 0.46), pen.T)
         pen.line((x0, 0.34), (x0 + 0.22, 0.34), pen.T)
     pen.line((-1.06, gy), (1.06, gy), pen.H)
-    for x in np.arange(-0.98, 1.02, 0.15 if pen.icon else 0.12):
+    # slanted ground ticks, centred on the line: each tick leans 0.10 left, so the run of
+    # tick midpoints (top - 0.05) is centred, leaving the same bare end on both sides
+    step = 0.15 if pen.icon else 0.12
+    n = int(2.0 / step)
+    x0 = -n * step / 2 + 0.05
+    for i in range(n + 1):
+        x = x0 + i * step
         pen.line((x, gy + 0.03), (x - 0.10, gy + 0.15), pen.T, 0.9)
     if not pen.icon:
         pen.dim((-0.68, gy), (0.68, gy), 0.40, "13" + THIN + "600")
@@ -1070,7 +1103,7 @@ def em_gem(pen):
         pen.line((gx, g1), (0.0, cul), pen.M * 0.8)
     if not pen.icon:
         pen.dim((-R, g1), (R, g1), (cul - g1) + 0.30, "\u00d8" + "6.50")
-        pen.angle((R, g0), -34.5, 0.0, 0.50, "34.5\u00b0", ext=(0.12, 0.16), tr=0.74)
+        pen.angle((R, g0), 0.0, 34.5, 0.50, "34.5\u00b0", ext=(0.16, 0.12), tr=0.74)
         pen.angle((-R, g1), 180.0, 180.0 + 40.75, 0.46, "40.75\u00b0", ext=(0.16, 0.10), tr=0.70)
 
 
@@ -1085,7 +1118,13 @@ def em_bowl(pen):
     body = (outer & below) | foot
     wall = body - inner
     left = S_half(pen.cx, 0, 1, 0)
-    pen.hatch(wall & left)
+    if pen.icon:
+        # at icon size the thin cut wall is narrower than two hatch pitches, so hatching
+        # breaks into dashes; thin sections are drawn solid, as on small drawings
+        pen.fill((wall - foot) & left, 0.9)
+        pen.hatch((wall & foot) & left)
+    else:
+        pen.hatch(wall & left)
     pen.centre((0, rim - 0.10), (0, 0.92))
     pen.stroke(body)
     pen.stroke(inner, pen.H, clip=(below & left))
@@ -1165,7 +1204,7 @@ def em_gear(pen):
     tl = pen.H * 3.0 if pen.icon else 11.0
     arrowhead(pen.ly, tip, -sa, ca, tl, tl * 0.85, 1.0)
     if not pen.icon:
-        pen.leader((Ra * math.cos(math.radians(-15)), Ra * math.sin(math.radians(-15))), (1.20, -0.34), "Z = 12")
+        pen.leader((Ra * math.cos(math.radians(-30)), Ra * math.sin(math.radians(-30))), (1.20, -0.34), "Z = 12")
         pen.dim((-Ra, 0), (Ra, 0), 1.20, "\u00d8" + "160")
 
 
@@ -1181,11 +1220,12 @@ def em_sliders(pen):
     sw = 0.065
     for x in np.linspace(xs[0], xs[1], 9):
         big = abs(x) < 1e-6 or abs(abs(x) - 0.86) < 1e-6
-        pen.line((x, -0.86), (x, -0.86 + (0.13 if big else 0.08)), pen.T, 0.95, cap="butt")
+        pen.line((x, -0.86), (x, -0.86 + (0.09 if big else 0.06)), pen.T, 0.95, cap="butt")
     for v, u in zip(rows, pos):
         track = S_capsule(pen.p(xs[0], v), pen.p(xs[1], v), sw * pen.k)
-        pen.stroke(track, pen.M * 0.85)
         knob = S_box(*pen.p(u, v), 0.115 * pen.k, 0.19 * pen.k, 0, 0.045 * pen.k)
+        # clip the track outline out of the knob, so its grip slot shows clean paper
+        pen.stroke(track, pen.M * 0.85, clip=Shape(lambda X, Y, kb=knob: -kb(X, Y) - 1.0, INF_BOX))
         grip = S_box(*pen.p(u, v), 0.016 * pen.k, 0.10 * pen.k)
         pen.fill(knob - grip)
     if not pen.icon:
@@ -1203,6 +1243,7 @@ def em_hazard(pen):
     # (one global angle runs nearly parallel to the left edge and steep on the right)
     band = outer - inner
     c = pen.p(0.0, sum(v[1] for v in tri) / 3)
+    inset = pen.H * 0.35                           # the inset Pen.hatch applies to every boundary
     for i in range(3):
         a, b = pen.p(*tri[i]), pen.p(*tri[(i + 1) % 3])
         m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
@@ -1211,15 +1252,24 @@ def em_hazard(pen):
             nx, ny = -(v[1] - c[1]), v[0] - c[0]
             if (m[0] - c[0]) * nx + (m[1] - c[1]) * ny > 0:
                 nx, ny = -nx, -ny
-            sector = sector & S_half(c[0], c[1], nx, ny)
+            nl = math.hypot(nx, ny)
+            # pre-grow the wedge sides by the hatch inset so the stripes run right up to
+            # the seam: only the band's real edges keep their inset, no bare strip at corners
+            sector = sector & S_half(c[0], c[1], nx / nl, ny / nl).grow(inset)
         d = _rot((b[0] - a[0], b[1] - a[1]), -45.0)
         pen.hatch(sector, angle=math.degrees(math.atan2(-d[1], d[0])), pitch=pen.hs * 0.9)
     pen.stroke(outer)
     pen.stroke(inner, pen.M * 0.8)
-    pen.fill(pen.SP([(-0.095, -0.36), (0.095, -0.36), (0.062, 0.30), (-0.062, 0.30)]).grow(0.01 * pen.k))
-    pen.fill(pen.SC((0, 0.50), 0.088))
+    # the bar starts low enough to stand clear of the inner outline's apex
+    pen.fill(pen.SP([(-0.085, -0.25), (0.085, -0.25), (0.058, 0.32), (-0.058, 0.32)]).grow(0.01 * pen.k))
+    pen.fill(pen.SC((0, 0.51), 0.085))
     if not pen.icon:
-        pen.angle((-0.98, 0.84), 120.0, 180.0, 0.42, "60\u00b0", ext=(0.10, 0.12), tr=0.62)
+        # thin construction lines carry both sides from the rounded corner out to the
+        # sharp vertex the 60 deg dimension is measured at
+        V = (-0.98, 0.84)
+        for dx, dy in ((1.0, 0.0), (0.5, -0.866)):
+            pen.line(V, (V[0] + dx * 0.26, V[1] + dy * 0.26), pen.T, 0.85)
+        pen.angle(V, 120.0, 180.0, 0.42, "60\u00b0", ext=(0.10, 0.12), tr=0.62)
         pen.dim((-0.98, 0.84), (0.98, 0.84), 0.30, "1" + THIN + "960")
         pen.leader((0.49, -0.01), (1.02, -0.62), "ISO 7010")
 
@@ -1248,7 +1298,7 @@ def em_spanner(pen):
     body = (handle | jaw | ring) - slot - pen.SP(hexh)
     pen.hatch(body, angle=-15)
     if not pen.icon:
-        pen.centre((A[0] - d[0] * 0.42, A[1] - d[1] * 0.42), (B[0] + d[0] * 0.80, B[1] + d[1] * 0.80))
+        pen.centre((A[0] - d[0] * 0.32, A[1] - d[1] * 0.32), (B[0] + d[0] * 0.80, B[1] + d[1] * 0.80))
         pen.centre(B, (B[0] + s[0] * 0.82, B[1] + s[1] * 0.82))
     pen.stroke(body)
     nut_c = (B[0] + s[0] * 0.05, B[1] + s[1] * 0.05)
@@ -1261,7 +1311,9 @@ def em_spanner(pen):
         a0 = math.degrees(math.atan2(s[1], s[0]))
         a1 = math.degrees(math.atan2(d[1], d[0]))
         pen.angle(B, min(a0, a1), max(a0, a1), 0.66, "15\u00b0", tr=0.86)
-        pen.leader((-0.56 + 0.10, 0.56 + 0.20), (-1.30, 1.02), "S 24")
+        fa = math.radians(ang_d + 60 * 2)          # the hex flat facing down, away from the centreline
+        fr = 0.155 * math.cos(math.radians(30))
+        pen.leader((A[0] + fr * math.cos(fa), A[1] + fr * math.sin(fa)), (-1.30, 1.02), "S 24")
 
 
 def em_flange(pen):
@@ -1295,24 +1347,43 @@ def _ell_pts(c, rx, ry, ang, n=44):
 def em_paw(pen):
     """Taming & Breeding: a paw print - hatched three-lobed main pad with four
     toe pads on an arc, drafted like the other parts."""
-    hub = (0.0, 0.24)
-    pad = (pen.SP(_ell_pts((0.0, 0.20), 0.40, 0.26, 0.0)) | pen.SC((0.0, 0.30), 0.30)
-           | pen.SC((-0.25, 0.40), 0.21) | pen.SC((0.25, 0.40), 0.21))
+    # drawn about 1.2x the first cut so it fills the sheet like the other parts (+-0.9),
+    # and nudged up so the toes and pad sit centred
+    s, oy = 1.2, -0.05
+    P = lambda x, y: (x * s, y * s + oy)
+    hub = P(0.0, 0.24)
+    pad = (pen.SP(_ell_pts(P(0.0, 0.20), 0.40 * s, 0.26 * s, 0.0)) | pen.SC(P(0.0, 0.30), 0.30 * s)
+           | pen.SC(P(-0.25, 0.40), 0.21 * s) | pen.SC(P(0.25, 0.40), 0.21 * s))
     toes = []
+    rx, ry = 0.135 * s, 0.185 * s
     for a in (-152.0, -112.0, -68.0, -28.0):
-        r = 0.66 if a in (-112.0, -68.0) else 0.60
+        # outer toes sit further out so all four clear the pad by about the same gap
+        r = (0.66 if a in (-112.0, -68.0) else 0.69) * s
         c = (hub[0] + r * math.cos(math.radians(a)), hub[1] + r * math.sin(math.radians(a)))
-        toes.append((c, pen.SP(_ell_pts(c, 0.135, 0.185, a + 90.0))))
+        toes.append((c, a, pen.SP(_ell_pts(c, rx, ry, a + 90.0))))
     pen.hatch(pad)
     if not pen.icon:
-        pen.centre((0.0, -0.80), (0.0, 0.86))
+        pen.centre(P(0.0, -0.80), P(0.0, 0.86))
     pen.stroke(pad)
-    for c, t in toes:
+    for c, a, t in toes:
         pen.stroke(t, pen.M)
     if not pen.icon:
-        pen.dim((-0.46, 0.61), (0.46, 0.61), 0.30, "92")
-        pen.angle(hub, -152.0, -28.0, 0.98, "124°", tr=1.18)
-        pen.leader(toes[3][0], (1.04, 0.05), "4× TOE PAD")
+        pen.dim(P(-0.46, 0.61), P(0.46, 0.61), 0.30, "92")
+        # the arc clears every toe; short extension lines run out from the outer toes'
+        # far tips to it, so both arrowheads land on a line drawn from the part
+        R = 0.66 * s + ry + 0.09
+        for a in (-152.0, -28.0):
+            ca, sa = math.cos(math.radians(a)), math.sin(math.radians(a))
+            r0, r1 = 0.69 * s + ry + 0.03, R + 0.06
+            pen.line((hub[0] + r0 * ca, hub[1] + r0 * sa), (hub[0] + r1 * ca, hub[1] + r1 * sa), pen.T, 0.85)
+        pen.angle(hub, -152.0, -28.0, R, "124°", tr=R + 0.17)
+        # leader arrow stops on the right toe's outline, on the side facing the note
+        (cx, cy), a, _ = toes[3]
+        elbow = (1.10, 0.02)
+        th = math.atan2(elbow[1] - cy, elbow[0] - cx) - math.radians(a + 90.0)
+        rr = 1.0 / math.hypot(math.cos(th) / rx, math.sin(th) / ry)
+        ang = th + math.radians(a + 90.0)
+        pen.leader((cx + rr * math.cos(ang), cy + rr * math.sin(ang)), elbow, "4× TOE PAD")
 
 
 EMBLEMS = {"house": em_house, "shield": em_shield, "gem": em_gem, "bowl": em_bowl,
@@ -1403,8 +1474,12 @@ def render_icon(mod, path):
     # drawing number (short form of the name)
     code = short_form(mod.get("name")).replace("-", "\u2013")
     x0, x1 = tab_x1 + 1, 243
-    T, lines, lp = fit_block(code, x1 - x0 - 22, 243 - (ys + 1.5) - 20, 64, 26, 700,
+    # numbered family codes (FP-5X, FP-25X, SC-5X) are fitted as their widest sibling
+    # (two digits), so the whole family shares one size and letter width
+    fit_code = re.sub(r"\d+X$", "25X", code)
+    T, lines, lp = fit_block(fit_code, x1 - x0 - 22, 243 - (ys + 1.5) - 20, 64, 26, 700,
                              max_lines=1, wmin=70, track=0.02, kern=True, cond_cost=0.004)
+    lines = [code]
     cy = (ys + 1.5 + 243) / 2 + 3.5
     T.draw(ly, (x0 + x1) / 2, cy + T.cap / 2, lines[0], 1.0, "center")
     lab = Type(7.5, 400, 82, track=0.12)
