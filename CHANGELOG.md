@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-19
+
+- **Slow Crafting (5x)** `v1.0` — NEW MOD. The opposite of Fast Processing: every recipe takes 5x longer than vanilla (a wood wall goes from about 2 to about 10 seconds), while furnace smelting keeps the normal speed. 2,224 recipes. Use it instead of Fast Processing or Faster Crafting, not with them; recipes another mod already times (Creature Drop Enhancer, UDA Terminal Laptop) are left to that mod.
+
 ## 2026-12-11
 
 - **Workshop Scroll Bar** `v1.0` — NEW MOD. The Workshop side tabs get a scroll bar, so every tab stays on screen and clickable however many Workshop tab mods you run (tested with 33 tabs). UI only: it replaces the game's Workshop screen (`UMG_TalentView_Workshop`) and touches no saves.
