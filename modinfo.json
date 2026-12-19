@@ -697,6 +697,18 @@
       "files": {
         "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Slow_Crafting_5x/Slow_Crafting_5x.EXMODZ"
       }
+    },
+    {
+      "name": "Hardcore Rebalance Pack (Normal Durability)",
+      "author": "AgentKush",
+      "version": "2.2.5",
+      "compatibility": "All",
+      "description": "The full Hardcore Rebalance Pack 2.2.5 without the durability nerfs: tools, weapons and armour keep the game's durability. Same tiered creature scaling, 21 alpha hunters, horde waves, storms that damage players, harsher afflictions and slower mining. Use this or Hardcore Rebalance Pack, never both. 1396 changes across 17 data tables + 2 blueprint overrides.",
+      "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Hardcore_Rebalance_Pack_Normal_Durability.png",
+      "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Hardcore_Rebalance_Pack_Normal_Durability/README.md",
+      "files": {
+        "exmodz": "https://github.com/AgentKush/Icarus-mods/raw/main/Hardcore_Rebalance_Pack_Normal_Durability/Hardcore_Rebalance_Pack_Normal_Durability.EXMODZ"
+      }
     }
   ]
 }
