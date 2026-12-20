@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-20
+
+- **Slow Crafting (5x)** `v1.1` — Cooking keeps the normal speed: 180 recipes made at campfires, firepits, stoves, the cooking station, kitchen benches, smokers, roasters, drying racks and butchery benches are no longer slowed. Everything else is still 5x slower, and furnace smelting stays normal. 2,044 recipes (was 2,224).
+
 ## 2026-12-19
 
 - **Hardcore Rebalance Pack (Normal Durability)** `v2.2.5` — NEW MOD. The full Hardcore Rebalance Pack 2.2.5 with the durability nerfs removed: the difficulty tiers no longer lower item durability (were -20% to -90%) and the 46 steel, titanium, lithium and meta gear rows keep the game's durability. Everything else is the same pack. Use it instead of Hardcore Rebalance Pack, not with it.

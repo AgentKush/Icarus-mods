@@ -1,8 +1,8 @@
 {
   "name": "Slow Crafting (5x)",
   "author": "AgentKush",
-  "version": "1.0",
-  "description": "v1.0: every recipe takes 5x longer than vanilla, furnace smelting stays at the normal speed. 2,224 recipes.",
+  "version": "1.1",
+  "description": "v1.1: cooking (campfires, firepits, stoves, the cooking station, kitchen benches, smokers, roasters, drying racks and butchery benches) keeps the normal speed, like furnace smelting; all other crafting is still 5x slower. 2,044 recipes.",
   "fileName": "Slow_Crafting_5x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Slow_Crafting_5x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Slow_Crafting_5x/README.md",
@@ -452,10 +452,6 @@
           "RequiredMillijoules": 25000
         },
         {
-          "Name": "Cooked_Meat",
-          "RequiredMillijoules": 37500
-        },
-        {
           "Name": "Epoxy",
           "RequiredMillijoules": 1250
         },
@@ -804,14 +800,6 @@
           "RequiredMillijoules": 6250
         },
         {
-          "Name": "Dough_Bread",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Dough_Flatbread",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Fire_Extinguisher",
           "RequiredMillijoules": 12500
         },
@@ -844,27 +832,11 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Beer",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Wine",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Glass_Jar",
           "RequiredMillijoules": 12500
         },
         {
           "Name": "Glass_Bottle",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Flatbread",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Bread",
           "RequiredMillijoules": 12500
         },
         {
@@ -877,10 +849,6 @@
         },
         {
           "Name": "Biofuel_Lamp",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Ice",
           "RequiredMillijoules": 12500
         },
         {
@@ -966,10 +934,6 @@
         {
           "Name": "Interior_Wood_Cupboard_Small",
           "RequiredMillijoules": 30000
-        },
-        {
-          "Name": "Charcoal",
-          "RequiredMillijoules": 12500
         },
         {
           "Name": "Herbalism_Bench",
@@ -1240,10 +1204,6 @@
           "RequiredMillijoules": 18750
         },
         {
-          "Name": "Glass_Jar_Jam",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Leather_Curtain_Door",
           "RequiredMillijoules": 12500
         },
@@ -1468,82 +1428,6 @@
           "RequiredMillijoules": 25000
         },
         {
-          "Name": "Food_Cooked_Corn",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Pumpkin",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Squash",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Carrot",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Mushroom",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Corn_Soup",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Mushroom_Soup",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Meat_Stew",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fried_Soy_Beans",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Roasted_Vegetables",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fruit_Salad",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Wild_Salad",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Creamed_Corn",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pastry",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Fruit_Pie",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Meat_Pie",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Vegetable_Pie",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pumpkin_Bread",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pickled_Carrot",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Hunter_Head_Armor",
           "RequiredMillijoules": 12500
         },
@@ -1612,22 +1496,6 @@
           "RequiredMillijoules": 75000
         },
         {
-          "Name": "GreenTea_Drink",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "WildTea_Drink",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Cocoa_Drink",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Coffee_Drink",
-          "RequiredMillijoules": 125000
-        },
-        {
           "Name": "IceWater_Drink",
           "RequiredMillijoules": 25000
         },
@@ -1638,14 +1506,6 @@
         {
           "Name": "T3_Backpack",
           "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Bait",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Poisoned_Bait",
-          "RequiredMillijoules": 125000
         },
         {
           "Name": "Mission_Thruster",
@@ -1738,62 +1598,6 @@
         {
           "Name": "Drying_Rack",
           "RequiredMillijoules": 62500
-        },
-        {
-          "Name": "Cooked_Giant_Steak",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_Fatty_TBone",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_Gamey_Meat",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_Soft_Meat",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_Stringy_Meat",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_White_Meat",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Cooked_Bacon",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Crispy_Bacon",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Dried_Giant_Steak",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Fatty_Tbone",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Gamey_Meat",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Soft_Meat",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Stringy_Meat",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_White_Meat",
-          "RequiredMillijoules": 87500
         },
         {
           "Name": "Caveworm_Knife",
@@ -2356,10 +2160,6 @@
           "RequiredMillijoules": 50000
         },
         {
-          "Name": "Cured_Leather",
-          "RequiredMillijoules": 50000
-        },
-        {
           "Name": "Cured_Leather_2",
           "RequiredMillijoules": 50000
         },
@@ -2596,42 +2396,6 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Food_Cooked_Potato",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Tomato",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Soy_Bean",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Hearty_Salad",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Tomato_Soup",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pickled_Tomato",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Potato_Carrot_Fries",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Potato_Bread",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Shepherds_Pie",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Electric_Stove",
           "RequiredMillijoules": 12500
         },
@@ -2840,66 +2604,6 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Dried_Tomato",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Avocado",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Rhubarb",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Food_Cooked_Rhubarb",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Cooked_Kumara",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Stuffed_Avocado",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Mixed_Berries",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Rhubarb_Stew",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fried_Chunky_Vegetables",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pickled_Avocado",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Strawberry_Jam",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Shepherds_Roll",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Savory_Roll",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Vegetable_Roll",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fruit_Muffin",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Alpha_Sandworm_Statue_Bronze",
           "RequiredMillijoules": 12500
         },
@@ -3100,42 +2804,6 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Food_Fried_Fish_Chunks",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fish_Chunk_Stew",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Dried_Freshwater_Fillet",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Dried_Saltwater_Fillet",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Food_Freshwater_Fillet_Curry",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Saltwater_Fillet_Sashimi",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pickled_Freshwater_Fillet",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Crumbed_Saltwater_Fillet",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fish_Fillet_Pie",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Ammo_Casing",
           "RequiredMillijoules": 12500
         },
@@ -3194,14 +2862,6 @@
         {
           "Name": "Tree_Sap_Wood",
           "RequiredMillijoules": 1250
-        },
-        {
-          "Name": "Food_Grilled_Saltwater_Fillet",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Grilled_Feshwater_Fillet",
-          "RequiredMillijoules": 12500
         },
         {
           "Name": "Painting_Wood",
@@ -3658,14 +3318,6 @@
         {
           "Name": "Rug_Weave_Thick",
           "RequiredMillijoules": 15000
-        },
-        {
-          "Name": "Seed_Bread",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Seed_Crackers",
-          "RequiredMillijoules": 12500
         },
         {
           "Name": "Berry_Bar",
@@ -4368,46 +4020,6 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Smoked_Giant_Steak",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Fatty_Tbone",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Gamey_Meat",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Stringy_Meat",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Soft_Meat",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_White_Meat",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Freshwater_Fillet",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Smoked_Saltwater_Fillet",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Dried_Meat_Generic",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Smoked_Meat_Generic",
-          "RequiredMillijoules": 125000
-        },
-        {
           "Name": "Sugar",
           "RequiredMillijoules": 100000
         },
@@ -4462,18 +4074,6 @@
         {
           "Name": "Limestone_Roof_Corner",
           "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Smoked_Bacon",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Glass_Jar_Honey",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Honey_Pastry",
-          "RequiredMillijoules": 125000
         },
         {
           "Name": "Honey",
@@ -4552,16 +4152,8 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Honey_Mead",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Honey_Bar",
           "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Honey_Tea",
-          "RequiredMillijoules": 125000
         },
         {
           "Name": "Stationeers_Trophy_1",
@@ -4909,46 +4501,6 @@
         },
         {
           "Name": "Cat_Bowl_Food",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Food_Cooked_Egg",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Mushroom_Omlette",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Egg_Salad",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Pickled_Eggs",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Big_Breakfast",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Scrambled_Eggs",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Smashed_Avocado",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Grilled_Chicken",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Fried_Chicken",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Roast_Chicken",
           "RequiredMillijoules": 50000
         },
         {
@@ -5314,26 +4866,6 @@
         {
           "Name": "Kiwi_Trophy",
           "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Dried_Kiwifruit",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Kiwifruit_Jam",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Kiwifruit_Sorbet",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Fruit_Snack_Pack",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Fruit_Smoothie",
-          "RequiredMillijoules": 125000
         },
         {
           "Name": "Stone_Brick",
@@ -5852,32 +5384,8 @@
           "RequiredMillijoules": 25000
         },
         {
-          "Name": "Choc_Chip_Cookie",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Coconut_Cookie",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Strawberry_Candy",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Watermelon_Lollypop",
-          "RequiredMillijoules": 125000
-        },
-        {
           "Name": "Energy_Bar",
           "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Caramel_Fruit_Tart",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Salted_Caramel_Pastry",
-          "RequiredMillijoules": 125000
         },
         {
           "Name": "Saddle_Basic_Arctic",
@@ -5956,22 +5464,6 @@
           "RequiredMillijoules": 12500
         },
         {
-          "Name": "Chocolate_Cake",
-          "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Coconut_Cake",
-          "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Carrot_Cake",
-          "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Cheese",
-          "RequiredMillijoules": 12500
-        },
-        {
           "Name": "Process_Condensed_Exotic",
           "RequiredMillijoules": 750000
         },
@@ -5992,40 +5484,8 @@
           "RequiredMillijoules": 150000
         },
         {
-          "Name": "Strawberries_And_Cream",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Cheese_Roll",
-          "RequiredMillijoules": 25000
-        },
-        {
-          "Name": "Cheese_Pizza",
-          "RequiredMillijoules": 200000
-        },
-        {
-          "Name": "Pavlova",
-          "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Bacon_Sandwich",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Coffee_With_Cream",
-          "RequiredMillijoules": 125000
-        },
-        {
           "Name": "Calf_Trophy",
           "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Pastry_Butter",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Crispy_Bacon_Butter",
-          "RequiredMillijoules": 37500
         },
         {
           "Name": "Homestead_Silo",
@@ -6181,14 +5641,6 @@
         },
         {
           "Name": "Homestead_Weapon_Rack_Double",
-          "RequiredMillijoules": 25000
-        },
-        {
-          "Name": "Homestead_Cheese",
-          "RequiredMillijoules": 25000
-        },
-        {
-          "Name": "Homestead_Hanging_Meat",
           "RequiredMillijoules": 25000
         },
         {
@@ -6566,10 +6018,6 @@
         {
           "Name": "Mission_Homogenized_Sample",
           "RequiredMillijoules": 2500
-        },
-        {
-          "Name": "Mission_Heated_Lysate",
-          "RequiredMillijoules": 12500
         },
         {
           "Name": "Mission_Surgical_Equipment",
@@ -7042,110 +6490,6 @@
         {
           "Name": "Mission_Makeshift_Beacon",
           "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Food_Cooked_Onion",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Caramelized_Onion",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Food_French_Onion_Soup",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Food_Onion_Rings",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Onion_Souffle",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Cooked_Agave",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Agave_Syrup",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Drink_Tequila",
-          "RequiredMillijoules": 250000
-        },
-        {
-          "Name": "Food_Glazed_Carrots",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Pumpkin_Pie",
-          "RequiredMillijoules": 75000
-        },
-        {
-          "Name": "Food_Cooked_PricklyPear",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Drink_PricklyPear_Margarita",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Food_PricklyPear_Jelly",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_PricklyPear_Muffins",
-          "RequiredMillijoules": 62500
-        },
-        {
-          "Name": "Food_Cooked_Garlic",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Garlic_Butter",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Garlic_Bread",
-          "RequiredMillijoules": 100000
-        },
-        {
-          "Name": "Food_Garlic_Pizza",
-          "RequiredMillijoules": 150000
-        },
-        {
-          "Name": "Food_Smoked_Garlic",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Food_Cooked_Truffle",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Drink_Vodka",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Drink_Truffle_Vodka",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Food_Truffle_Focaccia",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Truffle_Pasta",
-          "RequiredMillijoules": 75000
-        },
-        {
-          "Name": "Food_Truffle_Fries",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Food_Banana_Bread",
-          "RequiredMillijoules": 75000
         },
         {
           "Name": "Charging_Station_Wall",
@@ -7692,10 +7036,6 @@
           "RequiredMillijoules": 37500
         },
         {
-          "Name": "Cooked_Fish",
-          "RequiredMillijoules": 37500
-        },
-        {
           "Name": "Bandage_Basic_Silk",
           "RequiredMillijoules": 12500
         },
@@ -8042,34 +7382,6 @@
         {
           "Name": "Truffle_Seeds",
           "RequiredMillijoules": 75000
-        },
-        {
-          "Name": "Cooked_Banana",
-          "RequiredMillijoules": 25000
-        },
-        {
-          "Name": "Dried_Banana",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Banana_Porridge",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Frozen_Banana",
-          "RequiredMillijoules": 37500
-        },
-        {
-          "Name": "Banana_Tart",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Soy_Milk",
-          "RequiredMillijoules": 50000
-        },
-        {
-          "Name": "Food_Banana_Toast",
-          "RequiredMillijoules": 25000
         },
         {
           "Name": "Bone_ElephantTusks",
@@ -8482,38 +7794,6 @@
         {
           "Name": "Resin_Flightless_Tank_Horn",
           "RequiredMillijoules": 75000
-        },
-        {
-          "Name": "Food_Dried_Fish_Chunks",
-          "RequiredMillijoules": 87500
-        },
-        {
-          "Name": "Food_Fish_Chowder",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Freshwater_Tartare",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Pickled_Saltwater_Fillet",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Fish_And_Chips",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Smoked_Fillet_Sandwich",
-          "RequiredMillijoules": 12500
-        },
-        {
-          "Name": "Food_Coconut_Fish_Curry",
-          "RequiredMillijoules": 125000
-        },
-        {
-          "Name": "Food_Trophy_Fish_Feast",
-          "RequiredMillijoules": 250000
         },
         {
           "Name": "Fish_Paste",

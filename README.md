@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=9" alt="AgentKush's Icarus Mods — 59 free mods for Icarus: First Cohort" width="840"></a>
+<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=10" alt="AgentKush's Icarus Mods — 59 free mods for Icarus: First Cohort" width="840"></a>
 
 # AgentKush's Icarus Mods
 
 [![Mods](https://img.shields.io/badge/59_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
-[![Data Entries](https://img.shields.io/badge/47%2C922-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
-[![Recipes](https://img.shields.io/badge/22%2C334-Recipes-0d1117?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1e2e)]()
+[![Data Entries](https://img.shields.io/badge/47%2C742-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
+[![Recipes](https://img.shields.io/badge/22%2C154-Recipes-0d1117?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1e2e)]()
 [![Free](https://img.shields.io/badge/100%25-Free_to_Use-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1e2e)]()
 
 [![GitHub Release](https://img.shields.io/github/v/release/AgentKush/Icarus-mods?label=Latest%20Release&style=flat-square&color=E87B35)](https://github.com/AgentKush/Icarus-mods/releases)
@@ -70,9 +70,9 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [FastProcessing 25x](FastProcessing_All_25x) | `5.3` | 25× faster | 2,327 |
 | [FastProcessing Instant](FastProcessing_Instant) | `5.3` | Instant | 2,327 |
 | [⚒️ Faster Crafting](Faster_Crafting) | `1.7.2` | 2× faster | 2,327 |
-| [🐢 Slow Crafting (5x)](Slow_Crafting_5x) | `1.0` | 5× **slower** · furnace smelting normal | 2,224 |
+| [🐢 Slow Crafting (5x)](Slow_Crafting_5x) | `1.1` | 5× **slower** · cooking and furnace smelting normal | 2,044 |
 
-*The six speed-up mods cover every recipe in the game — passive processors and workbench crafting alike. Slow Crafting covers every recipe except furnace smelting and the recipes other mods already time. They do **not** stack; pick the speed you want.*
+*The six speed-up mods cover every recipe in the game — passive processors and workbench crafting alike. Slow Crafting covers every recipe except cooking, furnace smelting and the recipes other mods already time. They do **not** stack; pick the speed you want.*
 
 ---
 
