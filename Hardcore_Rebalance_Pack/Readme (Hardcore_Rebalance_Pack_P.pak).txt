@@ -44,7 +44,7 @@ Requires JimK72's Icarus Mod Manager: https://github.com/Jimk72/Icarus_Software
   Stats-D_ProspectStats     (27 entries) - Difficulty stat modifiers
   Traits-D_Combustible       (4 entries) - Fire behavior
   Traits-D_Consumable      (242 entries) - Food healing/buff durations
-  Traits-D_Decayable        (33 entries) - Food spoilage rates
+  Traits-D_Decayable        (33 entries) - Ground despawn times (food spoils as normal)
   Traits-D_Durable           (46 entries) - Equipment durability
   Weather-D_WeatherActions  (203 entries) - Storm damage/lightning
   Weather-D_WeatherEvents   (110 entries) - Storm durations

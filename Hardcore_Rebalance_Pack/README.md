@@ -92,7 +92,7 @@ Boss-tier versions of ordinary creatures that roam the world. Each one spawns as
 ### Survival & Environment
 | Table | Entries | Description |
 |-------|---------|-------------|
-| D_Decayable | 33 | Accelerated food spoilage |
+| D_Decayable | 33 | Dropped items vanish from the ground sooner (most at half the game's time). Food still spoils at the game's normal rate |
 | D_Combustible | 4 | Modified fire behavior |
 | D_ExperienceEvents | 171 | XP rebalance across activities |
 
