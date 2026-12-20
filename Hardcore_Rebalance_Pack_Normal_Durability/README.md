@@ -19,7 +19,7 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 ## What This Mod Does
 
-This is [Hardcore Rebalance Pack](../Hardcore_Rebalance_Pack) 2.2.5 with one difference: **tools, weapons and armour keep the game's durability.** Everything else is the same pack - tiered creature scaling, 21 alpha hunters, rebalanced horde waves, storms that damage players, harsher afflictions, slower mining, weaker food, faster spoilage and the 4 difficulty tiers. See the [Hardcore Rebalance Pack README](../Hardcore_Rebalance_Pack/README.md) for the full list.
+This is [Hardcore Rebalance Pack](../Hardcore_Rebalance_Pack) 2.2.5 with one difference: **tools, weapons and armour keep the game's durability.** Everything else is the same pack - tiered creature scaling, 21 alpha hunters, rebalanced horde waves, storms that damage players, harsher afflictions, slower mining, weaker food, dropped items that vanish from the ground sooner and the 4 difficulty tiers. See the [Hardcore Rebalance Pack README](../Hardcore_Rebalance_Pack/README.md) for the full list.
 
 Made for players who want the hardcore fights and weather but not the constant tool repairs.
 
@@ -34,7 +34,7 @@ Made for players who want the hardcore fights and weather but not the constant t
 ## Compatibility
 
 - **Pick one:** use this **or** Hardcore Rebalance Pack, never both. They change the same rows and ship the same 2 blueprints.
-- Everything else is the same as Hardcore Rebalance Pack: not compatible with Extended Spoil Timers, overlaps Creature Difficulty Scaling on 123 creature rows (see the HRP README), all players and the server need it.
+- Everything else is the same as Hardcore Rebalance Pack: overlaps Extended Spoil Timers only on how long dropped items stay on the ground (the mod merged last wins; spoil times are not affected), overlaps Creature Difficulty Scaling on 123 creature rows (see the HRP README), all players and the server need it.
 - Unlike Hardcore Rebalance Pack, it sends no gear durability rows, so it does not overlap Indestructible Tools & Weapons.
 
 ## Installation
