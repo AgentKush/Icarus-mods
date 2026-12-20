@@ -1,6 +1,6 @@
 Performance_Optimizer_P.pak
 ----------------------------------------------------------------------
-Mod Version: 2.2.2
+Mod Version: 2.2.3
 
 Author: AgentKush
 
@@ -9,7 +9,16 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Comprehensive FPS optimization - PAK config overrides (foliage/shadow/fog/LOD reduction) plus data table changes (reduced spawns, slower hordes, extended decay, boosted fuel, weather tuning).
+Data table changes for a lighter world: reduced creature spawns, smaller and slower hordes,
+weather tuning, plus longer ground decay and fuel burn. The engine settings pak was removed
+in 2.2.3; a new, safe one is planned for 3.0.
+
+Ver 2.2.3
+Removed the engine settings pak (Performance_Optimizer_P.pak). It replaced three whole game
+settings files (DefaultEngine, DefaultScalability, DefaultDeviceProfiles) instead of adding
+to them, which can break online play, collision and other game settings.
+If you copied Performance_Optimizer_P.pak into Icarus\Content\Paks\mods, delete it.
+The data-table half is unchanged.
 
 Ver 2.2.2
 Horde waves keep their bosses again (6 waves had lost the game's alpha or boss).

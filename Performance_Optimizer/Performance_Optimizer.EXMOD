@@ -1,8 +1,8 @@
 {
   "name": "Performance Optimizer",
   "author": "AgentKush",
-  "version": "2.2.2",
-  "description": "v2.2.2: Horde wave bosses come back and spawn zones keep all game spawners; only spawn weights change.",
+  "version": "2.2.3",
+  "description": "v2.2.3: Removed the engine settings pak, which replaced 3 whole game settings files; delete Performance_Optimizer_P.pak from Paks\\mods if you copied it in.",
   "fileName": "Performance_Optimizer",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Performance_Optimizer.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Performance_Optimizer/README.md",

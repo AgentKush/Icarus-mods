@@ -2,12 +2,14 @@
 
 # Agents Optimization Mod
 
-[![Version](https://img.shields.io/badge/v2.2.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v2.2.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
-[![Type](https://img.shields.io/badge/PAK%20%2B%20EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
+[![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=unrealengine&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Comprehensive FPS optimization - PAK config overrides (foliage/shadow/fog/LOD reduction) plus data table changes (reduced spawns, slower hordes, extended decay, boosted fuel, weather tuning). It retunes 109 existing weather events and 5 weather pools — it does not add new ones. PAK + EXMODZ required.
+Data table changes for a lighter world: reduced creature spawns, smaller and slower hordes, weather tuning, plus longer ground decay and fuel burn. It retunes 109 existing weather events and 5 weather pools — it does not add new ones. EXMODZ only.
+
+> **v2.2.3: the engine settings pak was removed.** `Performance_Optimizer_P.pak` replaced three whole game settings files instead of adding to them, which can break online play, collision and other settings. If you copied it into `Icarus\Content\Paks\mods\`, delete it. A new, safe settings pak is planned for 3.0.
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -17,41 +19,9 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 ## Description
 
-Comprehensive performance optimization mod combining engine-level config overrides (PAK) with data table adjustments (EXMOD) for maximum FPS improvement. The PAK component overrides foliage density, shadow quality, volumetric fog, texture streaming, and renderer settings at the engine level — changes impossible through EXMOD alone. The EXMOD component reduces creature loads, slows horde intensity, extends decay timers, boosts fuel efficiency, and biases weather toward lighter effects.
+Data table adjustments (EXMOD) that lighten the world: fewer autonomous creatures, smaller and slower hordes, and weather biased toward lighter tiers. It also doubles ground decay timers and fuel burn time.
 
-## What's New in v2.2 — PAK Engine Overrides
-
-### Foliage & Grass (Biggest FPS Impact)
-- Foliage density reduced 30-43% across all quality presets
-- Grass density reduced 35-50% across all quality presets
-- Foliage LOD distance scales tightened 30-40%
-- MinimumScreenSize increased to cull small foliage earlier
-- Ultra preset now has explicit density caps (was unlimited)
-
-### Shadows & Lighting
-- Shadow cascade count reduced (4→3 on Ultra, 3→2 on High)
-- Shadow resolution capped at 2048 on High/Ultra (was 4096)
-- Contact shadows disabled on Low/Medium
-- Light draw distance reduced 10-22%
-- Distance field shadow quality lowered
-
-### Volumetric Fog
-- Fog completely disabled on Low quality
-- GridPixelSize increased 50-200% (fewer fog calculations per frame)
-- GridSizeZ reduced 25-62% (less vertical fog resolution)
-- History supersample count halved on Medium
-
-### Renderer Pipeline
-- Ray tracing fully disabled (RTXGI, RT shadows, reflections, AO, translucency)
-- Mesh distance field generation disabled
-- Reflection capture resolution halved (512→256)
-- Virtual texture upload rate halved (4→2 per frame)
-- Virtual texture feedback factor reduced
-- Texture streaming pool sizes reduced 20-25%
-
-### Post Processing
-- Bloom quality reduced one tier across all presets
-- AO radius and quality scaled down on Medium/High
+Up to v2.2.2 the mod also shipped an engine settings pak. It replaced the game's whole `DefaultEngine.ini`, `DefaultScalability.ini` and `DefaultDeviceProfiles.ini` instead of adding to them, so it was removed in v2.2.3. Delete `Performance_Optimizer_P.pak` from `Icarus\Content\Paks\mods\` if you installed it.
 
 ## EXMOD Changes (358 Items across 7 Tables)
 
@@ -80,6 +50,9 @@ Comprehensive performance optimization mod combining engine-level config overrid
 
 ## Changelog
 
+### v2.2.3 (2026-12-20)
+- Removed the engine settings pak (`Performance_Optimizer_P.pak`). It replaced three whole game settings files (`DefaultEngine`, `DefaultScalability`, `DefaultDeviceProfiles`) instead of adding to them, which can break online play, collision and other game settings. If you copied it into `Icarus\Content\Paks\mods\`, delete it. The data-table half is unchanged.
+
 ### v2.2.2 (2026-12-10)
 - Horde waves keep their bosses again: 6 waves had lost the game's alpha/boss creature.
 - Spawn zones now keep every game spawner and the Great Hunt flags. 12 zones had lost or gained a spawner (NPC_Outpost in ELY_Swamp_1/2, radiation minions in 11 ELY zones, an extra NPC_Outpost in ELY_Tundra_2) and 56 entries had lost GreatHuntCampaignSpawner. Only spawn weights change now.
@@ -88,14 +61,13 @@ Comprehensive performance optimization mod combining engine-level config overrid
 - New icon and banner, drawn from the mod's live data. No gameplay change.
 
 ### v2.2
-- See "What's New in v2.2" above.
+- Engine settings pak (removed in v2.2.3) plus the data-table changes listed above.
 
 ## Installation
 
-**Both files are required for the full optimization:**
+1. Import `Performance_Optimizer.EXMODZ` using JimK72's Icarus Mod Manager
+2. If you installed an older version, delete `Performance_Optimizer_P.pak` from your game's `Icarus\Content\Paks\mods\` folder
 
-1. Copy `Performance_Optimizer_P.pak` to your game's `Icarus\Content\Paks\mods\` folder
-2. Import `Agents_Optimization_Mod.EXMODZ` using JimK72's Icarus Mod Manager
 ---
 
 <div align="center">

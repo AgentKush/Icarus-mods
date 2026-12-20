@@ -138,7 +138,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | [💀 Hardcore Rebalance Pack](Hardcore_Rebalance_Pack) | `2.2.5` | 🔧 4-tier creature scaling, 21 alpha hunters that roam the wild and drop exotics, rebalanced horde waves, deadly weather, harsher survival |
 | [💀 Hardcore Rebalance Pack (Normal Durability)](Hardcore_Rebalance_Pack_Normal_Durability) | `2.2.5` | 🔧 The full Hardcore Rebalance Pack, but tools, weapons and armour keep the game's durability · use this **or** HRP, not both |
 | [🦁 Creature Difficulty Scaling](Creature_Difficulty_Scaling) | `2.6` | Full creature overhaul for level 500 cap · 161 spawn zones rescaled · level curves extended to 500 · 157 creatures buffed by tier |
-| [📈 Performance Optimizer](Performance_Optimizer) | `2.2.2` | 🔧 FPS boost via PAK engine overrides (foliage/shadows/fog/LOD) + data table changes |
+| [📈 Performance Optimizer](Performance_Optimizer) | `2.2.3` | 🔧 Lighter world via data table changes: fewer creature spawns, smaller hordes, weather tuning (old settings pak removed) |
 | [🌀 Absolute Chaos - Core](AbsoluteChaos_Core) | `0.2.6` | Total overhaul mod — early access core module |
 
 ---

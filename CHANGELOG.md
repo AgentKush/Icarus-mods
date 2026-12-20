@@ -8,6 +8,7 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ## 2026-12-20
 
+- **Performance Optimizer** `v2.2.3` — Removed the engine settings pak (`Performance_Optimizer_P.pak`). It replaced three whole game settings files (`DefaultEngine`, `DefaultScalability`, `DefaultDeviceProfiles`) instead of adding to them, which can break online play, collision and other game settings. If you copied it into `Icarus\Content\Paks\mods\`, delete it. The data-table half is unchanged; a new, safe settings pak is planned for 3.0.
 - **Extended Spoil Timers** `v1.3` — Food now really lasts 5x longer before it rots (raw meat 50 min instead of 10, cooked meat 2 h 13 min instead of 27 min), and ice, bait and volatile substance 3x longer. Earlier versions only changed how long dropped items stay on the ground (`DecayTime`), never the spoil time (`SpoilTime`). Fixed: saddle carts, landing pads and other never-despawn items vanished after about 28 hours. Spoil times now work alongside Hardcore Rebalance Pack and Performance Optimizer; only the ground-despawn time overlaps.
 - **Slow Crafting (5x)** `v1.1` — Cooking keeps the normal speed: 180 recipes made at campfires, firepits, stoves, the cooking station, kitchen benches, smokers, roasters, drying racks and butchery benches are no longer slowed. Everything else is still 5x slower, and furnace smelting stays normal. 2,044 recipes (was 2,224).
 
