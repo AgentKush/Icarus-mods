@@ -1,8 +1,8 @@
 {
   "name": "Extended Spoil Timers",
   "author": "AgentKush",
-  "version": "1.2.1",
-  "description": "v1.2.1: New icon and banner, drawn from the mod's live data. No gameplay change.",
+  "version": "1.3",
+  "description": "v1.3: food now really takes 5x longer to rot and ice, bait and volatile substance 3x longer (earlier versions only changed how long dropped items stay on the ground); saddle carts, landing pads and other never-despawn items no longer vanish after about 28 hours.",
   "fileName": "Extended_Spoil_Timers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Extended_Spoil_Timers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Extended_Spoil_Timers/README.md",
@@ -34,27 +34,33 @@
         },
         {
           "Name": "Decay_Raw_Meat",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 3000
         },
         {
           "Name": "Decay_CookedMeat_Generic",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 8000
         },
         {
           "Name": "Decay_Food_Generic",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 4000
         },
         {
           "Name": "Decay_Food_OneDay",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 18000
         },
         {
           "Name": "Decay_Food_ThreeDay",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 54000
         },
         {
           "Name": "Decay_Ice",
-          "DecayTime": 900
+          "DecayTime": 900,
+          "SpoilTime": 8100
         },
         {
           "Name": "Decay_Coconut_Young",
@@ -66,7 +72,8 @@
         },
         {
           "Name": "Decay_Coconut_Mature",
-          "DecayTime": 3000
+          "DecayTime": 3000,
+          "SpoilTime": 3000
         },
         {
           "Name": "Decay_Tree_Trunk",
@@ -78,15 +85,18 @@
         },
         {
           "Name": "Decay_Bait",
-          "DecayTime": 1800
+          "DecayTime": 1800,
+          "SpoilTime": 7200
         },
         {
           "Name": "Decay_Fruit_Vegetable",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 4000
         },
         {
           "Name": "Decay_Dried_Meat",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 25000
         },
         {
           "Name": "Decay_Advanced_Leather",
@@ -94,31 +104,38 @@
         },
         {
           "Name": "Decay_Dried_Vegetable",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 25000
         },
         {
           "Name": "Decay_Volatile_Substance",
-          "DecayTime": 900
+          "DecayTime": 900,
+          "SpoilTime": 1800
         },
         {
           "Name": "Decay_Smoked_Meat",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 30000
         },
         {
           "Name": "Decay_Raw_Chicken",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 6000
         },
         {
           "Name": "Decay_Frozen_Food",
-          "DecayTime": 1000
+          "DecayTime": 1000,
+          "SpoilTime": 4000
         },
         {
           "Name": "Decay_Milk",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 36000
         },
         {
           "Name": "Decay_Cream",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 4500
         },
         {
           "Name": "Decay_QuestItem",
@@ -126,7 +143,8 @@
         },
         {
           "Name": "Decay_Dried_Fish",
-          "DecayTime": 1500
+          "DecayTime": 1500,
+          "SpoilTime": 10000
         },
         {
           "Name": "Decay_Arrow",
@@ -139,10 +157,6 @@
         {
           "Name": "Decay_Quick",
           "DecayTime": 60
-        },
-        {
-          "Name": "Decay_NoDecay",
-          "DecayTime": 99999
         }
       ]
     }

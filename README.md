@@ -1,11 +1,11 @@
 <div align="center">
 
-<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=10" alt="AgentKush's Icarus Mods — 59 free mods for Icarus: First Cohort" width="840"></a>
+<a href="https://agentkush.github.io/Icarus-mods/"><img src="https://github.com/AgentKush/Icarus-mods/raw/main/docs/og-image.png?v=11" alt="AgentKush's Icarus Mods — 59 free mods for Icarus: First Cohort" width="840"></a>
 
 # AgentKush's Icarus Mods
 
 [![Mods](https://img.shields.io/badge/59_Mods-Ready_to_Play-0d1117?style=for-the-badge&logo=steam&logoColor=white&labelColor=1a1e2e)]()
-[![Data Entries](https://img.shields.io/badge/47%2C742-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
+[![Data Entries](https://img.shields.io/badge/47%2C741-Data_Entries_Modified-0d1117?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1a1e2e)]()
 [![Recipes](https://img.shields.io/badge/22%2C154-Recipes-0d1117?style=for-the-badge&logo=codechef&logoColor=white&labelColor=1a1e2e)]()
 [![Free](https://img.shields.io/badge/100%25-Free_to_Use-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=1a1e2e)]()
 
@@ -105,7 +105,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | Mod | Ver | Description |
 |-----|:---:|-------------|
 | [🥩 No Food Spoilage](No_Food_Spoilage) | `2.3.1` | All food and volatiles never spoil · 33 decayable entries · 122 composter recipes |
-| [⏱️ Extended Spoil Timers](Extended_Spoil_Timers) | `1.2.1` | Food 5× longer · Other decay 3× longer · 32 items *(not compatible with No Food Spoilage)* |
+| [⏱️ Extended Spoil Timers](Extended_Spoil_Timers) | `1.3` | Food rots 5× slower · ice, bait, volatile 3× · dropped items last longer · 32 entries *(not compatible with No Food Spoilage)* |
 | [🔩 Indestructible Tools & Weapons](Indestructible_Tools_Weapons) | `1.10` | 213 items set to very high durability (12,700,000; lightning rods 2,000,000) — tools, weapons, armor, buildings, crafting stations |
 | [📦 Stack Size Overhaul](Stack_Size_Overhaul) | `1.6` | 1,370 items — most 3×, resources/ammo 5×, cap 9,999 |
 | [🪶 Lightweight Hauling](Lightweight_Hauling) | `1.1.0` | 100 resources weigh 50% less — ores, ingots, raw materials, creature loot & a few crafting materials for easier hauling |
@@ -160,7 +160,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 | Pick **one** | FastProcessing 5× / 10× / 15× / 25× / Instant · Faster Crafting · Slow Crafting (5x) |
 | **Not compatible** | No Food Spoilage ↔ Extended Spoil Timers |
 | Pick **one** | Hardcore Rebalance Pack · Hardcore Rebalance Pack (Normal Durability) |
-| **Not compatible** | Hardcore Rebalance Pack (either version) ↔ Extended Spoil Timers |
+| **Overlap** | Extended Spoil Timers ↔ Hardcore Rebalance Pack (either version) · Performance Optimizer — all set how long dropped items stay on the ground (`DecayTime`); last merged wins. Spoil times are not affected |
 | **Overlap** | War Beasts ↔ Taming & Tames Overhaul — both set the `Husbandry_MountSpeed` talent; last merged wins |
 | **Overlap** | Linked Storage ↔ any mod that sets the tap-X list (WorldAltPressInteracts) on storage or bench rows — last merged wins |
 | **Not compatible** | Workshop Scroll Bar ↔ any mod that replaces the Workshop screen (`UMG_TalentView_Workshop`) — only one can load |

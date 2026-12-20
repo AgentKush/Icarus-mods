@@ -280,9 +280,9 @@
     {
       "name": "Extended Spoil Timers",
       "author": "AgentKush",
-      "version": "1.2.1",
+      "version": "1.3",
       "compatibility": "All",
-      "description": "Extends decay timers on 33 items. Food 5x longer, other decay 3x longer. Not compatible with Hardcore Rebalance Pack.",
+      "description": "Food takes 5x longer to rot; ice, bait and volatile substance 3x longer. Dropped items also stay on the ground longer. Not compatible with No Food Spoilage.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Extended_Spoil_Timers.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Extended_Spoil_Timers/README.md",
       "files": {
