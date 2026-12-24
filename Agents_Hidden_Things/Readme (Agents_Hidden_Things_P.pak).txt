@@ -1,6 +1,6 @@
 Agents_Hidden_Things_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.1
+Mod Version: 1.1.1
 
 Author: AgentKush
 
@@ -9,12 +9,20 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Adds 57 items the game has in its files but never hands out to one Workshop tab, Agent's
-Hidden Things: Marrowraith, Thornet, Felixus, Vineshade and Malformation gear, the MX-7 and
+Adds 57 hidden items to one Workshop tab, Agent's Hidden Things (the game has since released
+two of them, the Camo and Synthetic Backpacks): Marrowraith, Thornet, Felixus, Vineshade and Malformation gear, the MX-7 and
 Tri-Barrel launchers, CHAC guns, Radiation and EMP grenades, Camo and Synthetic backpacks,
 genetic injectors, Shengong and Xigo workshop tools and more. Workshop gear is bought
 directly; everything else comes as a kit you open after landing.
 
+
+Ver 1.1.1
+The game released the Camo and Synthetic Backpacks on 24 December 2026, as craftable gear with
+new stats. Their kits still work and now describe the new stats: less weight for ore, wood and
+building pieces, and half the over-encumbrance penalty on the Synthetic Backpack. The old
+threat, crouch and movement speed bonuses are gone from the game. The mod still lets both
+repair with Cured Leather, now also when you craft them. Items, prices and research are
+unchanged.
 
 Ver 1.1
 Kits now show their item's stats in the Workshop tooltip, like the direct items: weapons, ammo,

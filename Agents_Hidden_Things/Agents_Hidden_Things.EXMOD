@@ -1,8 +1,8 @@
 {
   "name": "Agent's Hidden Things",
   "author": "AgentKush",
-  "version": "1.1",
-  "description": "v1.1: Kits now show their item's real stats in the Workshop tooltip, like the direct items.",
+  "version": "1.1.1",
+  "description": "v1.1.1: The Camo and Synthetic Backpack kits now describe the new stats the game gave those backpacks.",
   "fileName": "Agents_Hidden_Things",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Agents_Hidden_Things.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Agents_Hidden_Things/README.md",
@@ -8332,7 +8332,7 @@
           "Name": "Item_Agent_Hidden_T4_Backpack",
           "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T4_Backpack-DisplayName\", \"Camo Backpack Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/UseableItems/T_ITEM_T4_Backpack.T_ITEM_T4_Backpack",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T4_Backpack-Description\", \"Kit item contains 1x Camo Backpack. A camouflaged backpack that adds 8 suit slots and 15 kg carry weight, lowers how threatening animals find you by 20% and makes crouch-walking 15% faster; it repairs with Cured Leather.\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T4_Backpack-Description\", \"Kit item contains 1x Camo Backpack. A camouflaged backpack that adds 8 suit slots and 15 kg carry weight, and makes ore, wood and building pieces weigh 15% less; it repairs with Cured Leather.\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T4_Backpack-FlavorText\", \"Agent's Hidden Things kit\")",
           "Weight": 500
         },
@@ -8340,7 +8340,7 @@
           "Name": "Item_Agent_Hidden_T5_Backpack",
           "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T5_Backpack-DisplayName\", \"Synthetic Backpack Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/UseableItems/T_ITEM_T5_Backpack.T_ITEM_T5_Backpack",
-          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T5_Backpack-Description\", \"Kit item contains 1x Synthetic Backpack. A synthetic backpack that adds 12 suit slots, 20 kg carry weight and 15% movement speed; it repairs with Cured Leather.\")",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T5_Backpack-Description\", \"Kit item contains 1x Synthetic Backpack. A synthetic backpack that adds 12 suit slots and 20 kg carry weight, makes ore, wood and building pieces weigh 20% less and halves the over-encumbrance penalty; it repairs with Cured Leather.\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Hidden_T5_Backpack-FlavorText\", \"Agent's Hidden Things kit\")",
           "Weight": 500
         },

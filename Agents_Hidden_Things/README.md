@@ -2,12 +2,12 @@
 
 # Agent's Hidden Things
 
-[![Version](https://img.shields.io/badge/v1.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.1.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-57 items the game never released, in one Workshop tab
+55 items the game never released, plus 2 backpacks it has since released, in one Workshop tab
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -68,7 +68,7 @@ Every value comes from the game's own data. Where the game never set one, the it
 
 | Item | How | Research | Replication | What it does |
 |------|-----|----------|-------------|--------------|
-| Camo Backpack | Kit | 50 Ren | 25 Ren | A camouflaged backpack that adds 8 suit slots and 15 kg carry weight, lowers how threatening animals find you by 20% and makes crouch-walking 15% faster; it repairs with Cured Leather. |
+| Camo Backpack | Kit | 50 Ren | 25 Ren | A camouflaged backpack that adds 8 suit slots and 15 kg carry weight, and makes ore, wood and building pieces weigh 15% less; it repairs with Cured Leather. |
 | Felixus Module | Kit | 150 Ren | 75 Ren | An envirosuit module that gives +20% health regeneration, +10% stamina regeneration and +10% exposure resistance, but only in grassland biomes (on Prometheus: the Grassy Plains, Sylvan Range and Wildwoods). |
 | Heavy Woolly Mammoth Saddle | Kit | 40 Ren | 20 Ren | A Woolly Mammoth saddle with +8 cargo slots and +1 heavy cargo slot that a mammoth can only wear after it learns the new Foundational creature talent (after Big Rig); the deployable platforms it promises are untested. |
 | Malformation Module | Kit | 150 Ren | 75 Ren | An envirosuit module that gives +15 radiation resistance plus +10% heat and cold resistance in geothermal and volcanic biomes. |
@@ -76,7 +76,7 @@ Every value comes from the game's own data. Where the game never set one, the it
 | Marrowraith Armor Attachment | Kit | 125 Ren | 65 Ren | A chest armor attachment, fitted at an Alteration Bench, that grants +20% swimming speed and +5 melee resistance. |
 | Marrowraith Module | Kit | 150 Ren | 75 Ren | An envirosuit module that grants +20% swimming speed and +20% yield from creature bones. |
 | Marrowraith Trap | Kit | 60 Ren | 30 Ren | A Marrowraith trap that works like a Bramble Bush: it deals no hit damage, but anything that walks into it, players included, gets the Spiked Brambles debuff (slower movement, higher stamina costs and light damage over time), and the trap wears down with each hit. |
-| Synthetic Backpack | Kit | 50 Ren | 25 Ren | A synthetic backpack that adds 12 suit slots, 20 kg carry weight and 15% movement speed; it repairs with Cured Leather. |
+| Synthetic Backpack | Kit | 50 Ren | 25 Ren | A synthetic backpack that adds 12 suit slots and 20 kg carry weight, makes ore, wood and building pieces weigh 20% less and halves the over-encumbrance penalty; it repairs with Cured Leather. |
 | Thornet Backpack | Kit | 50 Ren | 25 Ren | A backpack that looks like the Explorer Backpack and gives +40% maximum stamina, +20% stamina regeneration, +10% movement speed and -15% perceived threat, but no extra inventory slots. |
 | Thornet Throwing Module | Kit | 150 Ren | 75 Ren | A suit module that makes thrown knives and thrown spears fly 10% faster and deal 20% more damage. |
 | Thornet Venom Attachment | Kit | 75 Ren | 40 Ren | A melee weapon attachment, fitted at an Alteration Bench, that adds 15 poison damage and a 20% chance to cause Miasma on hit. |
@@ -134,7 +134,7 @@ The game never finished these items, so some reuse art from released items or be
 
 ## Changes to the game's own rows
 
-Besides the new item rows, the mod fixes the unreleased rows these items use. No released item uses any of the rows below.
+Besides the new item rows, the mod fixes the unreleased rows these items use. Only the two backpacks, which the game released on 24 December 2026, are used outside this mod.
 
 - Replaces "[DNT]" placeholder names with real ones: Marrowraith Module, Marrowraith Armor Attachment, Thornet Backpack, Thornet Throwing Module, Thornet Venom Attachment and Felixus Module.
 - Adds the missing icons and descriptions of the Thornet Pistol, Thornet Trophy, Vineshade Bow, Felixus Gauntlets, Heavy Woolly Mammoth Saddle and EMP Grenade.
@@ -143,7 +143,7 @@ Besides the new item rows, the mod fixes the unreleased rows these items use. No
 - **Marrowraith Bolt:** fires from the crossbow like other bolts. The game's row kept the arrow's spawn point.
 - **Building Upgrade Tool:** right-click now swaps the piece. The game's row put the swap on left-click, which does nothing.
 - **DNA Augmentation Serum:** raises physical resistance, as its description says. The game's row lowered it.
-- **Camo and Synthetic Backpacks:** repair with Cured Leather. The game's rows asked for a whole Fabricator or Manufacturer.
+- **Camo and Synthetic Backpacks:** repair with Cured Leather. The game's rows ask for a whole Fabricator or Manufacturer. This also applies to the ones you craft.
 - **Felixus Gauntlets:** show the Felixus fur arms and drop as the Felixus pack, instead of the carbon-fibre placeholders.
 - **Heavy Woolly Mammoth Saddle:** adds the mammoth talent Foundational, whose text the game still has, and seats the rider like the standard mammoth saddle.
 - **Thornet Venom Attachment:** shows the Thornet icon instead of the Scorpion's.
@@ -209,6 +209,7 @@ Besides the new item rows, the mod fixes the unreleased rows these items use. No
 
 | Version | Changes |
 |---------|---------|
+| 1.1.1 | The game released the Camo and Synthetic Backpacks on 24 December 2026, as craftable gear with new stats. Their kits still work and now describe the new stats: less weight for ore, wood and building pieces, and half the over-encumbrance penalty on the Synthetic Backpack. The old threat, crouch and movement speed bonuses are gone from the game. The mod still lets both repair with Cured Leather, now also when you craft them. Items, prices and research are unchanged. |
 | 1.1 | Kits now show their item's stats in the Workshop tooltip, like the direct items: weapons, ammo, tools, backpacks, modules, saddles, attachments and trophies. The kit carries the item's stat rows only for the tooltip; a kit still can't be equipped, fired or swung. |
 | 1.0 | Initial release: 57 unreleased items in one Workshop tab, with the item rows and fixes they were missing. |
 ---

@@ -8,6 +8,7 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ## 2026-12-24
 
+- **Agent's Hidden Things** `v1.1.1` — The Camo and Synthetic Backpack kits now describe the new stats the game gave those backpacks when it released them today. Items, prices and research are unchanged.
 - **Agent's Individual Item Kits** `v5.8.2` — Added kits for the new Skulk Fertility Serum (40 Ren to research, 20 to buy) and for the Camo and Synthetic Backpacks the game made craftable today (50 Ren to research, 25 to buy). 2,857 kits.
 - **Slow Crafting (5x)** `v1.1.1` — The 2 new Skulk Fertility Serum recipes (normal and exotic) are now 5x slower too, like the other serums. 2,046 recipes.
 - **Faster Crafting** `v1.7.3` — The 2 new Skulk Fertility Serum recipes are now 2x faster too. 2,329 recipes. Readme corrected: use either this or one Fast Processing mod, not both, because they change the same recipes.
