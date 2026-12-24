@@ -2,8 +2,8 @@
   "name": "Agents Individual Item Kits",
   "author": "AgentKush",
   "fileName": "Agents_Individual_Item_Kits",
-  "version": "5.8.1",
-  "description": "v5.8.1: The 15 Larkwell armor kits now use the game's new piece names (Tachyon, Beastmaster and Deepground). Names only, no gameplay change.",
+  "version": "5.8.2",
+  "description": "v5.8.2: Added kits for the new Skulk Fertility Serum, Camo Backpack and Synthetic Backpack. 2,857 individual item kits.",
   "week": "All",
   "Level2": "True",
   "Rows": [
@@ -71906,6 +71906,126 @@
           },
           "Consumable": {
             "RowName": "Agent_Single_Larkwell_Armor_White_Legs"
+          },
+          "Usable": {
+            "RowName": "Consume"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Audio": {
+            "RowName": "Default"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Consumable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              }
+            ],
+            "ParentTags": []
+          }
+        },
+        {
+          "Name": "Agent_Single_T4_Backpack",
+          "Meshable": {
+            "RowName": "Mesh_Meta_Item_Repair"
+          },
+          "Itemable": {
+            "RowName": "Item_Agent_Single_T4_Backpack"
+          },
+          "Interactable": {
+            "RowName": "Item"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Consumable": {
+            "RowName": "Agent_Single_T4_Backpack"
+          },
+          "Usable": {
+            "RowName": "Consume"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Audio": {
+            "RowName": "Default"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Consumable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              }
+            ],
+            "ParentTags": []
+          }
+        },
+        {
+          "Name": "Agent_Single_T5_Backpack",
+          "Meshable": {
+            "RowName": "Mesh_Meta_Item_Repair"
+          },
+          "Itemable": {
+            "RowName": "Item_Agent_Single_T5_Backpack"
+          },
+          "Interactable": {
+            "RowName": "Item"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Consumable": {
+            "RowName": "Agent_Single_T5_Backpack"
           },
           "Usable": {
             "RowName": "Consume"
@@ -169991,6 +170111,66 @@
           }
         },
         {
+          "Name": "Agent_Single_Fertility_Serum_Orka",
+          "Meshable": {
+            "RowName": "Mesh_Meta_Item_Repair"
+          },
+          "Itemable": {
+            "RowName": "Item_Agent_Single_Fertility_Serum_Orka"
+          },
+          "Interactable": {
+            "RowName": "Item"
+          },
+          "Highlightable": {
+            "RowName": "Generic"
+          },
+          "Consumable": {
+            "RowName": "Agent_Single_Fertility_Serum_Orka"
+          },
+          "Usable": {
+            "RowName": "Consume"
+          },
+          "Decayable": {
+            "RowName": "Decay_General"
+          },
+          "Audio": {
+            "RowName": "Default"
+          },
+          "Manual_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              }
+            ]
+          },
+          "Generated_Tags": {
+            "GameplayTags": [
+              {
+                "TagName": "Item.Meta.Consumable"
+              },
+              {
+                "TagName": "Traits.Meshable"
+              },
+              {
+                "TagName": "Traits.Itemable"
+              },
+              {
+                "TagName": "Traits.Interactable"
+              },
+              {
+                "TagName": "Traits.Highlightable"
+              },
+              {
+                "TagName": "Traits.Consumable"
+              },
+              {
+                "TagName": "Traits.Usable"
+              }
+            ],
+            "ParentTags": []
+          }
+        },
+        {
           "Name": "Agent_Single_Workshop_Bunny_A1",
           "Meshable": {
             "RowName": "Mesh_Meta_Item_Repair"
@@ -180845,6 +181025,22 @@
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Armour/T_ITEM_Larkwell_Armor_White_Legs.T_ITEM_Larkwell_Armor_White_Legs",
           "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-Description\", \"Kit item contains 1x Deepground Leg Armor\")",
           "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Larkwell_Armor_White_Legs-FlavorText\", \"Individual item kit\")",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Agent_Single_T4_Backpack",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T4_Backpack-DisplayName\", \"Camo Backpack Kit\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/UseableItems/T_ITEM_T4_Backpack.T_ITEM_T4_Backpack",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T4_Backpack-Description\", \"Kit item contains 1x Camo Backpack\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T4_Backpack-FlavorText\", \"Individual item kit\")",
+          "Weight": 500
+        },
+        {
+          "Name": "Item_Agent_Single_T5_Backpack",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T5_Backpack-DisplayName\", \"Synthetic Backpack Kit\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/UseableItems/T_ITEM_T5_Backpack.T_ITEM_T5_Backpack",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T5_Backpack-Description\", \"Kit item contains 1x Synthetic Backpack\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_T5_Backpack-FlavorText\", \"Individual item kit\")",
           "Weight": 500
         },
         {
@@ -193920,6 +194116,14 @@
           "Weight": 500
         },
         {
+          "Name": "Item_Agent_Single_Fertility_Serum_Orka",
+          "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fertility_Serum_Orka-DisplayName\", \"Skulk Fertility Serum Kit\")",
+          "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Carcasses/T_ITEM_Serum_Orka.T_ITEM_Serum_Orka",
+          "Description": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fertility_Serum_Orka-Description\", \"Kit item contains 1x Skulk Fertility Serum\")",
+          "FlavorText": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Fertility_Serum_Orka-FlavorText\", \"Individual item kit\")",
+          "Weight": 500
+        },
+        {
           "Name": "Item_Agent_Single_Workshop_Bunny_A1",
           "DisplayName": "NSLOCTEXT(\"D_Itemable\", \"Item_Agent_Single_Workshop_Bunny_A1-DisplayName\", \"Cryogenically Frozen White Long-Haired Bunny Kit\")",
           "Icon": "/Game/Assets/2DArt/UI/Items/Item_Icons/Deployables/T_ITEM_Workshop_Tame_Bunny_A1.T_ITEM_Workshop_Tame_Bunny_A1",
@@ -201284,6 +201488,18 @@
           "Name": "Agent_Single_Larkwell_Armor_White_Legs",
           "ItemStaticData": {
             "RowName": "Agent_Single_Larkwell_Armor_White_Legs"
+          }
+        },
+        {
+          "Name": "Agent_Single_T4_Backpack",
+          "ItemStaticData": {
+            "RowName": "Agent_Single_T4_Backpack"
+          }
+        },
+        {
+          "Name": "Agent_Single_T5_Backpack",
+          "ItemStaticData": {
+            "RowName": "Agent_Single_T5_Backpack"
           }
         },
         {
@@ -211088,6 +211304,12 @@
           "Name": "Agent_Single_Fertility_Serum_Mammoth_Arctic",
           "ItemStaticData": {
             "RowName": "Agent_Single_Fertility_Serum_Mammoth_Arctic"
+          }
+        },
+        {
+          "Name": "Agent_Single_Fertility_Serum_Orka",
+          "ItemStaticData": {
+            "RowName": "Agent_Single_Fertility_Serum_Orka"
           }
         },
         {
@@ -225605,6 +225827,30 @@
           "Byproducts": [
             {
               "RowName": "Larkwell_Armor_White_Legs",
+              "DataTableName": "D_ItemTemplate"
+            }
+          ]
+        },
+        {
+          "Name": "Agent_Single_T4_Backpack",
+          "Modifier": {
+            "ModifierLifetime": 0
+          },
+          "Byproducts": [
+            {
+              "RowName": "T4_Backpack",
+              "DataTableName": "D_ItemTemplate"
+            }
+          ]
+        },
+        {
+          "Name": "Agent_Single_T5_Backpack",
+          "Modifier": {
+            "ModifierLifetime": 0
+          },
+          "Byproducts": [
+            {
+              "RowName": "T5_Backpack",
               "DataTableName": "D_ItemTemplate"
             }
           ]
@@ -245213,6 +245459,18 @@
           "Byproducts": [
             {
               "RowName": "Fertility_Serum_Mammoth_Arctic",
+              "DataTableName": "D_ItemTemplate"
+            }
+          ]
+        },
+        {
+          "Name": "Agent_Single_Fertility_Serum_Orka",
+          "Modifier": {
+            "ModifierLifetime": 0
+          },
+          "Byproducts": [
+            {
+              "RowName": "Fertility_Serum_Orka",
               "DataTableName": "D_ItemTemplate"
             }
           ]
@@ -267076,6 +267334,42 @@
           "Position": {
             "X": 76000,
             "Y": 250
+          },
+          "Size": {
+            "X": 250,
+            "Y": 250
+          }
+        },
+        {
+          "Name": "Talent_Agent_Single_T4_Backpack",
+          "ExtraData": {
+            "RowName": "Meta_Agent_Single_T4_Backpack",
+            "DataTableName": "D_WorkshopItems"
+          },
+          "TalentTree": {
+            "RowName": "Workshop_AgentKits"
+          },
+          "Position": {
+            "X": 76000,
+            "Y": 550
+          },
+          "Size": {
+            "X": 250,
+            "Y": 250
+          }
+        },
+        {
+          "Name": "Talent_Agent_Single_T5_Backpack",
+          "ExtraData": {
+            "RowName": "Meta_Agent_Single_T5_Backpack",
+            "DataTableName": "D_WorkshopItems"
+          },
+          "TalentTree": {
+            "RowName": "Workshop_AgentKits"
+          },
+          "Position": {
+            "X": 76000,
+            "Y": 850
           },
           "Size": {
             "X": 250,
@@ -296495,6 +296789,24 @@
           }
         },
         {
+          "Name": "Talent_Agent_Single_Fertility_Serum_Orka",
+          "ExtraData": {
+            "RowName": "Meta_Agent_Single_Fertility_Serum_Orka",
+            "DataTableName": "D_WorkshopItems"
+          },
+          "TalentTree": {
+            "RowName": "Workshop_AgentKits"
+          },
+          "Position": {
+            "X": 43300,
+            "Y": 550
+          },
+          "Size": {
+            "X": 250,
+            "Y": 250
+          }
+        },
+        {
           "Name": "Talent_Agent_Single_Workshop_Bunny_A1",
           "ExtraData": {
             "RowName": "Meta_Agent_Single_Workshop_Bunny_A1",
@@ -325650,6 +325962,54 @@
                 "DataTableName": "D_MetaCurrency"
               },
               "Amount": 18
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Agent_Single_T4_Backpack",
+          "Item": {
+            "RowName": "Agent_Single_T4_Backpack"
+          },
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 25
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Agent_Single_T5_Backpack",
+          "Item": {
+            "RowName": "Agent_Single_T5_Backpack"
+          },
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 50
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 25
             }
           ]
         },
@@ -364849,6 +365209,30 @@
           "Name": "Meta_Agent_Single_Fertility_Serum_Mammoth_Arctic",
           "Item": {
             "RowName": "Agent_Single_Fertility_Serum_Mammoth_Arctic"
+          },
+          "ResearchCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 40
+            }
+          ],
+          "ReplicationCost": [
+            {
+              "Meta": {
+                "RowName": "Credits",
+                "DataTableName": "D_MetaCurrency"
+              },
+              "Amount": 20
+            }
+          ]
+        },
+        {
+          "Name": "Meta_Agent_Single_Fertility_Serum_Orka",
+          "Item": {
+            "RowName": "Agent_Single_Fertility_Serum_Orka"
           },
           "ResearchCost": [
             {

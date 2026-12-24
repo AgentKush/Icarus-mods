@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.8.1
+Mod Version: 5.8.2
 
 Author: AgentKush
 
@@ -9,7 +9,15 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-2854 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+2857 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+
+Ver 5.8.2
+Added kits for the 3 items the late December 2026 game updates released: the
+Skulk Fertility Serum (40 Ren to research, 20 to buy, like the other serums) and
+the craftable Camo and Synthetic Backpacks (50 Ren to research, 25 to buy, like
+the Cured Leather Backpack). They sit in the next free slots of the Drinks &
+Medicine and Armor groups. No other kit changed or moved. 2857 individual item
+kits.
 
 Ver 5.8.1
 17 December 2026: the 15 Larkwell armor kits now use the names the December
@@ -143,14 +151,14 @@ Added 657 new kits.
      on every player's PC.
 
 ## Files Modified:
-  Items-D_ItemsStatic          (2854 entries)
-  Traits-D_Itemable            (2854 entries)
-  Items-D_ItemTemplate         (2854 entries)
-  Traits-D_Consumable          (2854 entries)
+  Items-D_ItemsStatic          (2857 entries)
+  Traits-D_Itemable            (2857 entries)
+  Items-D_ItemTemplate         (2857 entries)
+  Traits-D_Consumable          (2857 entries)
   Talents-D_TalentArchetypes   (1 entry)
   Talents-D_TalentTrees        (1 entry)
-  Talents-D_Talents            (2854 entries)
-  MetaWorkshop-D_WorkshopItems (2854 entries)
+  Talents-D_Talents            (2857 entries)
+  MetaWorkshop-D_WorkshopItems (2857 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager
