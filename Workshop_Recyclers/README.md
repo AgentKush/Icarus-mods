@@ -2,12 +2,12 @@
 
 # Workshop Recyclers
 
-[![Version](https://img.shields.io/badge/v5.11.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.11.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,572 recipes: 2,047 deconstruct + 323 recycle + 3,199 incinerate + 3 crafting
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,582 recipes: 2,052 deconstruct + 323 recycle + 3,204 incinerate + 3 crafting
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -48,16 +48,16 @@ Introduces two dedicated recycling machines that enable full material recovery f
 | Function | Instantly destroys any item — no output |
 | Power | Electric (2,500 mW) |
 | Unlock | Requires Organic Recycler talent |
-| Recipes | 3,199 items (every item in the game) |
+| Recipes | 3,204 items (every item in the game) |
 
 ### Combined Statistics
 
 | Metric | Value |
 |--------|-------|
-| Total Recipes | 5,572 |
+| Total Recipes | 5,582 |
 | Workshop Items Recyclable | 323 |
-| Crafted Items Deconstructable | 2,047 |
-| Incineratable Items | 3,199 |
+| Crafted Items Deconstructable | 2,052 |
+| Incineratable Items | 3,204 |
 
 ## Currency Returns
 
@@ -104,7 +104,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 |--------|-------|
 | Total Modifications | 5,597 |
 | New Machines | 3 |
-| Recipe Entries | 5,572 |
+| Recipe Entries | 5,582 |
 
 ### Files Modified
 - `Traits-D_Meshable.json` (2 entries)
@@ -115,7 +115,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 - `Items-D_ItemTemplate.json` (3 entries)
 - `Talents-D_Talents.json` (3 entries)
 - `Traits-D_Durable.json` (1 entry)
-- `Crafting-D_ProcessorRecipes.json` (5,572 entries)
+- `Crafting-D_ProcessorRecipes.json` (5,582 entries)
 - `Inventory-D_InventoryInfo.json` (1 entry)
 - `Traits-D_Inventory.json` (1 entry)
 
@@ -139,7 +139,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 - Returns are the base crafting cost. Crafting-cost talents (for example Discount Wood) let you craft some items for less, so recycling those gives back a little more than you paid
 - Strategic for managing Workshop credit and exotic economy
 - Useful for recovering materials from outdated gear
-- **Incinerator** instantly destroys any item — covers every item in the game (3,199 recipes)
+- **Incinerator** instantly destroys any item — covers every item in the game (3,204 recipes)
 - Incinerator crafted at Fabricator (20 Steel Ingot, 10 Electronics, 40 Concrete Mix, 4 Glass)
 - Note: FPS may dip while the Incinerator UI is open due to recipe count — returns to normal when closed
 - All three machines repairable with Electronics + any hammer
@@ -157,6 +157,7 @@ Workshop currencies cannot be directly output by processor recipes (the game eng
 
 | Version | Changes |
 |---------|---------|
+| 5.11.3 | 2026-12-24. Added deconstruct and incinerate recipes for 5 fertility serums: Skulk, which the game added on 21 December 2026, and Boar, Ubis, Gribbler and Tusker, which never had any. Each returns 3 Condensed Enzymes plus its fixed ingredients: 5 Seeds for Boar, 2 Acidic Glands for Ubis, 3 Bananas for Gribbler and 15 Wheat for Tusker. Skulk returns only the enzymes, because its 12 raw meat can be any kind. 5,582 recipes: 2,052 deconstruct, 323 recycle, 3,204 incinerate and 3 crafting. |
 | 5.11.2 | 2026-12-17. 15 Workshop items recycled into less than their Workshop cost. The 10 carbon armour pieces (ST-700 and CX-400 sets) cost 50 Credits + 50 Exotics but returned only 50 Ren, and the 2 Larkwell Martinez backpacks cost 100 Credits + 50 Exotics but returned only 100 Ren; they now also return their 50 Exotics. The Shengong "Dongtian" and Inaris "Lua" Envirosuits (250 Credits + 100 Exotics) returned 83 Exotics and now return 100, and the World Boss Module (200 Credits + 150 Exotics) returned 66 Exotics and now returns 150. Every recycle recipe now returns exactly its Workshop cost. A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |
 | 5.11.1 | 2026-12-17. The game's 15 December 2026 update added 100 Credits to the Workshop cost of the 5 Larkwell White (LM Deepground) armour pieces, which now cost 50 Red Exotics + 100 Credits. Recycling a White piece now returns 100 Ren as well as 50 Red Exotics, so it gives back the full cost again. Incinerating them is unchanged. A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |
 | 5.11 | 2026-12-14. Added recycle and incinerate recipes for the 5 Larkwell White armour pieces, which the game released on 14 December 2026 as the "LM Deepground" set. Each piece recycled into its Workshop cost at the time, 50 Red Exotics; the game added 100 Credits to that cost on 15 December 2026, and 5.11.1 adds the matching 100 Ren (versions up to 5.7 had these recipes with the old prices; 5.8 removed them while the items had no item data). Also added recycle and incinerate recipes for 4 Workshop items that never had any: the Flashlight (100 Ren), Powerbank (100 Ren), Printed Oxite Dissolver (50 Ren) and Sawblade bundle (100 Ren). A loop check over every game recipe found no way to gain materials. 5,572 recipes: 2,047 deconstruct, 323 recycle, 3,199 incinerate and 3 crafting. |

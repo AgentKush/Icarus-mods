@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.11.2",
-  "description": "v5.11.2: 15 Workshop items now recycle into their full Workshop cost: the ST-700 and CX-400 carbon armour pieces and both Larkwell Martinez backpacks now also return their Exotics, and the Dongtian and Lua Envirosuits and the World Boss Module return the right number of Exotics. 5,572 recipes.",
+  "version": "5.11.3",
+  "description": "v5.11.3: Added deconstruct and incinerate recipes for 5 fertility serums: the new Skulk serum, plus Boar, Ubis, Gribbler and Tusker. 5,582 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -112486,6 +112486,227 @@
           }
         },
         {
+          "Name": "Deconstruct_Fertility_Serum_Orka",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Orka",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Condensed_Enzymes",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Deconstruct_Fertility_Serum_Boar",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Boar",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Condensed_Enzymes",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Seed",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 5,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Deconstruct_Fertility_Serum_SwampBird",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_SwampBird",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Condensed_Enzymes",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Acidic_Glands",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 2,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Deconstruct_Fertility_Serum_Tundra_Monkey",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Tundra_Monkey",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Condensed_Enzymes",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Banana",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Deconstruct_Fertility_Serum_Tusker",
+          "RequiredMillijoules": 5000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Tusker",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Condensed_Enzymes",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 3,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Wheat",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 15,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
           "Name": "Deconstruct_Firepit",
           "RequiredMillijoules": 5000,
           "RecipeSets": [
@@ -184435,6 +184656,106 @@
             {
               "Element": {
                 "RowName": "Fertility_Serum_Wolf",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Fertility_Serum_Orka",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Orka",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Fertility_Serum_Boar",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Boar",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Fertility_Serum_SwampBird",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_SwampBird",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Fertility_Serum_Tundra_Monkey",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Tundra_Monkey",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_Fertility_Serum_Tusker",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "Fertility_Serum_Tusker",
                 "DataTableName": "D_ItemsStatic"
               },
               "Count": 1

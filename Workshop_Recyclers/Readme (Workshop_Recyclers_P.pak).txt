@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.11.2
+Mod Version: 5.11.3
 
 Author: AgentKush
 
@@ -9,8 +9,16 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,199 incinerate recipes + 2,370 recycle/deconstruct recipes. 100% material returns on recycling.
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,204 incinerate recipes + 2,375 recycle/deconstruct recipes. 100% material returns on recycling.
 
+
+Ver 5.11.3 (2026-12-24)
+Added deconstruct and incinerate recipes for 5 fertility serums: Skulk, which the game
+added on 21 December 2026, and Boar, Ubis, Gribbler and Tusker, which never had any.
+Each returns 3 Condensed Enzymes plus its fixed ingredients: 5 Seeds for Boar, 2 Acidic
+Glands for Ubis, 3 Bananas for Gribbler and 15 Wheat for Tusker. Skulk returns only the
+enzymes, because its 12 raw meat can be any kind. 5,582 recipes: 2,052 deconstruct, 323
+recycle, 3,204 incinerate and 3 crafting.
 
 Ver 5.11.2 (2026-12-17)
 15 Workshop items recycled into less than their Workshop cost. The 10 carbon armour
