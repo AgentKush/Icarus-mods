@@ -1,6 +1,6 @@
 Workshop_Recyclers_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.11.3
+Mod Version: 5.11.4
 
 Author: AgentKush
 
@@ -9,8 +9,16 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,204 incinerate recipes + 2,375 recycle/deconstruct recipes. 100% material returns on recycling.
+Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 3,206 incinerate recipes + 2,377 recycle/deconstruct recipes. 100% material returns on recycling.
 
+
+Ver 5.11.4 (2026-12-24)
+Added deconstruct and incinerate recipes for the Camo and Synthetic Backpacks, which the
+game's 24 December 2026 update made craftable. Each gives back its full crafting cost:
+12 Cured Leather, 20 Composites, 10 Carbon Fiber and 20 Paints for the Camo Backpack,
+and 60 Synthetics, 30 Platinum Weave and 20 Composites for the Synthetic Backpack. No
+other recipe changed. 5,586 recipes: 2,054 deconstruct, 323 recycle, 3,206 incinerate
+and 3 crafting.
 
 Ver 5.11.3 (2026-12-24)
 Added deconstruct and incinerate recipes for 5 fertility serums: Skulk, which the game

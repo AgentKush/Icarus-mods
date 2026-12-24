@@ -1,8 +1,8 @@
 {
   "name": "Workshop Recyclers",
   "author": "AgentKush",
-  "version": "5.11.3",
-  "description": "v5.11.3: Added deconstruct and incinerate recipes for 5 fertility serums: the new Skulk serum, plus Boar, Ubis, Gribbler and Tusker. 5,582 recipes.",
+  "version": "5.11.4",
+  "description": "v5.11.4: Added deconstruct and incinerate recipes for the new Camo and Synthetic Backpacks. 5,586 recipes.",
   "fileName": "Workshop_Recyclers",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
@@ -122720,6 +122720,125 @@
           }
         },
         {
+          "Name": "Deconstruct_T4_Backpack",
+          "RequiredMillijoules": 150000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "T4_Backpack",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Advanced_Leather",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 12,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Composites",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 20,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Carbon_Fiber",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 10,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Paints",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 20,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
+          "Name": "Deconstruct_T5_Backpack",
+          "RequiredMillijoules": 200000,
+          "RecipeSets": [
+            {
+              "RowName": "Biofuel_Recycler",
+              "DataTableName": "D_RecipeSets"
+            },
+            {
+              "RowName": "Organic_Recycler",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "T5_Backpack",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": [
+            {
+              "Element": {
+                "RowName": "Synthetics",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 60,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Platinum_Weave",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 30,
+              "DynamicProperties": [],
+              "Alterations": []
+            },
+            {
+              "Element": {
+                "RowName": "Composites",
+                "DataTableName": "D_ItemTemplate"
+              },
+              "Count": 20,
+              "DynamicProperties": [],
+              "Alterations": []
+            }
+          ],
+          "Audio": {
+            "RowName": "ExoticProcessor"
+          }
+        },
+        {
           "Name": "Deconstruct_Thumper_Deep",
           "RequiredMillijoules": 12500,
           "RecipeSets": [
@@ -187816,6 +187935,46 @@
             {
               "Element": {
                 "RowName": "T3_Backpack",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_T4_Backpack",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "T4_Backpack",
+                "DataTableName": "D_ItemsStatic"
+              },
+              "Count": 1
+            }
+          ],
+          "Outputs": []
+        },
+        {
+          "Name": "Incinerate_T5_Backpack",
+          "RequiredMillijoules": 100,
+          "RecipeSets": [
+            {
+              "RowName": "Incinerator",
+              "DataTableName": "D_RecipeSets"
+            }
+          ],
+          "Inputs": [
+            {
+              "Element": {
+                "RowName": "T5_Backpack",
                 "DataTableName": "D_ItemsStatic"
               },
               "Count": 1

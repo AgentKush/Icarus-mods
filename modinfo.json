@@ -39,9 +39,9 @@
     {
       "name": "Workshop Recyclers",
       "author": "AgentKush",
-      "version": "5.11.3",
+      "version": "5.11.4",
       "compatibility": "All",
-      "description": "Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,582 recipes: 2,052 deconstruct + 323 recycle + 3,204 incinerate + 3 crafting. Returns processed materials, and every item in the game can be incinerated.",
+      "description": "Two recycling machines (Biofuel T3 + Organic T4) plus an Incinerator for instant item destruction. 5,586 recipes: 2,054 deconstruct + 323 recycle + 3,206 incinerate + 3 crafting. Returns processed materials, and every item in the game can be incinerated.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Workshop_Recyclers.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Workshop_Recyclers/README.md",
       "files": {
