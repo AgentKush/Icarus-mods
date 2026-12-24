@@ -1,8 +1,8 @@
 {
   "name": "Fast Processing (15x)",
   "author": "AgentKush",
-  "version": "5.3",
-  "description": "v5.3: Sped up the 92 recipes added by recent game updates (pets, trophies, pet collars and bandanas, decor, Heavy Glass and Chain Link pieces). 2,327 recipes.",
+  "version": "5.3.1",
+  "description": "v5.3.1: The 2 new Skulk Fertility Serum recipes are now 15x faster too. 2,329 recipes.",
   "fileName": "FastProcessing_All_15x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/FastProcessing_All_15x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/FastProcessing_All_15x/README.md",
@@ -8977,6 +8977,14 @@
         },
         {
           "Name": "Fertility_Serum_Mammoth_Arctic_Exotic",
+          "RequiredMillijoules": 167
+        },
+        {
+          "Name": "Fertility_Serum_Orka",
+          "RequiredMillijoules": 167
+        },
+        {
+          "Name": "Fertility_Serum_Orka_Exotic",
           "RequiredMillijoules": 167
         },
         {

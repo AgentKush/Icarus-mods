@@ -1,6 +1,6 @@
 FastProcessing_All_15x_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.3
+Mod Version: 5.3.1
 
 Author: AgentKush
 
@@ -9,8 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-All crafting and processing 15x faster. 2327 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
+All crafting and processing 15x faster. 2329 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
 
+
+Ver 5.3.1 (2026-12-24)
+The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal and
+exotic) are now 15x faster too. No other recipe changed. 2,329 recipes.
 
 Ver 5.3
 Sped up the 92 recipes added by recent game updates: pet collars and bandanas,

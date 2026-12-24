@@ -66,7 +66,7 @@ A comprehensive mod collection for **[Icarus: First Cohort](https://store.steamp
 |-----|:---:|:-----:|:-------:|
 | [FastProcessing 5x](FastProcessing_All_5x) | `5.3.1` | 5× faster | 2,329 |
 | [FastProcessing 10x](FastProcessing_All_10x) | `5.3.1` | 10× faster | 2,329 |
-| [FastProcessing 15x](FastProcessing_All_15x) | `5.3` | 15× faster | 2,327 |
+| [FastProcessing 15x](FastProcessing_All_15x) | `5.3.1` | 15× faster | 2,329 |
 | [FastProcessing 25x](FastProcessing_All_25x) | `5.3` | 25× faster | 2,327 |
 | [FastProcessing Instant](FastProcessing_Instant) | `5.3` | Instant | 2,327 |
 | [⚒️ Faster Crafting](Faster_Crafting) | `1.7.2` | 2× faster | 2,327 |
