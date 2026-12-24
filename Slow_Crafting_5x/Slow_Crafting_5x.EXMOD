@@ -1,8 +1,8 @@
 {
   "name": "Slow Crafting (5x)",
   "author": "AgentKush",
-  "version": "1.1",
-  "description": "v1.1: cooking (campfires, firepits, stoves, the cooking station, kitchen benches, smokers, roasters, drying racks and butchery benches) keeps the normal speed, like furnace smelting; all other crafting is still 5x slower. 2,044 recipes.",
+  "version": "1.1.1",
+  "description": "v1.1.1: The 2 new Skulk Fertility Serum recipes are now 5x slower too, like the other serums. 2,046 recipes.",
   "fileName": "Slow_Crafting_5x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Slow_Crafting_5x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Slow_Crafting_5x/README.md",
@@ -7865,6 +7865,14 @@
         },
         {
           "Name": "Fertility_Serum_Mammoth_Arctic_Exotic",
+          "RequiredMillijoules": 12500
+        },
+        {
+          "Name": "Fertility_Serum_Orka",
+          "RequiredMillijoules": 12500
+        },
+        {
+          "Name": "Fertility_Serum_Orka_Exotic",
           "RequiredMillijoules": 12500
         },
         {

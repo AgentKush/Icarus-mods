@@ -1,6 +1,6 @@
 Slow_Crafting_5x_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.1
+Mod Version: 1.1.1
 
 Author: AgentKush
 
@@ -12,11 +12,16 @@ Mod Type: EXMOD
 Crafting takes 5x longer than vanilla (a wood wall goes from about 2 to about 10
 seconds). Cooking (fires, stoves, cooking station, kitchen benches, smokers, roasters,
 drying racks, butchery) and furnace smelting keep the normal speed.
-2044 recipes, built from the December 2026 game data.
+2046 recipes, built from the December 2026 game data.
 
 Use only one speed mod: not with Fast Processing or Faster Crafting.
 Recipes whose time another AgentKush mod already sets are left to that mod.
 
+
+Ver 1.1.1
+The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal and
+exotic) are now 5x slower too, like the other serums. No other recipe changed. 2,046
+recipes.
 
 Ver 1.1
 Cooking keeps the normal speed: 180 recipes at fires, stoves, the cooking
@@ -28,7 +33,7 @@ New mod. Every recipe 5x slower than vanilla, furnace smelting at the normal spe
 2224 recipes.
 
 ## Files Modified:
-  Crafting-D_ProcessorRecipes (2044 entries)
+  Crafting-D_ProcessorRecipes (2046 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager

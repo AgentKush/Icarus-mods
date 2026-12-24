@@ -6,6 +6,13 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-24
+
+- **Slow Crafting (5x)** `v1.1.1` — The 2 new Skulk Fertility Serum recipes (normal and exotic) are now 5x slower too, like the other serums. 2,046 recipes.
+- **Faster Crafting** `v1.7.3` — The 2 new Skulk Fertility Serum recipes are now 2x faster too. 2,329 recipes. Readme corrected: use either this or one Fast Processing mod, not both, because they change the same recipes.
+- **Fast Processing (5x, 10x, 15x, 25x, Instant)** `v5.3.1` — The 2 new Skulk Fertility Serum recipes are now faster too, in all five versions. 2,329 recipes each.
+- **Workshop Recyclers** `v5.11.3` — 5 more fertility serums can be deconstructed or incinerated: the new Skulk serum, plus Boar, Ubis, Gribbler and Tusker. 5,582 recipes.
+
 ## 2026-12-20
 
 - **Performance Optimizer** `v2.2.3` — Removed the engine settings pak (`Performance_Optimizer_P.pak`). It replaced three whole game settings files (`DefaultEngine`, `DefaultScalability`, `DefaultDeviceProfiles`) instead of adding to them, which can break online play, collision and other game settings. If you copied it into `Icarus\Content\Paks\mods\`, delete it. The data-table half is unchanged; a new, safe settings pak is planned for 3.0.
