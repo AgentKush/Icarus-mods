@@ -1,6 +1,6 @@
 Faster_Crafting_P.pak
 ----------------------------------------------------------------------
-Mod Version: 1.7.2
+Mod Version: 1.7.3
 
 Author: AgentKush
 
@@ -9,8 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-All crafting and processing 2x faster. 2327 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
+All crafting and processing 2x faster. 2329 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
 
+
+Ver 1.7.3
+The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal
+and exotic) are now 2x faster too. No other recipe changed. 2,329 recipes.
 
 Ver 1.7.2
 Added the 92 recipes from recent game updates (new animals, trophies,
@@ -46,7 +50,7 @@ Ver 1.0
 Initial release, 952 recipes halved.
 
 ## Files Modified:
-  Crafting-D_ProcessorRecipes (2327 entries)
+  Crafting-D_ProcessorRecipes (2329 entries)
 
 ## Installation:
   1. Install JimK72's Icarus Mod Manager

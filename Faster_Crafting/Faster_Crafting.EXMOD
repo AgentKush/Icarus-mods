@@ -1,8 +1,8 @@
 {
   "name": "Faster Crafting",
   "author": "AgentKush",
-  "version": "1.7.2",
-  "description": "v1.7.2: 92 recipes added by recent game updates are now 2x faster too (2,327 recipes).",
+  "version": "1.7.3",
+  "description": "v1.7.3: The 2 new Skulk Fertility Serum recipes are now 2x faster too (2,329 recipes).",
   "fileName": "Faster_Crafting",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Faster_Crafting.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Faster_Crafting/README.md",
@@ -8977,6 +8977,14 @@
         },
         {
           "Name": "Fertility_Serum_Mammoth_Arctic_Exotic",
+          "RequiredMillijoules": 1250
+        },
+        {
+          "Name": "Fertility_Serum_Orka",
+          "RequiredMillijoules": 1250
+        },
+        {
+          "Name": "Fertility_Serum_Orka_Exotic",
           "RequiredMillijoules": 1250
         },
         {

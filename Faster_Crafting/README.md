@@ -2,12 +2,12 @@
 
 # Faster Crafting
 
-[![Version](https://img.shields.io/badge/v1.7.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.7.3-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Halves crafting time on all 2,327 recipes across every workbench. Minimum 500 MJ for water recipes
+Halves crafting time on all 2,329 recipes across every workbench. Minimum 500 MJ for water recipes
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -19,11 +19,11 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 
 Every recipe that has a crafting energy cost (RequiredMillijoules) is reduced by 50%. This affects all stations — Character crafting, Anvil Bench, Machining Bench, Fabricator, Kitchen, Chemistry Bench, and everything else.
 
-This is different from the FastProcessing mods which speed up passive processor machines (furnaces, mortar, etc.). This mod speeds up active crafting where you click the craft button.
+The FastProcessing mods change the same recipes at higher speeds (5x to instant), so pick one or the other.
 
 ## Compatibility
 
-- ✅ Compatible with all FastProcessing mods (they modify D_Processing, this modifies D_ProcessorRecipes)
+- ⚠️ Use either this or one FastProcessing mod, not both. They change the same recipes, so only one will apply.
 - ✅ Compatible with Tier Upgrade Forge, Exotic Economy, Trap Defense (additive recipes)
 
 ## Installation
@@ -32,6 +32,9 @@ Import `Faster_Crafting.EXMODZ` via Icarus Mod Manager.
 
 ## Changelog
 
+
+### v1.7.3 (2026-12-24)
+- The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal and exotic) are now 2x faster too. No other recipe changed. 2,329 recipes.
 
 ### v1.7.2 (2026-12-10)
 - Added the 92 recipes from recent game updates (new animals, trophies, collars, bandanas, decor, chain link and heavy glass pieces), each 2x faster than vanilla. 2,327 recipes.
