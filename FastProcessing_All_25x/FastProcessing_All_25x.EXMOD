@@ -1,8 +1,8 @@
 {
   "name": "Fast Processing (25x)",
   "author": "AgentKush",
-  "version": "5.3.1",
-  "description": "v5.3.1: The 2 new Skulk Fertility Serum recipes are now 25x faster too. 2,329 recipes.",
+  "version": "5.3.2",
+  "description": "v5.3.2: The new Camo and Synthetic Backpacks are now 25x faster too. 2,331 recipes.",
   "fileName": "FastProcessing_All_25x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/FastProcessing_All_25x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/FastProcessing_All_25x/README.md",
@@ -8718,6 +8718,14 @@
         {
           "Name": "T3_Backpack",
           "RequiredMillijoules": 2000
+        },
+        {
+          "Name": "T4_Backpack",
+          "RequiredMillijoules": 6000
+        },
+        {
+          "Name": "T5_Backpack",
+          "RequiredMillijoules": 8000
         },
         {
           "Name": "Turret_Rifle_Precision",
