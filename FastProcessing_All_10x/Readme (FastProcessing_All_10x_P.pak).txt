@@ -1,6 +1,6 @@
 FastProcessing_All_10x_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.3.1
+Mod Version: 5.3.2
 
 Author: AgentKush
 
@@ -9,8 +9,12 @@ Compatible with Icarus: All Weeks
 Mod Type: EXMOD
 
 ## Description:
-All crafting and processing 10x faster. 2329 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
+All crafting and processing 10x faster. 2331 recipes rebuilt from the December 2026 game data. Water recipes have 500 MJ floor to prevent fluid bugs.
 
+
+Ver 5.3.2 (2026-12-25)
+The Camo and Synthetic Backpack recipes the game added on 24 December 2026 are now
+10x faster too. No other recipe changed. 2,331 recipes.
 
 Ver 5.3.1 (2026-12-24)
 The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal and
