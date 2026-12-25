@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-25
+
+- **Fast Processing (5x, 10x, 15x, 25x, Instant)** `v5.3.2` — The new Camo and Synthetic Backpacks now craft faster too, in all five versions. 2,331 recipes each.
+
 ## 2026-12-24
 
 - **Agent's Hidden Things** `v1.1.1` — The Camo and Synthetic Backpack kits now describe the new stats the game gave those backpacks when it released them today. Items, prices and research are unchanged.
