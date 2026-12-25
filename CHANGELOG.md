@@ -8,6 +8,7 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ## 2026-12-25
 
+- **Slow Crafting (5x)** `v1.1.2` — The new Camo and Synthetic Backpacks are now 5x slower too. 2,048 recipes.
 - **Faster Crafting** `v1.7.4` — The new Camo and Synthetic Backpacks are now 2x faster too. 2,331 recipes.
 - **Fast Processing (5x, 10x, 15x, 25x, Instant)** `v5.3.2` — The new Camo and Synthetic Backpacks now craft faster too, in all five versions. 2,331 recipes each.
 

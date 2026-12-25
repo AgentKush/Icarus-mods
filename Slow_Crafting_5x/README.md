@@ -2,12 +2,12 @@
 
 # Slow Crafting (5x)
 
-[![Version](https://img.shields.io/badge/v1.1.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.1.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-The opposite of Fast Processing: crafting takes 5x longer than vanilla, while cooking and furnace smelting keep the normal speed. 2,046 recipes, built from the December 2026 game data.
+The opposite of Fast Processing: crafting takes 5x longer than vanilla, while cooking and furnace smelting keep the normal speed. 2,048 recipes, built from the December 2026 game data.
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -44,6 +44,9 @@ Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Softwa
 4. Launch Icarus
 
 ## Changelog
+
+### v1.1.2 (2026-12-25)
+- The Camo and Synthetic Backpack recipes the game added on 24 December 2026 are now 5x slower too. No other recipe changed. 2,048 recipes.
 
 ### v1.1.1 (2026-12-24)
 - The 2 Skulk Fertility Serum recipes the game added on 21 December 2026 (normal and exotic) are now 5x slower too, like the other serums. No other recipe changed. 2,046 recipes.

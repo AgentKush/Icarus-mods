@@ -1,8 +1,8 @@
 {
   "name": "Slow Crafting (5x)",
   "author": "AgentKush",
-  "version": "1.1.1",
-  "description": "v1.1.1: The 2 new Skulk Fertility Serum recipes are now 5x slower too, like the other serums. 2,046 recipes.",
+  "version": "1.1.2",
+  "description": "v1.1.2: The new Camo and Synthetic Backpacks are now 5x slower too. 2,048 recipes.",
   "fileName": "Slow_Crafting_5x",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Slow_Crafting_5x.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Slow_Crafting_5x/README.md",
@@ -1506,6 +1506,14 @@
         {
           "Name": "T3_Backpack",
           "RequiredMillijoules": 250000
+        },
+        {
+          "Name": "T4_Backpack",
+          "RequiredMillijoules": 750000
+        },
+        {
+          "Name": "T5_Backpack",
+          "RequiredMillijoules": 1000000
         },
         {
           "Name": "Mission_Thruster",

@@ -688,9 +688,9 @@
     {
       "name": "Slow Crafting (5x)",
       "author": "AgentKush",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "compatibility": "All",
-      "description": "Crafting takes 5x longer than vanilla, cooking and furnace smelting stay at the normal speed. 2,046 recipes. Use instead of Fast Processing or Faster Crafting, not with them.",
+      "description": "Crafting takes 5x longer than vanilla, cooking and furnace smelting stay at the normal speed. 2,048 recipes. Use instead of Fast Processing or Faster Crafting, not with them.",
       "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Slow_Crafting_5x.png",
       "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Slow_Crafting_5x/README.md",
       "files": {
