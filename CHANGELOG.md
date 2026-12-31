@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2026-12-31
+
+- **Agent's Individual Item Kits** `v5.9` — Fixed unresearched kits getting padlocked once you had researched 500 Workshop items, a limit built into the game. The mod now lifts it for the whole Workshop. Prices and existing research are unchanged. 2,857 kits.
+
 ## 2026-12-25
 
 - **Slow Crafting (5x)** `v1.1.2` — The new Camo and Synthetic Backpacks are now 5x slower too. 2,048 recipes.

@@ -2,7 +2,7 @@
 
 # Agents Individual Item Kits
 
-[![Version](https://img.shields.io/badge/v5.8.2-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v5.9-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
@@ -48,7 +48,7 @@ The **Restore_Kit_Research** tool renames the old IDs in your Icarus profile to 
 ## Good to Know
 
 - Kit research is saved to your account, not to a character, so it stays when a character dies or you make a new one.
-- There is no limit on how many kits you can research, and kits need no tech tree, talents or levels.
+- You can research every kit, and kits need no tech tree, talents or levels. The game itself stops at 500 researched Workshop items in total; since v5.9 this mod lifts that limit for the whole Workshop.
 - Kits cost only Ren: 5 to 300 to research, then about half that each time you buy one.
 
 ## Dedicated Servers
@@ -118,12 +118,13 @@ On a dedicated server it is the server, not your PC, that builds the items you o
 | Mod | Status |
 |-----|--------|
 | All AgentKush mods | Compatible |
-| Other Workshop mods | Test for conflicts |
+| Other Workshop mods | Fine, unless they also replace the game file `UMG_Talent_Workshop` (the Workshop item tile): then only one of the two works |
 
 ## Version History
 
 | Version | Changes |
 |---------|---------|
+| 5.9 | Fixed kits getting padlocked after a lot of research. The game only allows 500 researched Workshop items in total, counting its own items and every mod's, and then locks everything you have not researched yet. The Workshop now ignores that limit, so you can research every kit. Research and buying cost the same as before, and kits you already researched stay researched. Items that need a DLC, a mission or an earlier item stay locked until you have it. No kit was added, removed or moved. |
 | 5.8.2 | Added kits for the 3 items the late December 2026 game updates released: the Skulk Fertility Serum (40 Ren to research, 20 to buy, like the other serums) and the craftable Camo and Synthetic Backpacks (50 Ren to research, 25 to buy, like the Cured Leather Backpack). They sit in the next free slots of the Drinks & Medicine and Armor groups. No other kit changed or moved. 2,857 individual item kits. |
 | 5.8.1 | 17 December 2026: the 15 Larkwell armor kits now use the names the December 2026 game update gave the pieces. The Larkwell Martinez Tachyon, LM Beastmaster and LM Deepground kits are now Tachyon, Beastmaster and Deepground kits, for example Tachyon Head Armor Kit, and each kit says "Kit item contains 1x Tachyon Head Armor". Names only: research IDs, costs and layout are unchanged, so nothing has to be researched again. 2,854 individual item kits. |
 | 5.8 | Added kits for the 5 Deepground armor pieces (the Larkwell White set: head, chest, arms, legs and feet) that the 14 December 2026 game update released. They sit in the next free slots of the Armor group and cost the same as the other Larkwell armor kits (35 Ren to research, 18 to buy). Later groups moved one column right to keep the gap between groups. 2,854 individual item kits. |

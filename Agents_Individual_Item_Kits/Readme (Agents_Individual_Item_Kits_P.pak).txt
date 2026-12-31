@@ -1,6 +1,6 @@
 Agents_Individual_Item_Kits_P.pak
 ----------------------------------------------------------------------
-Mod Version: 5.8.2
+Mod Version: 5.9
 
 Author: AgentKush
 
@@ -10,6 +10,15 @@ Mod Type: EXMOD
 
 ## Description:
 2857 individual item kits with real game icons across 20 categorized workshop groups. Every player-usable game item available as a kit - fairly priced by complexity and rarity. Armor sorted by slot (head -> chest -> arms -> legs -> feet), 5-row grid layout, verified icons.
+
+Ver 5.9
+Fixed kits getting padlocked after a lot of research. The game only allows 500
+researched Workshop items in total, counting its own items and every mod's, and
+then locks everything you have not researched yet. The Workshop now ignores that
+limit, so you can research every kit. Research and buying cost the same as
+before, and kits you already researched stay researched. Items that need a DLC,
+a mission or an earlier item stay locked until you have it. No kit was added,
+removed or moved.
 
 Ver 5.8.2
 Added kits for the 3 items the late December 2026 game updates released: the

@@ -2,8 +2,8 @@
   "name": "Agents Individual Item Kits",
   "author": "AgentKush",
   "fileName": "Agents_Individual_Item_Kits",
-  "version": "5.8.2",
-  "description": "v5.8.2: Added kits for the new Skulk Fertility Serum, Camo Backpack and Synthetic Backpack. 2,857 individual item kits.",
+  "version": "5.9",
+  "description": "v5.9: Fixed unresearched kits getting padlocked once you had researched 500 Workshop items. 2,857 individual item kits.",
   "week": "All",
   "Level2": "True",
   "Rows": [
