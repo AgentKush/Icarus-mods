@@ -1,8 +1,8 @@
 {
   "name": "Modular Buff Enhancer",
   "author": "AgentKush",
-  "version": "1.2.0",
-  "description": "v1.2.0: Food buffs keep the game's max health and max stamina bonus again (20 foods), and 17 more buffs are boosted (banana and fish dishes, Mixed Berries, Vitamins, Poultice Bandage). Buff durations stay at the game values.",
+  "version": "1.2.1",
+  "description": "v1.2.1: Fixed Chocolate Cake, which made you hungrier instead of less hungry. The pet auras from the December wildlife update are boosted too: the Fox's Forager and the Tortoise's Slow and Steady, plus the water and crop auras the new Tortoise and Bunny share with the Chew and Pig.",
   "fileName": "Modular_Buff_Enhancer",
   "imageURL": "https://github.com/AgentKush/Icarus-mods/raw/main/icons/Modular_Buff_Enhancer.png",
   "readmeURL": "https://github.com/AgentKush/Icarus-mods/raw/main/Modular_Buff_Enhancer/README.md",
@@ -565,6 +565,30 @@
           "Name": "AuraEffect_Warming",
           "GrantedStats": {
             "(Value=\"BaseExternalTemperatureModification_+\")": 1500
+          }
+        },
+        {
+          "Name": "AuraEffect_Forager",
+          "GrantedStats": {
+            "(Value=\"BaseForagingHarvestingRewards_+%\")": 22
+          }
+        },
+        {
+          "Name": "AuraEffect_Preservation",
+          "GrantedStats": {
+            "(Value=\"BaseInventorySpoilRate_+%\")": -38
+          }
+        },
+        {
+          "Name": "AuraEffect_WaterRetention",
+          "GrantedStats": {
+            "(Value=\"BaseWaterConsumption_+%\")": -45
+          }
+        },
+        {
+          "Name": "AuraEffect_CropGrowthYield",
+          "GrantedStats": {
+            "(Value=\"BasePlantedCropYield_+%\")": 75
           }
         },
         {
@@ -1593,7 +1617,7 @@
             "(Value=\"BaseExperience_+%\")": 38,
             "(Value=\"BaseStaminaRegen_+%\")": 300,
             "(Value=\"BaseHealthRegen_+%\")": 300,
-            "(Value=\"BaseFoodConsumption_+%\")": 15
+            "(Value=\"BaseFoodConsumption_+%\")": -22
           }
         },
         {

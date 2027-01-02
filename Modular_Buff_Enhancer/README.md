@@ -2,12 +2,12 @@
 
 # ModularBuffEnhancer
 
-[![Version](https://img.shields.io/badge/v1.2.0-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
+[![Version](https://img.shields.io/badge/v1.2.1-Version-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=github&logoColor=white)]()
 [![Author](https://img.shields.io/badge/AgentKush-Author-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=steam&logoColor=white)]()
 [![Type](https://img.shields.io/badge/EXMOD-Type-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=databricks&logoColor=white)]()
 [![Compatibility](https://img.shields.io/badge/All%20DLCs-Compatibility-0d1117?style=for-the-badge&labelColor=1a1e2e&logo=opensourceinitiative&logoColor=white)]()
 
-Comprehensive buff enhancement - 84 core buffs plus 172 food buffs, all boosted by ~50%. Stronger tonics, better food effects, enhanced bed healing, and more.
+Comprehensive buff enhancement - 88 core buffs plus 172 food buffs, all boosted by ~50%. Stronger tonics, better food effects, enhanced bed healing, and more.
 
 Requires **[JimK72's Icarus Mod Manager](https://github.com/Jimk72/Icarus_Software)**
 
@@ -30,7 +30,7 @@ A comprehensive enhancement of positive status effects that boosts buff effectiv
 | Healing | Bed rest, bandages, medical items | 15+ |
 | Comfort | Shelter bonuses, temperature resistance | 10+ |
 | BioLab | Inhaler effects, special consumables | 10+ |
-| Auras | Passive environmental effects | 8+ |
+| Auras | Passive environmental effects and pet auras | 14 |
 
 ### Enhancement Values
 
@@ -46,12 +46,12 @@ Buff durations are the game values: the mod changes no buff's own length. A few 
 
 | Metric | Value |
 |--------|-------|
-| Total Modifications | 256 |
-| Core Buffs | 84 |
+| Total Modifications | 260 |
+| Core Buffs | 88 |
 | Food Buffs | 172 |
 
 ### Files Modified
-- `Modifiers-D_ModifierStates.json` (256 entries)
+- `Modifiers-D_ModifierStates.json` (260 entries)
 
 ## Installation
 
@@ -79,6 +79,7 @@ Buff durations are the game values: the mod changes no buff's own length. A few 
 
 | Version | Changes |
 |---------|---------|
+| 1.2.1 | Fixed Chocolate Cake: it made you 15% hungrier, where the game's cake cuts food use by 15%. It now cuts it by 22%. Added 4 pet and tame auras (256 -> 260 total): Forager (Fox) 15% -> 22% foraging yield, Slow and Steady (Tortoise) 25% -> 38% slower food spoilage, the water aura (Tortoise and Chew) 30% -> 45% less water use, and the crop aura (Bunny and Pig) 50% -> 75% crop yield. No other buff changed. |
 | 1.2.0 | Fixed 20 food buffs that lost the game's max health or max stamina bonus (now 1.5x). Added 17 buffs: banana and fish dishes, Mixed Berries, Vitamins, Poultice Bandage (239 -> 256). Removed the false "Duration +25%" claim: buff durations are the game values. |
 | 1.1.1 | New icon and banner, drawn from the mod's live data. No gameplay change. |
 | 1.1 | Added 156 food buffs (83 → 239 total modifications) |

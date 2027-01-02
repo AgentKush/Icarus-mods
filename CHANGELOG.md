@@ -6,6 +6,10 @@ Each release is available as an EXMODZ download from [GitHub Releases](https://g
 
 ---
 
+## 2027-01-02
+
+- **Modular Buff Enhancer** `v1.2.1` — Fixed Chocolate Cake: it made you 15% hungrier, where the game's cake cuts food use by 15%. It now cuts it by 22%. Added 4 pet and tame auras (256 -> 260 total): Forager (Fox) 15% -> 22% foraging yield, Slow and Steady (Tortoise) 25% -> 38% slower food spoilage, the water aura (Tortoise and Chew) 30% -> 45% less water use, and the crop aura (Bunny and Pig) 50% -> 75% crop yield. No other buff changed.
+
 ## 2026-12-31
 
 - **Agent's Individual Item Kits** `v5.9` — Fixed unresearched kits getting padlocked once you had researched 500 Workshop items, a limit built into the game. The mod now lifts it for the whole Workshop. Prices and existing research are unchanged. 2,857 kits.
